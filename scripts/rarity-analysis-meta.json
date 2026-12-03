@@ -1,0 +1,337 @@
+{
+  "count": 90,
+  "min": 179,
+  "max": 404,
+  "mean": 272.85555555555555,
+  "percentiles": {
+    "P10": 216.89999999999998,
+    "P25": 237.25,
+    "P50": 266,
+    "P60": 274,
+    "P75": 292.5,
+    "P90": 369.49999999999994,
+    "P95": 383.75
+  },
+  "currentCounts": {
+    "N": 0,
+    "R": 0,
+    "SR": 0,
+    "SSR": 0,
+    "UR": 90
+  },
+  "recommended": {
+    "ssrCut": 275,
+    "urCut": 370,
+    "SR": 57,
+    "SSR": 24,
+    "UR": 9,
+    "err": 6,
+    "closestAlt": {
+      "ssrCut": 274,
+      "urCut": 370,
+      "SR": 53,
+      "SSR": 28,
+      "UR": 9,
+      "err": 2,
+      "roundness": 1
+    }
+  },
+  "preferredEval": [
+    {
+      "ssrCut": 275,
+      "urCut": 370,
+      "label": "主推：避开274四人同分",
+      "SR": 57,
+      "SSR": 24,
+      "UR": 9,
+      "note": "主推：避开274四人同分"
+    },
+    {
+      "ssrCut": 274,
+      "urCut": 370,
+      "label": "最接近60/30/10",
+      "SR": 53,
+      "SSR": 28,
+      "UR": 9,
+      "note": "最接近60/30/10"
+    },
+    {
+      "ssrCut": 274,
+      "urCut": 369,
+      "label": "Serena进UR",
+      "SR": 53,
+      "SSR": 27,
+      "UR": 10,
+      "note": "Serena进UR"
+    },
+    {
+      "ssrCut": 270,
+      "urCut": 370,
+      "label": "SSR略宽",
+      "SR": 50,
+      "SSR": 31,
+      "UR": 9,
+      "note": "SSR略宽"
+    },
+    {
+      "ssrCut": 280,
+      "urCut": 370,
+      "label": "SSR略严",
+      "SR": 62,
+      "SSR": 19,
+      "UR": 9,
+      "note": "SSR略严"
+    },
+    {
+      "ssrCut": 275,
+      "urCut": 375,
+      "label": "UR略严",
+      "SR": 57,
+      "SSR": 25,
+      "UR": 8,
+      "note": "UR略严"
+    }
+  ],
+  "candidates": [
+    {
+      "ssrCut": 274,
+      "urCut": 370,
+      "SR": 53,
+      "SSR": 28,
+      "UR": 9,
+      "err": 2,
+      "roundness": 1
+    },
+    {
+      "ssrCut": 274,
+      "urCut": 369,
+      "SR": 53,
+      "SSR": 27,
+      "UR": 10,
+      "err": 2,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 274,
+      "urCut": 371,
+      "SR": 53,
+      "SSR": 28,
+      "UR": 9,
+      "err": 2,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 274,
+      "urCut": 372,
+      "SR": 53,
+      "SSR": 28,
+      "UR": 9,
+      "err": 2,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 274,
+      "urCut": 373,
+      "SR": 53,
+      "SSR": 28,
+      "UR": 9,
+      "err": 2,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 274,
+      "urCut": 374,
+      "SR": 53,
+      "SSR": 28,
+      "UR": 9,
+      "err": 2,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 271,
+      "urCut": 370,
+      "SR": 52,
+      "SSR": 29,
+      "UR": 9,
+      "err": 4,
+      "roundness": 1
+    },
+    {
+      "ssrCut": 272,
+      "urCut": 370,
+      "SR": 52,
+      "SSR": 29,
+      "UR": 9,
+      "err": 4,
+      "roundness": 1
+    },
+    {
+      "ssrCut": 273,
+      "urCut": 370,
+      "SR": 52,
+      "SSR": 29,
+      "UR": 9,
+      "err": 4,
+      "roundness": 1
+    },
+    {
+      "ssrCut": 274,
+      "urCut": 375,
+      "SR": 53,
+      "SSR": 29,
+      "UR": 8,
+      "err": 4,
+      "roundness": 1
+    },
+    {
+      "ssrCut": 271,
+      "urCut": 369,
+      "SR": 52,
+      "SSR": 28,
+      "UR": 10,
+      "err": 4,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 272,
+      "urCut": 369,
+      "SR": 52,
+      "SSR": 28,
+      "UR": 10,
+      "err": 4,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 273,
+      "urCut": 369,
+      "SR": 52,
+      "SSR": 28,
+      "UR": 10,
+      "err": 4,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 271,
+      "urCut": 371,
+      "SR": 52,
+      "SSR": 29,
+      "UR": 9,
+      "err": 4,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 272,
+      "urCut": 371,
+      "SR": 52,
+      "SSR": 29,
+      "UR": 9,
+      "err": 4,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 273,
+      "urCut": 371,
+      "SR": 52,
+      "SSR": 29,
+      "UR": 9,
+      "err": 4,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 271,
+      "urCut": 372,
+      "SR": 52,
+      "SSR": 29,
+      "UR": 9,
+      "err": 4,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 272,
+      "urCut": 372,
+      "SR": 52,
+      "SSR": 29,
+      "UR": 9,
+      "err": 4,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 273,
+      "urCut": 372,
+      "SR": 52,
+      "SSR": 29,
+      "UR": 9,
+      "err": 4,
+      "roundness": 2
+    },
+    {
+      "ssrCut": 271,
+      "urCut": 373,
+      "SR": 52,
+      "SSR": 29,
+      "UR": 9,
+      "err": 4,
+      "roundness": 2
+    }
+  ],
+  "ties": [
+    {
+      "score": 274,
+      "n": 4
+    },
+    {
+      "score": 222,
+      "n": 4
+    },
+    {
+      "score": 268,
+      "n": 3
+    },
+    {
+      "score": 252,
+      "n": 3
+    },
+    {
+      "score": 280,
+      "n": 2
+    },
+    {
+      "score": 279,
+      "n": 2
+    },
+    {
+      "score": 276,
+      "n": 2
+    },
+    {
+      "score": 270,
+      "n": 2
+    },
+    {
+      "score": 266,
+      "n": 2
+    },
+    {
+      "score": 247,
+      "n": 2
+    },
+    {
+      "score": 246,
+      "n": 2
+    },
+    {
+      "score": 245,
+      "n": 2
+    },
+    {
+      "score": 226,
+      "n": 2
+    }
+  ],
+  "tierXThresholdsAsScore": {
+    "R": 100,
+    "SR": 120,
+    "SSR": 140,
+    "UR": 160
+  }
+}

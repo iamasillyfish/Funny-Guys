@@ -1,0 +1,42 @@
+[
+  {
+    "excludedId": "real-0072",
+    "retainedId": "real-0008",
+    "name": "Cristiano Ronaldo"
+  },
+  {
+    "excludedId": "real-0073",
+    "retainedId": "real-0007",
+    "name": "Lionel Messi"
+  },
+  {
+    "excludedId": "real-0075",
+    "retainedId": "real-0011",
+    "name": "Serena Williams"
+  },
+  {
+    "excludedId": "real-0077",
+    "retainedId": "real-0010",
+    "name": "Novak Djokovic"
+  },
+  {
+    "excludedId": "real-0078",
+    "retainedId": "real-0012",
+    "name": "Usain Bolt"
+  },
+  {
+    "excludedId": "real-0080",
+    "retainedId": "real-0013",
+    "name": "Taylor Swift"
+  },
+  {
+    "excludedId": "real-0081",
+    "retainedId": "real-0014",
+    "name": "Beyoncé"
+  },
+  {
+    "excludedId": "real-0087",
+    "retainedId": "real-0015",
+    "name": "Rihanna"
+  }
+]

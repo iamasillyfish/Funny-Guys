@@ -1,0 +1,1802 @@
+{
+  "SSR274_UR370": {
+    "cuts": {
+      "ssr": 274,
+      "ur": 370
+    },
+    "counts": {
+      "SR": 53,
+      "SSR": 28,
+      "UR": 9
+    },
+    "urTail": [
+      {
+        "rank": 7,
+        "name": "Roger Federer",
+        "cat": "athlete",
+        "score": 379,
+        "t": "UR"
+      },
+      {
+        "rank": 8,
+        "name": "Lionel Messi",
+        "cat": "athlete",
+        "score": 376,
+        "t": "UR"
+      },
+      {
+        "rank": 9,
+        "name": "Rihanna",
+        "cat": "artist",
+        "score": 374,
+        "t": "UR"
+      }
+    ],
+    "ssrHead": [
+      {
+        "rank": 10,
+        "name": "Serena Williams",
+        "cat": "athlete",
+        "score": 369,
+        "t": "SSR"
+      },
+      {
+        "rank": 11,
+        "name": "Taylor Swift",
+        "cat": "artist",
+        "score": 364,
+        "t": "SSR"
+      },
+      {
+        "rank": 12,
+        "name": "Lewis Hamilton",
+        "cat": "athlete",
+        "score": 355,
+        "t": "SSR"
+      }
+    ],
+    "ssrTail": [
+      {
+        "rank": 33,
+        "name": "Shakira",
+        "cat": "artist",
+        "score": 275,
+        "t": "SSR"
+      },
+      {
+        "rank": 34,
+        "name": "Jordan Peterson",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 35,
+        "name": "Lady Gaga",
+        "cat": "artist",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 36,
+        "name": "Lily Phillips",
+        "cat": "pstar",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 37,
+        "name": "Slavoj Žižek",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SSR"
+      }
+    ],
+    "srHead": [
+      {
+        "rank": 38,
+        "name": "Selena Gomez",
+        "cat": "artist",
+        "score": 273,
+        "t": "SR"
+      },
+      {
+        "rank": 39,
+        "name": "Aliko Dangote",
+        "cat": "entrepreneur",
+        "score": 270,
+        "t": "SR"
+      },
+      {
+        "rank": 40,
+        "name": "Olivia Rodrigo",
+        "cat": "artist",
+        "score": 270,
+        "t": "SR"
+      },
+      {
+        "rank": 41,
+        "name": "Yasmina Khan",
+        "cat": "pstar",
+        "score": 269,
+        "t": "SR"
+      },
+      {
+        "rank": 42,
+        "name": "Doja Cat",
+        "cat": "artist",
+        "score": 268,
+        "t": "SR"
+      }
+    ],
+    "around274": [
+      {
+        "rank": 27,
+        "name": "Megan Thee Stallion",
+        "cat": "artist",
+        "score": 280,
+        "t": "SSR"
+      },
+      {
+        "rank": 28,
+        "name": "Pokimane",
+        "cat": "entertainer",
+        "score": 280,
+        "t": "SSR"
+      },
+      {
+        "rank": 29,
+        "name": "PewDiePie",
+        "cat": "entertainer",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 30,
+        "name": "Violet Myers",
+        "cat": "pstar",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 31,
+        "name": "Karol G",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 32,
+        "name": "Nicki Minaj",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 33,
+        "name": "Shakira",
+        "cat": "artist",
+        "score": 275,
+        "t": "SSR"
+      },
+      {
+        "rank": 34,
+        "name": "Jordan Peterson",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 35,
+        "name": "Lady Gaga",
+        "cat": "artist",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 36,
+        "name": "Lily Phillips",
+        "cat": "pstar",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 37,
+        "name": "Slavoj Žižek",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 38,
+        "name": "Selena Gomez",
+        "cat": "artist",
+        "score": 273,
+        "t": "SR"
+      },
+      {
+        "rank": 39,
+        "name": "Aliko Dangote",
+        "cat": "entrepreneur",
+        "score": 270,
+        "t": "SR"
+      },
+      {
+        "rank": 40,
+        "name": "Olivia Rodrigo",
+        "cat": "artist",
+        "score": 270,
+        "t": "SR"
+      }
+    ],
+    "around370": [
+      {
+        "rank": 7,
+        "name": "Roger Federer",
+        "cat": "athlete",
+        "score": 379,
+        "t": "UR"
+      },
+      {
+        "rank": 8,
+        "name": "Lionel Messi",
+        "cat": "athlete",
+        "score": 376,
+        "t": "UR"
+      },
+      {
+        "rank": 9,
+        "name": "Rihanna",
+        "cat": "artist",
+        "score": 374,
+        "t": "UR"
+      },
+      {
+        "rank": 10,
+        "name": "Serena Williams",
+        "cat": "athlete",
+        "score": 369,
+        "t": "SSR"
+      },
+      {
+        "rank": 11,
+        "name": "Taylor Swift",
+        "cat": "artist",
+        "score": 364,
+        "t": "SSR"
+      }
+    ],
+    "byCategory": {
+      "athlete": {
+        "SR": 0,
+        "SSR": 3,
+        "UR": 6
+      },
+      "artist": {
+        "SR": 12,
+        "SSR": 11,
+        "UR": 3
+      },
+      "pstar": {
+        "SR": 20,
+        "SSR": 4,
+        "UR": 0
+      },
+      "entrepreneur": {
+        "SR": 1,
+        "SSR": 5,
+        "UR": 0
+      },
+      "entertainer": {
+        "SR": 20,
+        "SSR": 3,
+        "UR": 0
+      },
+      "philosopher": {
+        "SR": 0,
+        "SSR": 2,
+        "UR": 0
+      }
+    }
+  },
+  "SSR275_UR370": {
+    "cuts": {
+      "ssr": 275,
+      "ur": 370
+    },
+    "counts": {
+      "SR": 57,
+      "SSR": 24,
+      "UR": 9
+    },
+    "urTail": [
+      {
+        "rank": 7,
+        "name": "Roger Federer",
+        "cat": "athlete",
+        "score": 379,
+        "t": "UR"
+      },
+      {
+        "rank": 8,
+        "name": "Lionel Messi",
+        "cat": "athlete",
+        "score": 376,
+        "t": "UR"
+      },
+      {
+        "rank": 9,
+        "name": "Rihanna",
+        "cat": "artist",
+        "score": 374,
+        "t": "UR"
+      }
+    ],
+    "ssrHead": [
+      {
+        "rank": 10,
+        "name": "Serena Williams",
+        "cat": "athlete",
+        "score": 369,
+        "t": "SSR"
+      },
+      {
+        "rank": 11,
+        "name": "Taylor Swift",
+        "cat": "artist",
+        "score": 364,
+        "t": "SSR"
+      },
+      {
+        "rank": 12,
+        "name": "Lewis Hamilton",
+        "cat": "athlete",
+        "score": 355,
+        "t": "SSR"
+      }
+    ],
+    "ssrTail": [
+      {
+        "rank": 29,
+        "name": "PewDiePie",
+        "cat": "entertainer",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 30,
+        "name": "Violet Myers",
+        "cat": "pstar",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 31,
+        "name": "Karol G",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 32,
+        "name": "Nicki Minaj",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 33,
+        "name": "Shakira",
+        "cat": "artist",
+        "score": 275,
+        "t": "SSR"
+      }
+    ],
+    "srHead": [
+      {
+        "rank": 34,
+        "name": "Jordan Peterson",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 35,
+        "name": "Lady Gaga",
+        "cat": "artist",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 36,
+        "name": "Lily Phillips",
+        "cat": "pstar",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 37,
+        "name": "Slavoj Žižek",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 38,
+        "name": "Selena Gomez",
+        "cat": "artist",
+        "score": 273,
+        "t": "SR"
+      }
+    ],
+    "around274": [
+      {
+        "rank": 27,
+        "name": "Megan Thee Stallion",
+        "cat": "artist",
+        "score": 280,
+        "t": "SSR"
+      },
+      {
+        "rank": 28,
+        "name": "Pokimane",
+        "cat": "entertainer",
+        "score": 280,
+        "t": "SSR"
+      },
+      {
+        "rank": 29,
+        "name": "PewDiePie",
+        "cat": "entertainer",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 30,
+        "name": "Violet Myers",
+        "cat": "pstar",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 31,
+        "name": "Karol G",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 32,
+        "name": "Nicki Minaj",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 33,
+        "name": "Shakira",
+        "cat": "artist",
+        "score": 275,
+        "t": "SSR"
+      },
+      {
+        "rank": 34,
+        "name": "Jordan Peterson",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 35,
+        "name": "Lady Gaga",
+        "cat": "artist",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 36,
+        "name": "Lily Phillips",
+        "cat": "pstar",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 37,
+        "name": "Slavoj Žižek",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 38,
+        "name": "Selena Gomez",
+        "cat": "artist",
+        "score": 273,
+        "t": "SR"
+      },
+      {
+        "rank": 39,
+        "name": "Aliko Dangote",
+        "cat": "entrepreneur",
+        "score": 270,
+        "t": "SR"
+      },
+      {
+        "rank": 40,
+        "name": "Olivia Rodrigo",
+        "cat": "artist",
+        "score": 270,
+        "t": "SR"
+      }
+    ],
+    "around370": [
+      {
+        "rank": 7,
+        "name": "Roger Federer",
+        "cat": "athlete",
+        "score": 379,
+        "t": "UR"
+      },
+      {
+        "rank": 8,
+        "name": "Lionel Messi",
+        "cat": "athlete",
+        "score": 376,
+        "t": "UR"
+      },
+      {
+        "rank": 9,
+        "name": "Rihanna",
+        "cat": "artist",
+        "score": 374,
+        "t": "UR"
+      },
+      {
+        "rank": 10,
+        "name": "Serena Williams",
+        "cat": "athlete",
+        "score": 369,
+        "t": "SSR"
+      },
+      {
+        "rank": 11,
+        "name": "Taylor Swift",
+        "cat": "artist",
+        "score": 364,
+        "t": "SSR"
+      }
+    ],
+    "byCategory": {
+      "athlete": {
+        "SR": 0,
+        "SSR": 3,
+        "UR": 6
+      },
+      "artist": {
+        "SR": 13,
+        "SSR": 10,
+        "UR": 3
+      },
+      "pstar": {
+        "SR": 21,
+        "SSR": 3,
+        "UR": 0
+      },
+      "entrepreneur": {
+        "SR": 1,
+        "SSR": 5,
+        "UR": 0
+      },
+      "entertainer": {
+        "SR": 20,
+        "SSR": 3,
+        "UR": 0
+      },
+      "philosopher": {
+        "SR": 2,
+        "SSR": 0,
+        "UR": 0
+      }
+    }
+  },
+  "SSR270_UR370": {
+    "cuts": {
+      "ssr": 270,
+      "ur": 370
+    },
+    "counts": {
+      "SR": 50,
+      "SSR": 31,
+      "UR": 9
+    },
+    "urTail": [
+      {
+        "rank": 7,
+        "name": "Roger Federer",
+        "cat": "athlete",
+        "score": 379,
+        "t": "UR"
+      },
+      {
+        "rank": 8,
+        "name": "Lionel Messi",
+        "cat": "athlete",
+        "score": 376,
+        "t": "UR"
+      },
+      {
+        "rank": 9,
+        "name": "Rihanna",
+        "cat": "artist",
+        "score": 374,
+        "t": "UR"
+      }
+    ],
+    "ssrHead": [
+      {
+        "rank": 10,
+        "name": "Serena Williams",
+        "cat": "athlete",
+        "score": 369,
+        "t": "SSR"
+      },
+      {
+        "rank": 11,
+        "name": "Taylor Swift",
+        "cat": "artist",
+        "score": 364,
+        "t": "SSR"
+      },
+      {
+        "rank": 12,
+        "name": "Lewis Hamilton",
+        "cat": "athlete",
+        "score": 355,
+        "t": "SSR"
+      }
+    ],
+    "ssrTail": [
+      {
+        "rank": 36,
+        "name": "Lily Phillips",
+        "cat": "pstar",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 37,
+        "name": "Slavoj Žižek",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 38,
+        "name": "Selena Gomez",
+        "cat": "artist",
+        "score": 273,
+        "t": "SSR"
+      },
+      {
+        "rank": 39,
+        "name": "Aliko Dangote",
+        "cat": "entrepreneur",
+        "score": 270,
+        "t": "SSR"
+      },
+      {
+        "rank": 40,
+        "name": "Olivia Rodrigo",
+        "cat": "artist",
+        "score": 270,
+        "t": "SSR"
+      }
+    ],
+    "srHead": [
+      {
+        "rank": 41,
+        "name": "Yasmina Khan",
+        "cat": "pstar",
+        "score": 269,
+        "t": "SR"
+      },
+      {
+        "rank": 42,
+        "name": "Doja Cat",
+        "cat": "artist",
+        "score": 268,
+        "t": "SR"
+      },
+      {
+        "rank": 43,
+        "name": "Ed Sheeran",
+        "cat": "artist",
+        "score": 268,
+        "t": "SR"
+      },
+      {
+        "rank": 44,
+        "name": "Johnny Sins",
+        "cat": "pstar",
+        "score": 268,
+        "t": "SR"
+      },
+      {
+        "rank": 45,
+        "name": "Abella Danger",
+        "cat": "pstar",
+        "score": 266,
+        "t": "SR"
+      }
+    ],
+    "around274": [
+      {
+        "rank": 27,
+        "name": "Megan Thee Stallion",
+        "cat": "artist",
+        "score": 280,
+        "t": "SSR"
+      },
+      {
+        "rank": 28,
+        "name": "Pokimane",
+        "cat": "entertainer",
+        "score": 280,
+        "t": "SSR"
+      },
+      {
+        "rank": 29,
+        "name": "PewDiePie",
+        "cat": "entertainer",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 30,
+        "name": "Violet Myers",
+        "cat": "pstar",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 31,
+        "name": "Karol G",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 32,
+        "name": "Nicki Minaj",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 33,
+        "name": "Shakira",
+        "cat": "artist",
+        "score": 275,
+        "t": "SSR"
+      },
+      {
+        "rank": 34,
+        "name": "Jordan Peterson",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 35,
+        "name": "Lady Gaga",
+        "cat": "artist",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 36,
+        "name": "Lily Phillips",
+        "cat": "pstar",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 37,
+        "name": "Slavoj Žižek",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 38,
+        "name": "Selena Gomez",
+        "cat": "artist",
+        "score": 273,
+        "t": "SSR"
+      },
+      {
+        "rank": 39,
+        "name": "Aliko Dangote",
+        "cat": "entrepreneur",
+        "score": 270,
+        "t": "SSR"
+      },
+      {
+        "rank": 40,
+        "name": "Olivia Rodrigo",
+        "cat": "artist",
+        "score": 270,
+        "t": "SSR"
+      }
+    ],
+    "around370": [
+      {
+        "rank": 7,
+        "name": "Roger Federer",
+        "cat": "athlete",
+        "score": 379,
+        "t": "UR"
+      },
+      {
+        "rank": 8,
+        "name": "Lionel Messi",
+        "cat": "athlete",
+        "score": 376,
+        "t": "UR"
+      },
+      {
+        "rank": 9,
+        "name": "Rihanna",
+        "cat": "artist",
+        "score": 374,
+        "t": "UR"
+      },
+      {
+        "rank": 10,
+        "name": "Serena Williams",
+        "cat": "athlete",
+        "score": 369,
+        "t": "SSR"
+      },
+      {
+        "rank": 11,
+        "name": "Taylor Swift",
+        "cat": "artist",
+        "score": 364,
+        "t": "SSR"
+      }
+    ],
+    "byCategory": {
+      "athlete": {
+        "SR": 0,
+        "SSR": 3,
+        "UR": 6
+      },
+      "artist": {
+        "SR": 10,
+        "SSR": 13,
+        "UR": 3
+      },
+      "pstar": {
+        "SR": 20,
+        "SSR": 4,
+        "UR": 0
+      },
+      "entrepreneur": {
+        "SR": 0,
+        "SSR": 6,
+        "UR": 0
+      },
+      "entertainer": {
+        "SR": 20,
+        "SSR": 3,
+        "UR": 0
+      },
+      "philosopher": {
+        "SR": 0,
+        "SSR": 2,
+        "UR": 0
+      }
+    }
+  },
+  "SSR275_UR375": {
+    "cuts": {
+      "ssr": 275,
+      "ur": 375
+    },
+    "counts": {
+      "SR": 57,
+      "SSR": 25,
+      "UR": 8
+    },
+    "urTail": [
+      {
+        "rank": 6,
+        "name": "Usain Bolt",
+        "cat": "athlete",
+        "score": 381,
+        "t": "UR"
+      },
+      {
+        "rank": 7,
+        "name": "Roger Federer",
+        "cat": "athlete",
+        "score": 379,
+        "t": "UR"
+      },
+      {
+        "rank": 8,
+        "name": "Lionel Messi",
+        "cat": "athlete",
+        "score": 376,
+        "t": "UR"
+      }
+    ],
+    "ssrHead": [
+      {
+        "rank": 9,
+        "name": "Rihanna",
+        "cat": "artist",
+        "score": 374,
+        "t": "SSR"
+      },
+      {
+        "rank": 10,
+        "name": "Serena Williams",
+        "cat": "athlete",
+        "score": 369,
+        "t": "SSR"
+      },
+      {
+        "rank": 11,
+        "name": "Taylor Swift",
+        "cat": "artist",
+        "score": 364,
+        "t": "SSR"
+      }
+    ],
+    "ssrTail": [
+      {
+        "rank": 29,
+        "name": "PewDiePie",
+        "cat": "entertainer",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 30,
+        "name": "Violet Myers",
+        "cat": "pstar",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 31,
+        "name": "Karol G",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 32,
+        "name": "Nicki Minaj",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 33,
+        "name": "Shakira",
+        "cat": "artist",
+        "score": 275,
+        "t": "SSR"
+      }
+    ],
+    "srHead": [
+      {
+        "rank": 34,
+        "name": "Jordan Peterson",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 35,
+        "name": "Lady Gaga",
+        "cat": "artist",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 36,
+        "name": "Lily Phillips",
+        "cat": "pstar",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 37,
+        "name": "Slavoj Žižek",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 38,
+        "name": "Selena Gomez",
+        "cat": "artist",
+        "score": 273,
+        "t": "SR"
+      }
+    ],
+    "around274": [
+      {
+        "rank": 27,
+        "name": "Megan Thee Stallion",
+        "cat": "artist",
+        "score": 280,
+        "t": "SSR"
+      },
+      {
+        "rank": 28,
+        "name": "Pokimane",
+        "cat": "entertainer",
+        "score": 280,
+        "t": "SSR"
+      },
+      {
+        "rank": 29,
+        "name": "PewDiePie",
+        "cat": "entertainer",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 30,
+        "name": "Violet Myers",
+        "cat": "pstar",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 31,
+        "name": "Karol G",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 32,
+        "name": "Nicki Minaj",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 33,
+        "name": "Shakira",
+        "cat": "artist",
+        "score": 275,
+        "t": "SSR"
+      },
+      {
+        "rank": 34,
+        "name": "Jordan Peterson",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 35,
+        "name": "Lady Gaga",
+        "cat": "artist",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 36,
+        "name": "Lily Phillips",
+        "cat": "pstar",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 37,
+        "name": "Slavoj Žižek",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 38,
+        "name": "Selena Gomez",
+        "cat": "artist",
+        "score": 273,
+        "t": "SR"
+      },
+      {
+        "rank": 39,
+        "name": "Aliko Dangote",
+        "cat": "entrepreneur",
+        "score": 270,
+        "t": "SR"
+      },
+      {
+        "rank": 40,
+        "name": "Olivia Rodrigo",
+        "cat": "artist",
+        "score": 270,
+        "t": "SR"
+      }
+    ],
+    "around370": [
+      {
+        "rank": 7,
+        "name": "Roger Federer",
+        "cat": "athlete",
+        "score": 379,
+        "t": "UR"
+      },
+      {
+        "rank": 8,
+        "name": "Lionel Messi",
+        "cat": "athlete",
+        "score": 376,
+        "t": "UR"
+      },
+      {
+        "rank": 9,
+        "name": "Rihanna",
+        "cat": "artist",
+        "score": 374,
+        "t": "SSR"
+      },
+      {
+        "rank": 10,
+        "name": "Serena Williams",
+        "cat": "athlete",
+        "score": 369,
+        "t": "SSR"
+      },
+      {
+        "rank": 11,
+        "name": "Taylor Swift",
+        "cat": "artist",
+        "score": 364,
+        "t": "SSR"
+      }
+    ],
+    "byCategory": {
+      "athlete": {
+        "SR": 0,
+        "SSR": 3,
+        "UR": 6
+      },
+      "artist": {
+        "SR": 13,
+        "SSR": 11,
+        "UR": 2
+      },
+      "pstar": {
+        "SR": 21,
+        "SSR": 3,
+        "UR": 0
+      },
+      "entrepreneur": {
+        "SR": 1,
+        "SSR": 5,
+        "UR": 0
+      },
+      "entertainer": {
+        "SR": 20,
+        "SSR": 3,
+        "UR": 0
+      },
+      "philosopher": {
+        "SR": 2,
+        "SSR": 0,
+        "UR": 0
+      }
+    }
+  },
+  "SSR280_UR370": {
+    "cuts": {
+      "ssr": 280,
+      "ur": 370
+    },
+    "counts": {
+      "SR": 62,
+      "SSR": 19,
+      "UR": 9
+    },
+    "urTail": [
+      {
+        "rank": 7,
+        "name": "Roger Federer",
+        "cat": "athlete",
+        "score": 379,
+        "t": "UR"
+      },
+      {
+        "rank": 8,
+        "name": "Lionel Messi",
+        "cat": "athlete",
+        "score": 376,
+        "t": "UR"
+      },
+      {
+        "rank": 9,
+        "name": "Rihanna",
+        "cat": "artist",
+        "score": 374,
+        "t": "UR"
+      }
+    ],
+    "ssrHead": [
+      {
+        "rank": 10,
+        "name": "Serena Williams",
+        "cat": "athlete",
+        "score": 369,
+        "t": "SSR"
+      },
+      {
+        "rank": 11,
+        "name": "Taylor Swift",
+        "cat": "artist",
+        "score": 364,
+        "t": "SSR"
+      },
+      {
+        "rank": 12,
+        "name": "Lewis Hamilton",
+        "cat": "athlete",
+        "score": 355,
+        "t": "SSR"
+      }
+    ],
+    "ssrTail": [
+      {
+        "rank": 24,
+        "name": "Mukesh Ambani",
+        "cat": "entrepreneur",
+        "score": 285,
+        "t": "SSR"
+      },
+      {
+        "rank": 25,
+        "name": "Drake",
+        "cat": "artist",
+        "score": 284,
+        "t": "SSR"
+      },
+      {
+        "rank": 26,
+        "name": "Billie Eilish",
+        "cat": "artist",
+        "score": 282,
+        "t": "SSR"
+      },
+      {
+        "rank": 27,
+        "name": "Megan Thee Stallion",
+        "cat": "artist",
+        "score": 280,
+        "t": "SSR"
+      },
+      {
+        "rank": 28,
+        "name": "Pokimane",
+        "cat": "entertainer",
+        "score": 280,
+        "t": "SSR"
+      }
+    ],
+    "srHead": [
+      {
+        "rank": 29,
+        "name": "PewDiePie",
+        "cat": "entertainer",
+        "score": 279,
+        "t": "SR"
+      },
+      {
+        "rank": 30,
+        "name": "Violet Myers",
+        "cat": "pstar",
+        "score": 279,
+        "t": "SR"
+      },
+      {
+        "rank": 31,
+        "name": "Karol G",
+        "cat": "artist",
+        "score": 276,
+        "t": "SR"
+      },
+      {
+        "rank": 32,
+        "name": "Nicki Minaj",
+        "cat": "artist",
+        "score": 276,
+        "t": "SR"
+      },
+      {
+        "rank": 33,
+        "name": "Shakira",
+        "cat": "artist",
+        "score": 275,
+        "t": "SR"
+      }
+    ],
+    "around274": [
+      {
+        "rank": 27,
+        "name": "Megan Thee Stallion",
+        "cat": "artist",
+        "score": 280,
+        "t": "SSR"
+      },
+      {
+        "rank": 28,
+        "name": "Pokimane",
+        "cat": "entertainer",
+        "score": 280,
+        "t": "SSR"
+      },
+      {
+        "rank": 29,
+        "name": "PewDiePie",
+        "cat": "entertainer",
+        "score": 279,
+        "t": "SR"
+      },
+      {
+        "rank": 30,
+        "name": "Violet Myers",
+        "cat": "pstar",
+        "score": 279,
+        "t": "SR"
+      },
+      {
+        "rank": 31,
+        "name": "Karol G",
+        "cat": "artist",
+        "score": 276,
+        "t": "SR"
+      },
+      {
+        "rank": 32,
+        "name": "Nicki Minaj",
+        "cat": "artist",
+        "score": 276,
+        "t": "SR"
+      },
+      {
+        "rank": 33,
+        "name": "Shakira",
+        "cat": "artist",
+        "score": 275,
+        "t": "SR"
+      },
+      {
+        "rank": 34,
+        "name": "Jordan Peterson",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 35,
+        "name": "Lady Gaga",
+        "cat": "artist",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 36,
+        "name": "Lily Phillips",
+        "cat": "pstar",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 37,
+        "name": "Slavoj Žižek",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SR"
+      },
+      {
+        "rank": 38,
+        "name": "Selena Gomez",
+        "cat": "artist",
+        "score": 273,
+        "t": "SR"
+      },
+      {
+        "rank": 39,
+        "name": "Aliko Dangote",
+        "cat": "entrepreneur",
+        "score": 270,
+        "t": "SR"
+      },
+      {
+        "rank": 40,
+        "name": "Olivia Rodrigo",
+        "cat": "artist",
+        "score": 270,
+        "t": "SR"
+      }
+    ],
+    "around370": [
+      {
+        "rank": 7,
+        "name": "Roger Federer",
+        "cat": "athlete",
+        "score": 379,
+        "t": "UR"
+      },
+      {
+        "rank": 8,
+        "name": "Lionel Messi",
+        "cat": "athlete",
+        "score": 376,
+        "t": "UR"
+      },
+      {
+        "rank": 9,
+        "name": "Rihanna",
+        "cat": "artist",
+        "score": 374,
+        "t": "UR"
+      },
+      {
+        "rank": 10,
+        "name": "Serena Williams",
+        "cat": "athlete",
+        "score": 369,
+        "t": "SSR"
+      },
+      {
+        "rank": 11,
+        "name": "Taylor Swift",
+        "cat": "artist",
+        "score": 364,
+        "t": "SSR"
+      }
+    ],
+    "byCategory": {
+      "athlete": {
+        "SR": 0,
+        "SSR": 3,
+        "UR": 6
+      },
+      "artist": {
+        "SR": 16,
+        "SSR": 7,
+        "UR": 3
+      },
+      "pstar": {
+        "SR": 22,
+        "SSR": 2,
+        "UR": 0
+      },
+      "entrepreneur": {
+        "SR": 1,
+        "SSR": 5,
+        "UR": 0
+      },
+      "entertainer": {
+        "SR": 21,
+        "SSR": 2,
+        "UR": 0
+      },
+      "philosopher": {
+        "SR": 2,
+        "SSR": 0,
+        "UR": 0
+      }
+    }
+  },
+  "SSR274_UR369": {
+    "cuts": {
+      "ssr": 274,
+      "ur": 369
+    },
+    "counts": {
+      "SR": 53,
+      "SSR": 27,
+      "UR": 10
+    },
+    "urTail": [
+      {
+        "rank": 8,
+        "name": "Lionel Messi",
+        "cat": "athlete",
+        "score": 376,
+        "t": "UR"
+      },
+      {
+        "rank": 9,
+        "name": "Rihanna",
+        "cat": "artist",
+        "score": 374,
+        "t": "UR"
+      },
+      {
+        "rank": 10,
+        "name": "Serena Williams",
+        "cat": "athlete",
+        "score": 369,
+        "t": "UR"
+      }
+    ],
+    "ssrHead": [
+      {
+        "rank": 11,
+        "name": "Taylor Swift",
+        "cat": "artist",
+        "score": 364,
+        "t": "SSR"
+      },
+      {
+        "rank": 12,
+        "name": "Lewis Hamilton",
+        "cat": "athlete",
+        "score": 355,
+        "t": "SSR"
+      },
+      {
+        "rank": 13,
+        "name": "Novak Djokovic",
+        "cat": "athlete",
+        "score": 350,
+        "t": "SSR"
+      }
+    ],
+    "ssrTail": [
+      {
+        "rank": 33,
+        "name": "Shakira",
+        "cat": "artist",
+        "score": 275,
+        "t": "SSR"
+      },
+      {
+        "rank": 34,
+        "name": "Jordan Peterson",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 35,
+        "name": "Lady Gaga",
+        "cat": "artist",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 36,
+        "name": "Lily Phillips",
+        "cat": "pstar",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 37,
+        "name": "Slavoj Žižek",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SSR"
+      }
+    ],
+    "srHead": [
+      {
+        "rank": 38,
+        "name": "Selena Gomez",
+        "cat": "artist",
+        "score": 273,
+        "t": "SR"
+      },
+      {
+        "rank": 39,
+        "name": "Aliko Dangote",
+        "cat": "entrepreneur",
+        "score": 270,
+        "t": "SR"
+      },
+      {
+        "rank": 40,
+        "name": "Olivia Rodrigo",
+        "cat": "artist",
+        "score": 270,
+        "t": "SR"
+      },
+      {
+        "rank": 41,
+        "name": "Yasmina Khan",
+        "cat": "pstar",
+        "score": 269,
+        "t": "SR"
+      },
+      {
+        "rank": 42,
+        "name": "Doja Cat",
+        "cat": "artist",
+        "score": 268,
+        "t": "SR"
+      }
+    ],
+    "around274": [
+      {
+        "rank": 27,
+        "name": "Megan Thee Stallion",
+        "cat": "artist",
+        "score": 280,
+        "t": "SSR"
+      },
+      {
+        "rank": 28,
+        "name": "Pokimane",
+        "cat": "entertainer",
+        "score": 280,
+        "t": "SSR"
+      },
+      {
+        "rank": 29,
+        "name": "PewDiePie",
+        "cat": "entertainer",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 30,
+        "name": "Violet Myers",
+        "cat": "pstar",
+        "score": 279,
+        "t": "SSR"
+      },
+      {
+        "rank": 31,
+        "name": "Karol G",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 32,
+        "name": "Nicki Minaj",
+        "cat": "artist",
+        "score": 276,
+        "t": "SSR"
+      },
+      {
+        "rank": 33,
+        "name": "Shakira",
+        "cat": "artist",
+        "score": 275,
+        "t": "SSR"
+      },
+      {
+        "rank": 34,
+        "name": "Jordan Peterson",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 35,
+        "name": "Lady Gaga",
+        "cat": "artist",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 36,
+        "name": "Lily Phillips",
+        "cat": "pstar",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 37,
+        "name": "Slavoj Žižek",
+        "cat": "philosopher",
+        "score": 274,
+        "t": "SSR"
+      },
+      {
+        "rank": 38,
+        "name": "Selena Gomez",
+        "cat": "artist",
+        "score": 273,
+        "t": "SR"
+      },
+      {
+        "rank": 39,
+        "name": "Aliko Dangote",
+        "cat": "entrepreneur",
+        "score": 270,
+        "t": "SR"
+      },
+      {
+        "rank": 40,
+        "name": "Olivia Rodrigo",
+        "cat": "artist",
+        "score": 270,
+        "t": "SR"
+      }
+    ],
+    "around370": [
+      {
+        "rank": 7,
+        "name": "Roger Federer",
+        "cat": "athlete",
+        "score": 379,
+        "t": "UR"
+      },
+      {
+        "rank": 8,
+        "name": "Lionel Messi",
+        "cat": "athlete",
+        "score": 376,
+        "t": "UR"
+      },
+      {
+        "rank": 9,
+        "name": "Rihanna",
+        "cat": "artist",
+        "score": 374,
+        "t": "UR"
+      },
+      {
+        "rank": 10,
+        "name": "Serena Williams",
+        "cat": "athlete",
+        "score": 369,
+        "t": "UR"
+      },
+      {
+        "rank": 11,
+        "name": "Taylor Swift",
+        "cat": "artist",
+        "score": 364,
+        "t": "SSR"
+      }
+    ],
+    "byCategory": {
+      "athlete": {
+        "SR": 0,
+        "SSR": 2,
+        "UR": 7
+      },
+      "artist": {
+        "SR": 12,
+        "SSR": 11,
+        "UR": 3
+      },
+      "pstar": {
+        "SR": 20,
+        "SSR": 4,
+        "UR": 0
+      },
+      "entrepreneur": {
+        "SR": 1,
+        "SSR": 5,
+        "UR": 0
+      },
+      "entertainer": {
+        "SR": 20,
+        "SSR": 3,
+        "UR": 0
+      },
+      "philosopher": {
+        "SR": 0,
+        "SSR": 2,
+        "UR": 0
+      }
+    }
+  }
+}

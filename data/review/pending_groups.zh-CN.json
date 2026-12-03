@@ -1,0 +1,60 @@
+{
+  "real-0092": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "首尔",
+      "region": "",
+      "country": "韩国"
+    },
+    "nationalities": [
+      "韩国"
+    ],
+    "occupation": "韩国流行音乐团体",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "韩国流行音乐",
+      "全球影响力",
+      "社交媒体"
+    ],
+    "achievements": [
+      "全球音乐榜单表现突出",
+      "拥有大量国际粉丝",
+      "文化影响力超越音乐"
+    ],
+    "signatureTalents": [
+      "团体表演",
+      "粉丝互动",
+      "艺术制作"
+    ]
+  },
+  "real-0093": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "首尔",
+      "region": "",
+      "country": "韩国"
+    },
+    "nationalities": [
+      "韩国"
+    ],
+    "occupation": "韩国流行音乐团体",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "韩国流行音乐",
+      "全球影响力",
+      "表演"
+    ],
+    "achievements": [
+      "女子组合取得破纪录全球成绩",
+      "流媒体和榜单表现突出",
+      "具有时尚与品牌影响力"
+    ],
+    "signatureTalents": [
+      "舞台活力",
+      "视觉与音乐协作",
+      "国际吸引力"
+    ]
+  }
+}

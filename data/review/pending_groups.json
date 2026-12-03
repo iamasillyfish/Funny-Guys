@@ -1,0 +1,82 @@
+[
+  {
+    "id": "real-0092",
+    "name": "BTS",
+    "originalName": "Bangtan Sonyeondan",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Seoul",
+      "region": "",
+      "country": "South Korea"
+    },
+    "nationalities": [
+      "South Korean"
+    ],
+    "occupation": "K-pop Group",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "K-pop",
+      "Global",
+      "Social Media"
+    ],
+    "achievements": [
+      "Global chart dominance",
+      "Massive international fanbase",
+      "Cultural impact beyond music"
+    ],
+    "signatureTalents": [
+      "Group performance",
+      "Fan engagement",
+      "Artistic production"
+    ],
+    "rarity": "SSR",
+    "sources": [
+      {
+        "title": "BTS",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/BTS"
+      }
+    ]
+  },
+  {
+    "id": "real-0093",
+    "name": "BLACKPINK",
+    "originalName": "Blackpink",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Seoul",
+      "region": "",
+      "country": "South Korea"
+    },
+    "nationalities": [
+      "South Korean"
+    ],
+    "occupation": "K-pop Group",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "K-pop",
+      "Global",
+      "Performance"
+    ],
+    "achievements": [
+      "Record-breaking global success for girl group",
+      "High streaming and chart performance",
+      "Fashion and brand influence"
+    ],
+    "signatureTalents": [
+      "Performance energy",
+      "Visual and musical synergy",
+      "International appeal"
+    ],
+    "rarity": "SSR",
+    "sources": [
+      {
+        "title": "Blackpink",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Blackpink"
+      }
+    ]
+  }
+]

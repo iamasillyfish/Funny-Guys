@@ -1,0 +1,2597 @@
+{
+  "real-0001": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "比勒陀利亚",
+      "region": "豪登省",
+      "country": "南非"
+    },
+    "nationalities": [
+      "南非",
+      "加拿大",
+      "美国"
+    ],
+    "occupation": "企业家",
+    "category": "企业家",
+    "tags": [
+      "科技",
+      "航天",
+      "电动汽车",
+      "创新",
+      "商业"
+    ],
+    "achievements": [
+      "创办 SpaceX 并推进可重复使用火箭技术",
+      "带领特斯拉成为领先的电动汽车企业",
+      "共同创办 PayPal",
+      "收购 Twitter 并将其重组为 X"
+    ],
+    "signatureTalents": [
+      "工程设计",
+      "科技企业战略扩张",
+      "产品构想与迭代"
+    ]
+  },
+  "real-0002": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "亚丁",
+      "region": "亚丁",
+      "country": "也门"
+    },
+    "nationalities": [
+      "印度"
+    ],
+    "occupation": "企业家",
+    "category": "企业家",
+    "tags": [
+      "商业",
+      "能源",
+      "电信",
+      "零售",
+      "企业集团"
+    ],
+    "achievements": [
+      "担任信实工业董事长兼董事总经理",
+      "领导建设贾姆讷格尔大型炼油综合体",
+      "推出 Jio 平台，改变印度移动数据市场",
+      "将信实业务扩展至零售、数字服务与能源"
+    ],
+    "signatureTalents": [
+      "工业项目执行",
+      "集团多元化经营",
+      "市场扩张战略"
+    ]
+  },
+  "real-0003": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "鸟栖市",
+      "region": "佐贺县",
+      "country": "日本"
+    },
+    "nationalities": [
+      "日本"
+    ],
+    "occupation": "企业家",
+    "category": "企业家",
+    "tags": [
+      "科技",
+      "投资",
+      "电信",
+      "人工智能",
+      "风险投资"
+    ],
+    "achievements": [
+      "创办软银集团",
+      "早期大规模投资阿里巴巴",
+      "收购 ARM",
+      "设立软银愿景基金"
+    ],
+    "signatureTalents": [
+      "长期科技投资",
+      "企业收购与整合",
+      "新兴技术战略判断"
+    ]
+  },
+  "real-0004": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "鲁贝",
+      "region": "北部省",
+      "country": "法国"
+    },
+    "nationalities": [
+      "法国"
+    ],
+    "occupation": "企业家",
+    "category": "企业家",
+    "tags": [
+      "奢侈品",
+      "商业",
+      "时尚",
+      "企业集团",
+      "艺术"
+    ],
+    "achievements": [
+      "担任全球大型奢侈品集团 LVMH 董事长兼首席执行官",
+      "推动迪奥转型并扩充集团品牌组合",
+      "推动 LVMH 成为欧元区市值领先企业"
+    ],
+    "signatureTalents": [
+      "奢侈品牌管理",
+      "时尚与零售战略并购",
+      "长期集团建设"
+    ]
+  },
+  "real-0005": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "海得拉巴",
+      "region": "特伦甘纳邦",
+      "country": "印度"
+    },
+    "nationalities": [
+      "印度",
+      "美国"
+    ],
+    "occupation": "企业家",
+    "category": "企业家",
+    "tags": [
+      "科技",
+      "云计算",
+      "软件",
+      "领导力",
+      "商业"
+    ],
+    "achievements": [
+      "担任微软首席执行官兼董事长",
+      "通过 Azure 推动微软向云优先转型",
+      "推动云计算、人工智能与企业服务增长"
+    ],
+    "signatureTalents": [
+      "云平台发展",
+      "组织转型",
+      "企业技术战略"
+    ]
+  },
+  "real-0006": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "卡诺",
+      "region": "卡诺州",
+      "country": "尼日利亚"
+    },
+    "nationalities": [
+      "尼日利亚"
+    ],
+    "occupation": "企业家",
+    "category": "企业家",
+    "tags": [
+      "商业",
+      "制造业",
+      "水泥",
+      "非洲",
+      "慈善"
+    ],
+    "achievements": [
+      "创办并领导丹格特集团",
+      "建立非洲领先的水泥生产能力",
+      "在非洲拓展制糖、盐、面粉及炼油业务"
+    ],
+    "signatureTalents": [
+      "工业制造规模化",
+      "区域市场开拓",
+      "大宗商品业务扩张"
+    ]
+  },
+  "real-0007": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "罗萨里奥",
+      "region": "圣菲省",
+      "country": "阿根廷"
+    },
+    "nationalities": [
+      "阿根廷"
+    ],
+    "occupation": "足球运动员",
+    "category": "运动员",
+    "tags": [
+      "足球",
+      "体育",
+      "世界杯",
+      "金球奖",
+      "组织进攻"
+    ],
+    "achievements": [
+      "获得8次金球奖",
+      "带领阿根廷夺得2022年世界杯冠军",
+      "随巴塞罗那多次赢得欧冠与西甲冠军",
+      "成为巴塞罗那和阿根廷队历史最佳射手"
+    ],
+    "signatureTalents": [
+      "盘带与近距离控球",
+      "组织进攻与视野",
+      "运动战得分"
+    ]
+  },
+  "real-0008": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "丰沙尔",
+      "region": "马德拉",
+      "country": "葡萄牙"
+    },
+    "nationalities": [
+      "葡萄牙"
+    ],
+    "occupation": "足球运动员",
+    "category": "运动员",
+    "tags": [
+      "足球",
+      "体育",
+      "进球",
+      "金球奖",
+      "运动能力"
+    ],
+    "achievements": [
+      "获得5次金球奖",
+      "随曼联和皇家马德里多次赢得欧冠",
+      "成为葡萄牙队历史最佳国际比赛射手",
+      "职业生涯正式比赛进球达到900个"
+    ],
+    "signatureTalents": [
+      "空中争顶与头球",
+      "远射",
+      "身体素质与耐力"
+    ]
+  },
+  "real-0009": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "斯蒂夫尼奇",
+      "region": "赫特福德郡",
+      "country": "英国"
+    },
+    "nationalities": [
+      "英国"
+    ],
+    "occupation": "赛车手",
+    "category": "运动员",
+    "tags": [
+      "一级方程式",
+      "赛车运动",
+      "竞速",
+      "锦标赛",
+      "速度"
+    ],
+    "achievements": [
+      "七次获得一级方程式世界冠军",
+      "创造一级方程式大奖赛获胜纪录",
+      "效力梅赛德斯和法拉利期间取得多次杆位与比赛胜利"
+    ],
+    "signatureTalents": [
+      "比赛策略与超车",
+      "排位赛速度",
+      "赛车调校与适应"
+    ]
+  },
+  "real-0010": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "贝尔格莱德",
+      "region": "贝尔格莱德",
+      "country": "塞尔维亚"
+    },
+    "nationalities": [
+      "塞尔维亚"
+    ],
+    "occupation": "网球运动员",
+    "category": "运动员",
+    "tags": [
+      "网球",
+      "体育",
+      "大满贯",
+      "耐力",
+      "底线打法"
+    ],
+    "achievements": [
+      "获得多项大满贯男单冠军并创造纪录",
+      "多次赢得 ATP 年终总决赛与大师赛",
+      "创造男子网球世界第一在位时长纪录"
+    ],
+    "signatureTalents": [
+      "接发球",
+      "防守覆盖与救球",
+      "长时间比赛中的心理韧性"
+    ]
+  },
+  "real-0011": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "萨吉诺",
+      "region": "密歇根州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "网球运动员",
+    "category": "运动员",
+    "tags": [
+      "网球",
+      "体育",
+      "大满贯",
+      "力量",
+      "运动能力"
+    ],
+    "achievements": [
+      "获得23个大满贯单打冠军（公开赛时代纪录）",
+      "多次获得奥运金牌",
+      "多次获得 WTA 年终世界第一"
+    ],
+    "signatureTalents": [
+      "强力发球",
+      "进攻型底线击球",
+      "身体素质与竞技能力"
+    ]
+  },
+  "real-0012": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "舍伍德康滕特",
+      "region": "特里洛尼区",
+      "country": "牙买加"
+    },
+    "nationalities": [
+      "牙买加"
+    ],
+    "occupation": "短跑运动员",
+    "category": "运动员",
+    "tags": [
+      "田径",
+      "短跑",
+      "奥运会",
+      "速度",
+      "世界纪录"
+    ],
+    "achievements": [
+      "三次获得奥运100米和200米金牌",
+      "保持100米和200米世界纪录",
+      "共获得8枚奥运金牌"
+    ],
+    "signatureTalents": [
+      "加速与最高速度",
+      "短跑技术",
+      "高压环境下的比赛执行"
+    ]
+  },
+  "real-0013": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "西雷丁",
+      "region": "宾夕法尼亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "创作型歌手",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "歌曲创作",
+      "流行音乐",
+      "乡村音乐",
+      "表演"
+    ],
+    "achievements": [
+      "多次获得格莱美年度专辑奖及其他奖项",
+      "专辑和巡演取得破纪录商业成绩",
+      "创作多首跨流派榜单冠军歌曲"
+    ],
+    "signatureTalents": [
+      "叙事型歌曲创作",
+      "跨曲风适应与创新",
+      "现场表演与粉丝互动"
+    ]
+  },
+  "real-0014": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "休斯敦",
+      "region": "得克萨斯州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "歌手",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "节奏布鲁斯",
+      "流行音乐",
+      "表演",
+      "娱乐"
+    ],
+    "achievements": [
+      "获得格莱美奖数量创纪录",
+      "曾任天命真女组合主唱并取得成功的个人事业",
+      "多张专辑登顶公告牌榜单并开展巡演"
+    ],
+    "signatureTalents": [
+      "音域与声音力度",
+      "舞台编排与表演",
+      "专辑构思与制作统筹"
+    ]
+  },
+  "real-0015": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "圣迈克尔",
+      "region": "圣迈克尔",
+      "country": "巴巴多斯"
+    },
+    "nationalities": [
+      "巴巴多斯"
+    ],
+    "occupation": "歌手",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "流行音乐",
+      "节奏布鲁斯",
+      "时尚",
+      "商业"
+    ],
+    "achievements": [
+      "多次获得格莱美奖并推出榜单冠军歌曲",
+      "创立 Fenty Beauty 和 Savage X Fenty",
+      "在音乐与时尚领域具有全球影响力"
+    ],
+    "signatureTalents": [
+      "跨曲风演唱",
+      "品牌建设与时尚设计",
+      "跨文化流行吸引力"
+    ]
+  },
+  "real-0016": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "威奇托",
+      "region": "堪萨斯州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "视频博主",
+    "category": "网红",
+    "tags": [
+      "YouTube",
+      "内容创作",
+      "慈善",
+      "挑战",
+      "商业"
+    ],
+    "achievements": [
+      "个人 YouTube 频道订阅量领先",
+      "制作大型挑战和赠送活动视频",
+      "建立 MrBeast Burger 等商业项目"
+    ],
+    "signatureTalents": [
+      "高制作水准内容创作",
+      "挑战节目观众互动",
+      "病毒式营销与规模化"
+    ]
+  },
+  "real-0017": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "哥德堡",
+      "region": "西约塔兰省",
+      "country": "瑞典"
+    },
+    "nationalities": [
+      "瑞典"
+    ],
+    "occupation": "视频博主",
+    "category": "网红",
+    "tags": [
+      "YouTube",
+      "游戏",
+      "解说",
+      "喜剧",
+      "内容创作"
+    ],
+    "achievements": [
+      "曾拥有订阅量最高的 YouTube 频道",
+      "推动大型游戏解说与实况视频发展",
+      "建立大型网络受众与个人品牌"
+    ],
+    "signatureTalents": [
+      "游戏解说与反应视频",
+      "受众社群建设",
+      "长视频娱乐"
+    ]
+  },
+  "real-0018": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "埃德蒙顿",
+      "region": "艾伯塔省",
+      "country": "加拿大"
+    },
+    "nationalities": [
+      "加拿大"
+    ],
+    "occupation": "心理学家",
+    "category": "哲学家",
+    "tags": [
+      "心理学",
+      "哲学",
+      "作家",
+      "公共知识分子",
+      "自我成长"
+    ],
+    "achievements": [
+      "著有《人生十二法则》等畅销书",
+      "曾任多伦多大学心理学教授",
+      "围绕心理学、文化与责任开展公开演讲"
+    ],
+    "signatureTalents": [
+      "文化与行为的心理学分析",
+      "公开演讲与辩论",
+      "神话、心理学与哲学的综合分析"
+    ]
+  },
+  "real-0019": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "卢布尔雅那",
+      "region": "卢布尔雅那",
+      "country": "斯洛文尼亚"
+    },
+    "nationalities": [
+      "斯洛文尼亚"
+    ],
+    "occupation": "哲学家",
+    "category": "哲学家",
+    "tags": [
+      "哲学",
+      "精神分析",
+      "文化理论",
+      "马克思主义",
+      "黑格尔"
+    ],
+    "achievements": [
+      "著有多部关于拉康、黑格尔与意识形态的书籍",
+      "在卢布尔雅那大学及国际机构从事教学研究",
+      "在欧陆哲学领域具有影响力"
+    ],
+    "signatureTalents": [
+      "拉康精神分析理论",
+      "黑格尔辩证分析",
+      "应用于流行文化的批判理论"
+    ]
+  },
+  "real-0020": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "悉尼",
+      "region": "新南威尔士州",
+      "country": "澳大利亚"
+    },
+    "nationalities": [
+      "澳大利亚"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "成人娱乐",
+      "表演",
+      "奖项",
+      "导演",
+      "公共倡议"
+    ],
+    "achievements": [
+      "连续三年获得 AVN 年度最佳女演员奖",
+      "入选 AVN 和 XRCO 名人堂",
+      "以一等荣誉完成性别研究学业并发表相关学术研究"
+    ],
+    "signatureTalents": [
+      "影视表演",
+      "行业导演与制作",
+      "公共倡议与行业分析"
+    ]
+  },
+  "real-0021": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "",
+      "region": "",
+      "country": "法国"
+    },
+    "nationalities": [
+      "法国",
+      "美国"
+    ],
+    "occupation": "成人内容创作者",
+    "category": "成人影视演员",
+    "tags": [
+      "OnlyFans",
+      "Pornhub",
+      "成人内容",
+      "社交媒体"
+    ],
+    "achievements": [
+      "在所属平台获得大量观看和较高排名",
+      "在 X 拥有大量关注者",
+      "通过订阅平台建立独立内容业务"
+    ],
+    "signatureTalents": [
+      "高产量内容制作",
+      "粉丝互动与合作",
+      "多平台分发"
+    ]
+  },
+  "real-0022": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "迈阿密",
+      "region": "佛罗里达州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "内容创作者",
+    "category": "成人影视演员",
+    "tags": [
+      "OnlyFans",
+      "TikTok",
+      "社交媒体",
+      "网红"
+    ],
+    "achievements": [
+      "据报道订阅平台总收入超过1亿美元",
+      "在 TikTok 和 Instagram 实现病毒式增长",
+      "共同创办创作者团体 Bop House"
+    ],
+    "signatureTalents": [
+      "短视频传播",
+      "个人品牌建设",
+      "独立内容变现"
+    ]
+  },
+  "real-0023": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "洛杉矶",
+      "region": "加利福尼亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "成人影视",
+      "Pornhub",
+      "角色扮演",
+      "社交媒体"
+    ],
+    "achievements": [
+      "获得多项行业奖项",
+      "曾获平台独家合作及较高排名",
+      "在 Twitch 等平台具有较强影响力"
+    ],
+    "signatureTalents": [
+      "影视表演",
+      "角色扮演与宅文化内容",
+      "跨平台受众互动"
+    ]
+  },
+  "real-0024": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "",
+      "region": "",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "Pornhub",
+      "成人影视",
+      "男性演员"
+    ],
+    "achievements": [
+      "在平台年度回顾中位列男性演员前列",
+      "保持较高搜索与观看数据"
+    ],
+    "signatureTalents": [
+      "影视表演",
+      "多类型表演",
+      "受众吸引力"
+    ]
+  },
+  "real-0025": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "匹兹堡",
+      "region": "宾夕法尼亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "成人影视",
+      "Pornhub",
+      "标志性"
+    ],
+    "achievements": [
+      "长期位列男性演员前列",
+      "获得多项行业奖项",
+      "标志性光头形象具有较高辨识度"
+    ],
+    "signatureTalents": [
+      "持续表演能力",
+      "个人形象品牌化",
+      "高产量制作"
+    ]
+  },
+  "real-0026": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "迈阿密海滩",
+      "region": "佛罗里达州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "成人影视",
+      "AVN奖项",
+      "OnlyFans"
+    ],
+    "achievements": [
+      "多次获得行业年度女演员奖",
+      "获得较高商业与搜索热度",
+      "成功转向独立内容创作"
+    ],
+    "signatureTalents": [
+      "镜头表现力",
+      "行业奖项表现",
+      "面向粉丝的内容制作"
+    ]
+  },
+  "real-0027": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "贝鲁特",
+      "region": "",
+      "country": "黎巴嫩"
+    },
+    "nationalities": [
+      "黎巴嫩",
+      "美国"
+    ],
+    "occupation": "成人影视演员／网络红人",
+    "category": "成人影视演员",
+    "tags": [
+      "成人影视",
+      "社交媒体",
+      "标志性"
+    ],
+    "achievements": [
+      "职业生涯短暂但具有较高辨识度",
+      "持续受到大众关注",
+      "转向评论与品牌合作"
+    ],
+    "signatureTalents": [
+      "文化辨识度",
+      "公共评论",
+      "品牌影响力维持"
+    ]
+  },
+  "real-0028": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "芝加哥",
+      "region": "伊利诺伊州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "成人影视",
+      "Pornhub",
+      "社交媒体"
+    ],
+    "achievements": [
+      "获得多项排名与奖项",
+      "退出全职表演后仍有较高搜索热度",
+      "具有较强社交媒体影响力"
+    ],
+    "signatureTalents": [
+      "镜头表现力",
+      "品牌管理",
+      "受众留存"
+    ]
+  },
+  "real-0029": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "迈阿密",
+      "region": "佛罗里达州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "成人影视",
+      "AVN",
+      "Pornhub"
+    ],
+    "achievements": [
+      "获得多项 AVN 奖项",
+      "保持较高行业排名",
+      "拥有大量受欢迎的作品"
+    ],
+    "signatureTalents": [
+      "多类型表演",
+      "行业奖项表现",
+      "粉丝吸引力"
+    ]
+  },
+  "real-0030": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "斯台普尔福德",
+      "region": "诺丁汉郡",
+      "country": "英国"
+    },
+    "nationalities": [
+      "英国"
+    ],
+    "occupation": "成人内容创作者",
+    "category": "成人影视演员",
+    "tags": [
+      "OnlyFans",
+      "Pornhub",
+      "病毒式传播"
+    ],
+    "achievements": [
+      "在相关内容平台迅速走红",
+      "近年来获得较高观看量"
+    ],
+    "signatureTalents": [
+      "病毒式内容创作",
+      "社交媒体增长"
+    ]
+  },
+  "real-0031": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "",
+      "region": "德比郡",
+      "country": "英国"
+    },
+    "nationalities": [
+      "英国"
+    ],
+    "occupation": "成人内容创作者",
+    "category": "成人影视演员",
+    "tags": [
+      "OnlyFans",
+      "Pornhub",
+      "挑战"
+    ],
+    "achievements": [
+      "制作受到广泛关注的挑战内容",
+      "在相关平台获得较高排名"
+    ],
+    "signatureTalents": [
+      "挑战类内容制作",
+      "受众互动"
+    ]
+  },
+  "real-0032": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "鄂木斯克",
+      "region": "",
+      "country": "俄罗斯"
+    },
+    "nationalities": [
+      "俄罗斯"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "成人影视",
+      "Pornhub",
+      "OnlyFans"
+    ],
+    "achievements": [
+      "在相关平台获得较高排名",
+      "拥有国际知名度"
+    ],
+    "signatureTalents": [
+      "镜头表现力",
+      "持续内容制作"
+    ]
+  },
+  "real-0033": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "麦迪逊海茨",
+      "region": "密歇根州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "细分成人影视类别",
+      "成人影视",
+      "OnlyFans"
+    ],
+    "achievements": [
+      "长期从业并取得商业成绩",
+      "建立独立内容业务"
+    ],
+    "signatureTalents": [
+      "细分领域领导力",
+      "经营管理"
+    ]
+  },
+  "real-0034": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "罗利",
+      "region": "北卡罗来纳州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "细分成人影视类别",
+      "成人影视",
+      "商业"
+    ],
+    "achievements": [
+      "获得多项奖项及较高排名",
+      "建立个人品牌与商业项目"
+    ],
+    "signatureTalents": [
+      "持续表演能力",
+      "行业创业"
+    ]
+  },
+  "real-0035": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "休斯敦",
+      "region": "得克萨斯州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "主播／内容创作者",
+    "category": "网红",
+    "tags": [
+      "Twitch",
+      "OnlyFans",
+      "ASMR",
+      "游戏"
+    ],
+    "achievements": [
+      "女性 Twitch 主播中的数据表现领先",
+      "据报道获得较高订阅平台收入",
+      "取得多平台发展成绩"
+    ],
+    "signatureTalents": [
+      "直播互动",
+      "多样化内容",
+      "内容变现"
+    ]
+  },
+  "real-0036": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "布鲁克林",
+      "region": "纽约州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "主播",
+    "category": "网红",
+    "tags": [
+      "Twitch",
+      "YouTube",
+      "喜剧",
+      "户外实况"
+    ],
+    "achievements": [
+      "曾取得 Twitch 订阅人数领先成绩",
+      "创造同时在线观看及订阅纪录",
+      "获得年度主播奖"
+    ],
+    "signatureTalents": [
+      "直播喜剧与户外内容",
+      "社群建设",
+      "传播热点制造"
+    ]
+  },
+  "real-0037": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "辛辛那提",
+      "region": "俄亥俄州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "主播／视频博主",
+    "category": "网红",
+    "tags": [
+      "YouTube",
+      "户外实况",
+      "足球",
+      "病毒式传播"
+    ],
+    "achievements": [
+      "在全球户外直播领域获得大量关注",
+      "YouTube 订阅量快速增长",
+      "制造多个国际传播热点"
+    ],
+    "signatureTalents": [
+      "高能量户外直播",
+      "受众互动",
+      "病毒式传播"
+    ]
+  },
+  "real-0038": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "",
+      "region": "",
+      "country": "摩洛哥"
+    },
+    "nationalities": [
+      "摩洛哥",
+      "加拿大"
+    ],
+    "occupation": "主播",
+    "category": "网红",
+    "tags": [
+      "Twitch",
+      "游戏",
+      "YouTube",
+      "OfflineTV"
+    ],
+    "achievements": [
+      "女性 Twitch 主播关注量领先",
+      "共同创办 OfflineTV",
+      "入选福布斯30岁以下精英榜"
+    ],
+    "signatureTalents": [
+      "长时间游戏与聊天直播",
+      "社群管理",
+      "品牌建设"
+    ]
+  },
+  "real-0039": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "拉瓦尔",
+      "region": "魁北克省",
+      "country": "加拿大"
+    },
+    "nationalities": [
+      "加拿大"
+    ],
+    "occupation": "主播",
+    "category": "网红",
+    "tags": [
+      "Twitch",
+      "Kick",
+      "游戏",
+      "聊天直播"
+    ],
+    "achievements": [
+      "收入领先的主播之一",
+      "获得大量同时在线观看纪录",
+      "成功实现平台迁移"
+    ],
+    "signatureTalents": [
+      "长时间反应与聊天内容",
+      "高互动",
+      "娱乐节奏控制"
+    ]
+  },
+  "real-0040": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "檀香山",
+      "region": "夏威夷州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "视频博主",
+    "category": "网红",
+    "tags": [
+      "YouTube",
+      "游戏",
+      "恐怖游戏",
+      "喜剧"
+    ],
+    "achievements": [
+      "拥有数千万 YouTube 订阅者",
+      "推动游戏实况与反应视频发展",
+      "成功开展独立制作项目"
+    ],
+    "signatureTalents": [
+      "反应与故事叙述",
+      "受众忠诚度",
+      "持续内容创作"
+    ]
+  },
+  "real-0041": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "诺沃克",
+      "region": "康涅狄格州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "短视频创作者／网络红人",
+    "category": "网红",
+    "tags": [
+      "TikTok",
+      "舞蹈",
+      "社交媒体",
+      "网红"
+    ],
+    "achievements": [
+      "TikTok 关注量领先的账号之一",
+      "获得大型品牌合作与媒体曝光",
+      "影响短视频文化"
+    ],
+    "signatureTalents": [
+      "舞蹈内容",
+      "趋势创造",
+      "跨平台增长"
+    ]
+  },
+  "real-0042": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "达喀尔",
+      "region": "",
+      "country": "塞内加尔"
+    },
+    "nationalities": [
+      "塞内加尔",
+      "意大利"
+    ],
+    "occupation": "短视频创作者",
+    "category": "网红",
+    "tags": [
+      "TikTok",
+      "喜剧",
+      "无声喜剧",
+      "病毒式传播"
+    ],
+    "achievements": [
+      "曾为 TikTok 关注人数最多的账号",
+      "无声喜剧风格获全球认可",
+      "开展品牌合作"
+    ],
+    "signatureTalents": [
+      "无声反应喜剧",
+      "跨文化幽默",
+      "极简内容制作"
+    ]
+  },
+  "real-0043": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "拉斐特",
+      "region": "路易斯安那州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "短视频创作者／女演员",
+    "category": "网红",
+    "tags": [
+      "TikTok",
+      "舞蹈",
+      "演戏",
+      "网红"
+    ],
+    "achievements": [
+      "在 TikTok 实现快速增长",
+      "拓展至表演与音乐",
+      "获得大型品牌合作"
+    ],
+    "signatureTalents": [
+      "舞蹈与趋势内容",
+      "跨媒体拓展"
+    ]
+  },
+  "real-0044": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "圣法比安",
+      "region": "邦阿西楠省",
+      "country": "菲律宾"
+    },
+    "nationalities": [
+      "菲律宾",
+      "美国"
+    ],
+    "occupation": "短视频创作者／歌手",
+    "category": "网红",
+    "tags": [
+      "TikTok",
+      "音乐",
+      "病毒式传播"
+    ],
+    "achievements": [
+      "在 TikTok 获得病毒式传播",
+      "发行音乐并取得榜单成绩"
+    ],
+    "signatureTalents": [
+      "对口型与表演内容",
+      "向音乐领域转型"
+    ]
+  },
+  "real-0045": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "波特兰",
+      "region": "俄勒冈州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "视频博主／电影制作人",
+    "category": "网红",
+    "tags": [
+      "YouTube",
+      "TikTok",
+      "魔术",
+      "视觉特效"
+    ],
+    "achievements": [
+      "数字魔术与视觉特效内容广泛传播",
+      "拥有大量跨平台关注者"
+    ],
+    "signatureTalents": [
+      "视觉特效魔术",
+      "短视频叙事"
+    ]
+  },
+  "real-0046": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "新泽西州",
+      "region": "新泽西州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "细分成人影视类别",
+      "成人影视",
+      "OnlyFans"
+    ],
+    "achievements": [
+      "在细分领域获得较高排名",
+      "持续独立内容制作"
+    ],
+    "signatureTalents": [
+      "细分领域表演",
+      "内容制作"
+    ]
+  },
+  "real-0047": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "丰特奈苏布瓦",
+      "region": "瓦勒德马恩省",
+      "country": "法国"
+    },
+    "nationalities": [
+      "法国",
+      "美国"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "成人影视",
+      "Pornhub",
+      "细分成人影视类别"
+    ],
+    "achievements": [
+      "长期从业并获得多项奖项",
+      "保持较高行业排名"
+    ],
+    "signatureTalents": [
+      "多类型表演",
+      "行业持续性"
+    ]
+  },
+  "real-0048": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "摩苏尔",
+      "region": "",
+      "country": "伊拉克"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "Pornhub",
+      "细分成人影视类别",
+      "成人影视"
+    ],
+    "achievements": [
+      "获得平台奖项认可",
+      "拥有较高观看量"
+    ],
+    "signatureTalents": [
+      "细分领域表演"
+    ]
+  },
+  "real-0049": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "韦斯特莱克",
+      "region": "俄亥俄州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "视频博主／网络红人",
+    "category": "网红",
+    "tags": [
+      "YouTube",
+      "拳击",
+      "社交媒体",
+      "商业"
+    ],
+    "achievements": [
+      "早期 YouTube 事业取得巨大成功",
+      "参与高关注度拳击与媒体活动",
+      "开展商业项目"
+    ],
+    "signatureTalents": [
+      "病毒式内容创作",
+      "跨行业拓展",
+      "受众互动"
+    ]
+  },
+  "real-0050": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "奥兰多",
+      "region": "佛罗里达州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "视频博主／主播",
+    "category": "网红",
+    "tags": [
+      "YouTube",
+      "Minecraft",
+      "游戏",
+      "病毒式传播"
+    ],
+    "achievements": [
+      "Minecraft 内容取得巨大成功",
+      "视频获得破纪录传播",
+      "从匿名创作发展到公开身份并积累大量关注"
+    ],
+    "signatureTalents": [
+      "Minecraft 游戏与故事叙述",
+      "病毒式营销",
+      "社群建设"
+    ]
+  },
+  "real-0051": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "叶卡捷琳堡",
+      "region": "斯维尔德洛夫斯克州",
+      "country": "俄罗斯"
+    },
+    "nationalities": [
+      "俄罗斯"
+    ],
+    "occupation": "成人影视演员／角色扮演者",
+    "category": "成人影视演员",
+    "tags": [
+      "Pornhub",
+      "角色扮演",
+      "OnlyFans",
+      "业余创作"
+    ],
+    "achievements": [
+      "获得多项角色扮演及业余创作者行业奖项",
+      "在相关平台排名领先",
+      "获得 AVN 粉丝奖"
+    ],
+    "signatureTalents": [
+      "角色扮演主题内容制作",
+      "高产量制作",
+      "跨平台受众建设"
+    ]
+  },
+  "real-0052": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "博因顿海滩",
+      "region": "佛罗里达州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "说唱歌手／内容创作者",
+    "category": "成人影视演员",
+    "tags": [
+      "OnlyFans",
+      "说唱",
+      "社交媒体",
+      "网红"
+    ],
+    "achievements": [
+      "据报道取得较高订阅平台收入",
+      "早期网络内容广泛传播",
+      "拓展音乐事业"
+    ],
+    "signatureTalents": [
+      "病毒式个人品牌建设",
+      "多平台变现",
+      "公众形象管理"
+    ]
+  },
+  "real-0053": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "奥兰治县",
+      "region": "加利福尼亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "视频博主／内容创作者",
+    "category": "网红",
+    "tags": [
+      "YouTube",
+      "OnlyFans",
+      "Twitch",
+      "网红"
+    ],
+    "achievements": [
+      "据报道取得较高订阅平台收入",
+      "YouTube 与直播事业取得成功",
+      "开展品牌合作"
+    ],
+    "signatureTalents": [
+      "跨平台内容创作",
+      "受众互动",
+      "变现策略"
+    ]
+  },
+  "real-0054": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "洛杉矶",
+      "region": "加利福尼亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "Pornhub",
+      "成人影视",
+      "新人"
+    ],
+    "achievements": [
+      "获得行业奖项认可，包括最受欢迎女性新人",
+      "排名快速上升"
+    ],
+    "signatureTalents": [
+      "影视表演",
+      "社交媒体影响力"
+    ]
+  },
+  "real-0055": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "克劳利",
+      "region": "英格兰",
+      "country": "英国"
+    },
+    "nationalities": [
+      "英国"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "Pornhub",
+      "新人",
+      "成人影视"
+    ],
+    "achievements": [
+      "获得平台最受欢迎女性新人奖"
+    ],
+    "signatureTalents": [
+      "镜头表现力",
+      "快速进入行业"
+    ]
+  },
+  "real-0056": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "麦德林",
+      "region": "安蒂奥基亚省",
+      "country": "哥伦比亚"
+    },
+    "nationalities": [
+      "哥伦比亚"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "Pornhub",
+      "成人影视",
+      "细分表演类别"
+    ],
+    "achievements": [
+      "获得细分表演类别奖项认可",
+      "取得较高排名"
+    ],
+    "signatureTalents": [
+      "细分领域表演",
+      "受众吸引力"
+    ]
+  },
+  "real-0057": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "蒙特利尔",
+      "region": "魁北克省",
+      "country": "加拿大"
+    },
+    "nationalities": [
+      "加拿大"
+    ],
+    "occupation": "成人影视演员",
+    "category": "成人影视演员",
+    "tags": [
+      "Pornhub",
+      "同性题材",
+      "成人影视"
+    ],
+    "achievements": [
+      "获得平台特定类别最受欢迎演员奖"
+    ],
+    "signatureTalents": [
+      "细分领域表演",
+      "高观看量"
+    ]
+  },
+  "real-0058": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "底特律",
+      "region": "密歇根州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "主播",
+    "category": "网红",
+    "tags": [
+      "Twitch",
+      "Fortnite",
+      "游戏",
+      "直播或流媒体"
+    ],
+    "achievements": [
+      "推动 Fortnite 游戏直播走向主流",
+      "早期 Twitch 关注量巨大",
+      "获得知名品牌合作"
+    ],
+    "signatureTalents": [
+      "游戏直播娱乐",
+      "受众增长",
+      "跨平台影响力"
+    ]
+  },
+  "real-0059": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "摩西湖",
+      "region": "华盛顿州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "主播／视频博主",
+    "category": "网红",
+    "tags": [
+      "Twitch",
+      "YouTube",
+      "游戏",
+      "100 Thieves"
+    ],
+    "achievements": [
+      "共同持有100 Thieves",
+      "在 Twitch 与 YouTube 拥有大量关注者",
+      "获得多项直播奖项"
+    ],
+    "signatureTalents": [
+      "直播互动",
+      "多样化内容",
+      "电竞商业参与"
+    ]
+  },
+  "real-0060": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "新不伦瑞克市",
+      "region": "新泽西州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国",
+      "土耳其"
+    ],
+    "occupation": "主播／政治评论员",
+    "category": "网红",
+    "tags": [
+      "Twitch",
+      "政治评论",
+      "聊天直播"
+    ],
+    "achievements": [
+      "拥有规模领先的政治评论直播频道之一",
+      "同时在线观看人数较高",
+      "具有跨平台影响力"
+    ],
+    "signatureTalents": [
+      "实时政治评论",
+      "观众辩论与互动",
+      "长时间直播"
+    ]
+  },
+  "real-0061": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "南加州",
+      "region": "加利福尼亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "主播",
+    "category": "网红",
+    "tags": [
+      "Twitch",
+      "Among Us",
+      "综合直播",
+      "OfflineTV"
+    ],
+    "achievements": [
+      "在 Among Us 热潮期间迅速增长",
+      "拥有积极的社群口碑",
+      "保持较高观看量"
+    ],
+    "signatureTalents": [
+      "友好风格综合直播",
+      "社群建设",
+      "合作内容创作"
+    ]
+  },
+  "real-0062": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "墨西卡利",
+      "region": "下加利福尼亚州",
+      "country": "墨西哥"
+    },
+    "nationalities": [
+      "墨西哥"
+    ],
+    "occupation": "短视频创作者／网络红人",
+    "category": "网红",
+    "tags": [
+      "TikTok",
+      "YouTube",
+      "网红",
+      "西语内容"
+    ],
+    "achievements": [
+      "拉丁美洲 TikTok 关注量领先的账号之一",
+      "成功拓展 YouTube 和品牌业务"
+    ],
+    "signatureTalents": [
+      "短视频创作",
+      "西语市场受众增长",
+      "个人品牌建设"
+    ]
+  },
+  "real-0063": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "加拉加斯",
+      "region": "",
+      "country": "委内瑞拉"
+    },
+    "nationalities": [
+      "委内瑞拉",
+      "美国",
+      "意大利"
+    ],
+    "occupation": "视频博主／网络红人",
+    "category": "网红",
+    "tags": [
+      "YouTube",
+      "TikTok",
+      "喜剧",
+      "网红"
+    ],
+    "achievements": [
+      "早期 YouTube 喜剧取得成功",
+      "拥有大量跨平台关注者",
+      "开展音乐和品牌项目"
+    ],
+    "signatureTalents": [
+      "喜剧短剧",
+      "病毒式短视频",
+      "跨平台增长"
+    ]
+  },
+  "real-0064": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "蒙特雷",
+      "region": "新莱昂州",
+      "country": "墨西哥"
+    },
+    "nationalities": [
+      "墨西哥"
+    ],
+    "occupation": "短视频创作者",
+    "category": "网红",
+    "tags": [
+      "TikTok",
+      "网红",
+      "西语内容"
+    ],
+    "achievements": [
+      "拥有大量 TikTok 关注者",
+      "在拉美社交媒体具有影响力"
+    ],
+    "signatureTalents": [
+      "病毒式短视频",
+      "受众互动"
+    ]
+  },
+  "real-0065": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "米拉马尔",
+      "region": "佛罗里达州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "歌手／网络红人",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "TikTok",
+      "社交媒体",
+      "流行音乐"
+    ],
+    "achievements": [
+      "推出多首榜单冠军单曲",
+      "在 TikTok 和社交媒体拥有较强影响力",
+      "音乐事业取得成功"
+    ],
+    "signatureTalents": [
+      "流行音乐表演",
+      "社交媒体内容制作",
+      "品牌合作"
+    ]
+  },
+  "real-0066": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "海沃德",
+      "region": "加利福尼亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国",
+      "加拿大",
+      "萨摩亚"
+    ],
+    "occupation": "演员／摔角运动员",
+    "category": "艺术家",
+    "tags": [
+      "演戏",
+      "摔角",
+      "社交媒体",
+      "商业"
+    ],
+    "achievements": [
+      "入选高收入演员榜单",
+      "在 WWE 取得成功",
+      "参与大型电影系列并拥有社交媒体影响力"
+    ],
+    "signatureTalents": [
+      "银幕表现力",
+      "身体表演",
+      "公众品牌建设"
+    ]
+  },
+  "real-0067": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "费城",
+      "region": "宾夕法尼亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "演员／说唱歌手",
+    "category": "艺术家",
+    "tags": [
+      "演戏",
+      "音乐",
+      "社交媒体",
+      "喜剧"
+    ],
+    "achievements": [
+      "获得奥斯卡奖",
+      "电影取得突出商业票房成绩",
+      "长期从事音乐和电影事业"
+    ],
+    "signatureTalents": [
+      "多类型演技",
+      "喜剧与音乐表演",
+      "公众形象塑造"
+    ]
+  },
+  "real-0068": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "洛杉矶",
+      "region": "加利福尼亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "歌手／歌曲创作者",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "流行音乐",
+      "格莱美",
+      "社交媒体"
+    ],
+    "achievements": [
+      "获得多项格莱美奖",
+      "取得突出商业成绩",
+      "在音乐和时尚领域具有文化影响力"
+    ],
+    "signatureTalents": [
+      "歌曲创作",
+      "声乐表演",
+      "艺术方向把控"
+    ]
+  },
+  "real-0069": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "大草原城",
+      "region": "得克萨斯州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "歌手／女演员",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "演戏",
+      "社交媒体",
+      "Rare Beauty"
+    ],
+    "achievements": [
+      "音乐和表演事业取得成功",
+      "建立美妆品牌 Rare Beauty",
+      "具有较强社交媒体影响力"
+    ],
+    "signatureTalents": [
+      "音乐表演",
+      "演技",
+      "美妆创业"
+    ]
+  },
+  "real-0070": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "麦德林",
+      "region": "安蒂奥基亚省",
+      "country": "哥伦比亚"
+    },
+    "nationalities": [
+      "哥伦比亚"
+    ],
+    "occupation": "歌手",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "雷鬼顿",
+      "拉丁音乐",
+      "社交媒体"
+    ],
+    "achievements": [
+      "拉丁音乐事业取得全球成功",
+      "多张专辑和单曲登顶榜单",
+      "具有较强社交媒体影响力"
+    ],
+    "signatureTalents": [
+      "声乐表演",
+      "歌曲创作",
+      "舞台表现力"
+    ]
+  },
+  "real-0071": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "巴兰基亚",
+      "region": "大西洋省",
+      "country": "哥伦比亚"
+    },
+    "nationalities": [
+      "哥伦比亚"
+    ],
+    "occupation": "歌手／歌曲创作者",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "流行音乐",
+      "拉丁音乐",
+      "舞蹈"
+    ],
+    "achievements": [
+      "获得多项格莱美奖并成为全球音乐代表人物",
+      "取得突出商业成绩",
+      "文化影响力延续数十年"
+    ],
+    "signatureTalents": [
+      "音域",
+      "舞蹈与表演",
+      "歌曲创作"
+    ]
+  },
+  "real-0074": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "阿克伦",
+      "region": "俄亥俄州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "篮球运动员",
+    "category": "运动员",
+    "tags": [
+      "篮球",
+      "NBA",
+      "体育",
+      "商业"
+    ],
+    "achievements": [
+      "获得多次 NBA 总冠军与最有价值球员奖",
+      "成为历史得分领先者",
+      "开展篮球之外的商业项目"
+    ],
+    "signatureTalents": [
+      "全面篮球技术",
+      "领导力",
+      "职业持续性"
+    ]
+  },
+  "real-0076": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "巴塞尔",
+      "region": "",
+      "country": "瑞士"
+    },
+    "nationalities": [
+      "瑞士"
+    ],
+    "occupation": "网球运动员",
+    "category": "运动员",
+    "tags": [
+      "网球",
+      "体育",
+      "大满贯"
+    ],
+    "achievements": [
+      "获得20个大满贯冠军",
+      "曾创造世界第一在位时长纪录",
+      "以优雅球风获得认可"
+    ],
+    "signatureTalents": [
+      "技术能力",
+      "优雅与稳定性",
+      "体育精神"
+    ]
+  },
+  "real-0079": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "布鲁克林",
+      "region": "纽约州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "篮球运动员／商人",
+    "category": "运动员",
+    "tags": [
+      "篮球",
+      "NBA",
+      "体育",
+      "商业"
+    ],
+    "achievements": [
+      "获得6次 NBA 总冠军",
+      "获得5次最有价值球员奖",
+      "建立全球品牌与商业体系"
+    ],
+    "signatureTalents": [
+      "竞技统治力",
+      "关键时刻表现",
+      "品牌建设"
+    ]
+  },
+  "real-0082": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "伦敦",
+      "region": "英格兰",
+      "country": "英国"
+    },
+    "nationalities": [
+      "英国"
+    ],
+    "occupation": "歌手／歌曲创作者",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "灵魂乐",
+      "流行音乐",
+      "声乐"
+    ],
+    "achievements": [
+      "获得多项格莱美奖",
+      "专辑销量巨大",
+      "声乐表演具有辨识度"
+    ],
+    "signatureTalents": [
+      "音域与情感表达",
+      "歌曲创作",
+      "现场表演"
+    ]
+  },
+  "real-0083": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "哈利法克斯",
+      "region": "西约克郡",
+      "country": "英国"
+    },
+    "nationalities": [
+      "英国"
+    ],
+    "occupation": "歌手／歌曲创作者",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "流行音乐",
+      "民谣",
+      "歌曲创作"
+    ],
+    "achievements": [
+      "在全球音乐榜单取得成功",
+      "巡演创造纪录",
+      "高产歌曲创作"
+    ],
+    "signatureTalents": [
+      "歌曲创作",
+      "原声乐器表演",
+      "现场循环录音"
+    ]
+  },
+  "real-0084": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "多伦多",
+      "region": "安大略省",
+      "country": "加拿大"
+    },
+    "nationalities": [
+      "加拿大",
+      "美国"
+    ],
+    "occupation": "说唱歌手／歌手",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "嘻哈",
+      "节奏布鲁斯",
+      "直播或流媒体"
+    ],
+    "achievements": [
+      "创造多项榜单纪录",
+      "流媒体播放量高",
+      "在嘻哈文化中具有影响力"
+    ],
+    "signatureTalents": [
+      "歌词与旋律",
+      "热门歌曲制作",
+      "品牌建设"
+    ]
+  },
+  "real-0085": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "多伦多",
+      "region": "安大略省",
+      "country": "加拿大"
+    },
+    "nationalities": [
+      "加拿大"
+    ],
+    "occupation": "歌手／歌曲创作者",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "节奏布鲁斯",
+      "流行音乐",
+      "表演"
+    ],
+    "achievements": [
+      "多张专辑登顶榜单",
+      "获得格莱美奖",
+      "现场表演具有辨识度"
+    ],
+    "signatureTalents": [
+      "声乐风格",
+      "艺术构想",
+      "热门歌曲制作"
+    ]
+  },
+  "real-0086": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "博卡拉顿",
+      "region": "佛罗里达州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "歌手／女演员",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "流行音乐",
+      "声乐",
+      "社交媒体"
+    ],
+    "achievements": [
+      "多次取得榜单成功",
+      "声乐能力获得认可",
+      "具有文化影响力"
+    ],
+    "signatureTalents": [
+      "音域",
+      "流行音乐表演",
+      "粉丝连接"
+    ]
+  },
+  "real-0088": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "纽约市",
+      "region": "纽约州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "歌手／女演员",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "流行音乐",
+      "表演",
+      "演戏"
+    ],
+    "achievements": [
+      "获得多项格莱美及奥斯卡认可",
+      "推出标志性表演和专辑",
+      "具有文化影响力"
+    ],
+    "signatureTalents": [
+      "多样化声乐",
+      "戏剧化表演",
+      "艺术风格再造"
+    ]
+  },
+  "real-0089": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "亚特兰大",
+      "region": "佐治亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "说唱歌手／制作人",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "嘻哈",
+      "制作",
+      "时尚"
+    ],
+    "achievements": [
+      "获得多项格莱美奖",
+      "推出具有影响力的专辑",
+      "在时尚与音乐制作领域具有影响力"
+    ],
+    "signatureTalents": [
+      "音乐制作",
+      "艺术构想",
+      "文化影响力"
+    ]
+  },
+  "real-0090": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "康普顿",
+      "region": "加利福尼亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "说唱歌手",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "嘻哈",
+      "歌词创作",
+      "普利策奖"
+    ],
+    "achievements": [
+      "获得普利策音乐奖",
+      "获得多项格莱美奖",
+      "获得评论界与商业市场认可"
+    ],
+    "signatureTalents": [
+      "歌词创作",
+      "故事叙述",
+      "艺术深度"
+    ]
+  },
+  "real-0091": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "维加巴哈",
+      "region": "",
+      "country": "波多黎各"
+    },
+    "nationalities": [
+      "波多黎各"
+    ],
+    "occupation": "说唱歌手／歌手",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "雷鬼顿",
+      "拉丁陷阱音乐",
+      "直播或流媒体"
+    ],
+    "achievements": [
+      "创造全球流媒体纪录",
+      "多张专辑登顶榜单",
+      "取得跨文化传播成功"
+    ],
+    "signatureTalents": [
+      "融合音乐流派",
+      "声乐风格",
+      "文化表达"
+    ]
+  },
+  "real-0094": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "夸克敦",
+      "region": "宾夕法尼亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "歌手／女演员",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "流行音乐",
+      "演戏",
+      "社交媒体"
+    ],
+    "achievements": [
+      "流行音乐事业取得突出成绩",
+      "开展演员事业",
+      "具有较强社交媒体影响力"
+    ],
+    "signatureTalents": [
+      "声乐表演",
+      "歌曲创作",
+      "多媒体事业发展"
+    ]
+  },
+  "real-0095": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "特梅库拉",
+      "region": "加利福尼亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "歌手／歌曲创作者",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "流行音乐",
+      "歌曲创作",
+      "格莱美"
+    ],
+    "achievements": [
+      "首张专辑取得成功",
+      "获得格莱美奖",
+      "早期作品产生文化影响"
+    ],
+    "signatureTalents": [
+      "歌曲创作",
+      "情感化演唱",
+      "热门歌曲创作"
+    ]
+  },
+  "real-0096": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "洛杉矶",
+      "region": "加利福尼亚州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国",
+      "南非"
+    ],
+    "occupation": "说唱歌手／歌手",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "说唱",
+      "流行音乐",
+      "表演"
+    ],
+    "achievements": [
+      "推出榜单冠军歌曲",
+      "形成独特艺术风格",
+      "具有鲜明视觉与表演特色"
+    ],
+    "signatureTalents": [
+      "跨流派表现",
+      "创意方向把控",
+      "病毒式传播吸引力"
+    ]
+  },
+  "real-0097": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "圣安东尼奥",
+      "region": "得克萨斯州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "说唱歌手",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "说唱",
+      "嘻哈",
+      "表演"
+    ],
+    "achievements": [
+      "获得多项格莱美奖",
+      "取得榜单成绩",
+      "在嘻哈文化中具有影响力"
+    ],
+    "signatureTalents": [
+      "说唱表演",
+      "歌词表达",
+      "舞台表现力"
+    ]
+  },
+  "real-0098": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "西班牙港",
+      "region": "",
+      "country": "特立尼达和多巴哥"
+    },
+    "nationalities": [
+      "特立尼达和多巴哥",
+      "美国"
+    ],
+    "occupation": "说唱歌手／歌手",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "说唱",
+      "嘻哈",
+      "表演"
+    ],
+    "achievements": [
+      "创造女性说唱歌手榜单纪录",
+      "具有文化影响力",
+      "长期保持职业竞争力"
+    ],
+    "signatureTalents": [
+      "多样化说唱",
+      "人物形象塑造",
+      "热门歌曲制作"
+    ]
+  },
+  "real-0099": {
+    "gender": "女",
+    "birthPlace": {
+      "city": "华盛顿高地",
+      "region": "纽约州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国",
+      "多米尼加"
+    ],
+    "occupation": "说唱歌手",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "说唱",
+      "嘻哈",
+      "社交媒体"
+    ],
+    "achievements": [
+      "取得榜单冠军成绩",
+      "获得格莱美奖",
+      "具有较强社交媒体和品牌影响力"
+    ],
+    "signatureTalents": [
+      "说唱表达",
+      "公众个性",
+      "热门歌曲合作"
+    ]
+  },
+  "real-0100": {
+    "gender": "男",
+    "birthPlace": {
+      "city": "锡拉丘兹",
+      "region": "纽约州",
+      "country": "美国"
+    },
+    "nationalities": [
+      "美国"
+    ],
+    "occupation": "歌手／说唱歌手",
+    "category": "艺术家",
+    "tags": [
+      "音乐",
+      "嘻哈",
+      "流行音乐",
+      "曲风融合"
+    ],
+    "achievements": [
+      "多张专辑登顶榜单",
+      "跨流派音乐取得成功",
+      "拥有较高流媒体播放量"
+    ],
+    "signatureTalents": [
+      "声乐风格",
+      "跨流派表现",
+      "旋律说唱"
+    ]
+  }
+}

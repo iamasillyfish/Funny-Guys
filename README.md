@@ -1,35 +1,15 @@
-# 1 in 100 Billion · 1000亿分之一
+# FunnyGuys
 
-从地球历史上的所有人类中抽一张卡，看看这一次你会是谁。
+现实精选人物与确定性生成角色的收藏抽卡游戏。基于 [100bcards](https://github.com/eric-thy/100bcards) 的静态页面、抽卡与视觉系统改造。
 
-## 两个版本
+## 本地运行
 
-| 版本 | 在线地址 | 说明 |
-| --- | --- | --- |
-| 新版 | <https://eric-thy.github.io/100bcards/> | 市场把所有卡包摆在一起，随时领取、不限次数；礼物不限量 |
-| 原版 | <https://eric-thy.github.io/100bcards/original/> | 市场按时间轮换货架，礼物每日有上限 |
+在项目目录执行 `python -m http.server 8000`，然后打开 [FunnyGuys 本地页面](http://localhost:8000/)。游戏在浏览器读取 `data/curated_people.json`，需要 HTTP 静态文件服务，无需应用后端或帐号。
 
-## 功能
+继续使用原来保存 100bcards 进度的浏览器来源（协议、主机和端口），FunnyGuys 会在首次读取时迁移该来源下的可用记录。浏览器会把直接打开的本地文件与 HTTP 网站的数据分开保存。
 
-- 开包抽卡，卡面是像素头像 + 五维雷达图
-- 图鉴按稀有度归档，可以收藏
-- 市场、奖杯、等级、礼物、分享卡片
-- 17 种界面语言
+## 素材与数据
 
-## 运行
-
-没有构建步骤，没有依赖，也没有任何网络请求。
-
-- 在线：<https://eric-thy.github.io/100bcards/>
-- 本地：直接用浏览器打开 `index.html`（原版打开 `original/index.html`）
-
-进度、图鉴和语言选择保存在浏览器的 localStorage（键 `human-archive-pixel-2`）。清理浏览器数据会重置进度。
-
-## 实现
-
-单个 `index.html` 里装着全部 HTML / CSS / JavaScript：字体以 base64 内嵌，卡面与卡包用 Canvas 与 WebGL 实时绘制，人物数据直接打包在脚本里。人物资料、稀有度与文案全部本地生成。
-
-## 说明
-
-- `privacy.html`、`contact.html`、`terms.html`、`site.css` 是配套的静态页面。
-- 内容与卡面来自 [100bcards.com](https://100bcards.com/)（Shenhu Xiaode）。
+- 精选人物事实、来源和代表性天赋维护在 `data/curated_people.json`。稳定 ID 使用 `real-...`。精选人物的 `attributes` 提供六维分数（`body`、`mind`、`happiness`、`fame`、`looks`、`luck`），`talentRanks` 按 `signatureTalents` 的顺序提供天赋排名。综合评分仍由 `cardX()` / `scoreForX()` 计算；精选人物稀有度再按固定分数阈值判定：`< 275` 为 `SR`，`275–369` 为 `SSR`，`≥ 370` 为 `UR`。阈值常量见 `index.html` 的 `CURATED_SSR_SCORE` / `CURATED_UR_SCORE`，未来新增人物沿用同一固定线，不按百分位重切。随机角色固定为 `R`。
+- 程序角色和模拟属性属于游戏内容。详情页可查看精选人物的资料来源。
+- 原代码与视觉参考见 `original/`。配套历史分析和本次改动说明在 `docs/`。稀有度平衡分析见 `docs/rarity-analysis-report.md`。

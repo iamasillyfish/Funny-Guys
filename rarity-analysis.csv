@@ -1,0 +1,91 @@
+rank,id,name,category,occupation,score,x,currentTier,recommendedTier,body,mind,happiness,fame,looks,luck,talentRank1,talentRank2,talentRank3,talent1,talent2,talent3
+1,real-0079,Michael Jordan,athlete,Basketball Player / Businessman,404,3037.548179310281,UR,UR,170,150,100,180,115,135,5,8,25,Competitive dominance,Clutch performance,Brand building
+2,real-0074,LeBron James,athlete,Basketball Player,396,4265.681915528071,UR,UR,175,145,108,175,110,130,15,25,10,All-around basketball skills,Leadership,Longevity
+3,real-0014,Beyoncé,artist,Singer,393,5115.7407833864345,UR,UR,140,145,110,175,145,125,12,20,40,Vocal Range and Power,Stage Choreography and Performance,Album Conceptualization and Production Oversight
+4,real-0066,Dwayne Johnson,artist,Actor / Wrestler,391,5372.165050197816,UR,UR,170,125,110,170,135,130,25,15,40,Screen presence,Physical performance,Public branding
+5,real-0008,Cristiano Ronaldo,athlete,Footballer,386,6867.808506087423,UR,UR,168,125,105,182,120,125,12,40,9,Aerial Ability and Heading,Long-range Shooting,Physical Athleticism and Endurance
+6,real-0012,Usain Bolt,athlete,Sprinter,381,8742.56149682686,UR,UR,182,110,115,170,125,105,3,8,25,Acceleration and Top-end Speed,Sprinting Technique,Race Execution Under Pressure
+7,real-0076,Roger Federer,athlete,Tennis Player,379,9452.785594453944,UR,UR,148,138,120,162,120,122,10,6,40,Technical excellence,Grace and consistency,Sportsmanship
+8,real-0007,Lionel Messi,athlete,Footballer,376,10732.867311434764,UR,UR,150,140,110,182,105,120,6,18,35,Dribbling and Close Control,Playmaking and Vision,Goal Scoring from Open Play
+9,real-0015,Rihanna,artist,Singer,374,12043.917065508758,UR,UR,115,140,105,170,150,135,45,25,60,Vocal Versatility Across Genres,Brand Building and Fashion Design,Cross-cultural Pop Appeal
+10,real-0011,Serena Williams,athlete,Tennis Player,369,15358.60281351566,UR,SSR,172,130,102,165,115,112,15,28,18,Power Serving,Aggressive Baseline Hitting,Physical Dominance and Athleticism
+11,real-0013,Taylor Swift,artist,Singer-Songwriter,364,18636.205660593612,UR,SSR,105,150,100,180,135,130,35,70,50,Narrative Songwriting,Genre Adaptation and Evolution,Live Performance and Fan Engagement
+12,real-0009,Lewis Hamilton,athlete,Racing Driver,355,27958.532362772967,UR,SSR,158,135,100,160,110,115,25,15,70,Race Craft and Overtaking,Qualifying Pace,Car Setup and Adaptation
+13,real-0010,Novak Djokovic,athlete,Tennis Player,350,36273.98981078561,UR,SSR,162,145,95,155,95,110,20,12,8,Return of Serve,Defensive Coverage and Retrieval,Mental Resilience in Long Matches
+14,real-0022,Sophie Rain,pstar,Content Creator,334,74310.46779955462,UR,SSR,125,80,105,140,160,135,70,50,100,Viral short-form content,Personal branding,Monetization of solo content
+15,real-0001,Elon Musk,entrepreneur,Entrepreneur,333,77312.31327068353,UR,SSR,90,172,80,178,85,140,180,45,90,Engineering Design,Strategic Scaling of Technology Companies,Product Vision and Iteration
+16,real-0016,MrBeast,entertainer,YouTuber,330,88924.46638040559,UR,SSR,95,135,115,165,95,140,70,35,50,High-production Content Creation,Audience Engagement Through Challenges,Viral Marketing and Scaling
+17,real-0090,Kendrick Lamar,artist,Rapper,326,107296.60220711252,UR,SSR,95,160,95,155,100,115,6,10,35,Lyricism,Storytelling,Artistic depth
+18,real-0021,Gattouz0,pstar,Adult Content Creator,323,126049.07578734522,UR,SSR,135,85,95,150,140,125,40,60,120,High-volume content production,Fan interaction and collabs,Multi-platform distribution
+19,real-0082,Adele,artist,Singer / Songwriter,314,182429.36158853053,UR,SSR,100,135,85,160,110,105,8,30,20,Vocal range and emotion,Songwriting,Live performance
+20,real-0089,Kanye West,artist,Rapper / Producer,302,324487.3429909435,UR,SSR,85,155,55,170,95,95,12,25,45,Music production,Artistic vision,Cultural influence
+21,real-0005,Satya Nadella,entrepreneur,Entrepreneur,298,384887.49748946604,UR,SSR,80,170,105,142,75,130,500,800,1200,Cloud Platform Development,Organizational Transformation,Enterprise Technology Strategy
+22,real-0004,Bernard Arnault,entrepreneur,Entrepreneur,296,420325.7745669695,UR,SSR,72,165,100,145,80,135,600,1100,900,Luxury Brand Management,Strategic Acquisitions in Fashion and Retail,Long-term Conglomerate Building
+23,real-0003,Masayoshi Son,entrepreneur,Entrepreneur,295,452278.14404109976,UR,SSR,70,168,90,135,65,150,350,1800,500,Long-term Technology Investing,Corporate Acquisition and Integration,Strategic Vision in Emerging Technologies
+24,real-0002,Mukesh Ambani,entrepreneur,Entrepreneur,285,703028.3071670058,UR,SSR,75,162,95,140,70,145,1200,2500,4000,Industrial Project Execution,Conglomerate Diversification,Market Expansion Strategy
+25,real-0084,Drake,artist,Rapper / Singer,284,729946.0136731728,UR,SSR,87,126,111,155,136,112,1672,61437,14210,Lyricism and melody,Hit-making,Brand building
+26,real-0068,Billie Eilish,artist,Singer / Songwriter,282,822013.6904292412,UR,SSR,128,126,106,112,134,108,640,69294,3864,Songwriting,Vocal performance,Artistic direction
+27,real-0097,Megan Thee Stallion,artist,Rapper,280,880177.2472115086,UR,SSR,134,146,80,139,93,106,1646,6973,1646,Rap performance,Lyric delivery,Stage presence
+28,real-0038,Pokimane,entertainer,Streamer,280,862711.9978716846,UR,SSR,108,130,135,150,118,89,5495,18534,96264,Long-form gaming and just chatting,Community management,Brand building
+29,real-0017,PewDiePie,entertainer,YouTuber,279,912780.8048795272,UR,SSR,69,99,114,165,137,117,5645,5645,22514,Gaming Commentary and Reaction,Audience Community Building,Long-form Video Entertainment
+30,real-0023,Violet Myers,pstar,Adult Performer,279,907152.4269087741,UR,SSR,152,96,92,133,138,114,10404,10404,16652,On-screen performance,Cosplay and geek content,Audience engagement across platforms
+31,real-0070,Karol G,artist,Singer,276,1072217.3041168328,UR,SSR,127,140,86,125,101,120,1837,25470,1837,Vocal performance,Songwriting,Stage presence
+32,real-0098,Nicki Minaj,artist,Rapper / Singer,276,1048265.3462591781,UR,SSR,135,117,71,130,128,109,1662,48344,1662,Rap versatility,Persona creation,Hit-making
+33,real-0071,Shakira,artist,Singer / Songwriter,275,1132542.698778999,UR,SSR,121,129,81,155,129,85,3176,3176,69357,Vocal range,Dance and performance,Songwriting
+34,real-0018,Jordan Peterson,philosopher,Psychologist,274,1157102.0393441753,UR,SR,80,165,70,150,75,95,250,180,600,Psychological Analysis of Culture and Behavior,Public Lecture and Debate,"Synthesis of Mythology, Psychology, and Philosophy"
+35,real-0088,Lady Gaga,artist,Singer / Actress,274,1157755.2590436733,UR,SR,74,122,87,156,137,113,40355,1080,4140,Vocal versatility,Theatrical performance,Artistic reinvention
+36,real-0031,Lily Phillips,pstar,Adult Content Creator,274,1152153.6968169024,UR,SR,144,73,95,118,162,129,3525,34760,,Challenge-based content,Audience engagement,
+37,real-0019,Slavoj Žižek,philosopher,Philosopher,274,1169818.6083920032,UR,SR,65,172,75,135,60,90,70,40,350,Lacanian Psychoanalytic Theory,Hegelian Dialectical Analysis,Critical Theory Applied to Popular Culture
+38,real-0069,Selena Gomez,artist,Singer / Actress,273,1242061.5510207447,UR,SR,79,126,59,121,151,118,1549,1549,3468,Music performance,Acting,Entrepreneurship in beauty
+39,real-0006,Aliko Dangote,entrepreneur,Entrepreneur,270,1370373.290243846,UR,SR,78,155,95,130,70,140,2000,3500,5000,Industrial Manufacturing Scale-up,Regional Market Development,Commodity Business Expansion
+40,real-0095,Olivia Rodrigo,artist,Singer / Songwriter,270,1373094.9140387317,UR,SR,131,141,59,120,122,76,1685,3984,1685,Songwriting,Emotional vocal delivery,Hit composition
+41,real-0055,Yasmina Khan,pstar,Adult Performer,269,1480393.8258717633,UR,SR,133,68,107,131,141,126,3319,43679,,Performance appeal,Rapid industry entry,
+42,real-0096,Doja Cat,artist,Rapper / Singer,268,1501675.0600816947,UR,SR,108,141,52,155,92,106,1300,1300,15602,Genre versatility,Creative direction,Viral appeal
+43,real-0083,Ed Sheeran,artist,Singer / Songwriter,268,1556650.812953108,UR,SR,101,144,79,157,117,95,16475,2503,26362,Songwriting,Acoustic performance,Live looping
+44,real-0025,Johnny Sins,pstar,Adult Performer,268,1538911.0439199596,UR,SR,147,74,103,136,140,91,7418,16813,17228,Consistent performance longevity,Brandable character,High production volume
+45,real-0029,Abella Danger,pstar,Adult Performer,266,1645070.587551719,UR,SR,139,101,69,112,144,118,10967,10967,18952,Performance range,Industry awards,Fan popularity
+46,real-0094,Sabrina Carpenter,artist,Singer / Actress,266,1696563.181802187,UR,SR,125,107,97,134,126,104,7154,10416,7154,Vocal performance,Songwriting,Multi-media career
+47,real-0042,Khaby Lame,entertainer,TikToker,262,2046736.0396386795,UR,SR,118,100,101,139,120,109,69856,3690,4879,Silent reaction comedy,Universal humor,Minimalist content
+48,real-0027,Mia Khalifa,pstar,Adult Performer / Influencer,261,2075928.4273008595,UR,SR,106,113,82,125,135,111,2626,18498,2626,Cultural impact and recognition,Public commentary,Brand longevity
+49,real-0050,Dream,entertainer,YouTuber / Streamer,256,2689353.3750737547,UR,SR,108,93,109,145,92,131,3857,7865,23243,Minecraft gameplay and storytelling,Viral marketing,Community building
+50,real-0036,Kai Cenat,entertainer,Streamer,254,2943357.0053727347,UR,SR,73,123,103,139,111,118,77731,3209,19738,Live comedy and IRL content,Community building,Viral moments
+51,real-0060,Hasan Piker,entertainer,Streamer / Political Commentator,253,3061498.2467953665,UR,SR,122,97,103,125,101,119,4861,4861,11498,Live political commentary,Audience debate and engagement,Long-form streaming
+52,real-0091,Bad Bunny,artist,Rapper / Singer,252,3250020.651452453,UR,SR,85,146,75,146,84,102,1887,9904,1887,Genre blending,Vocal style,Cultural representation
+53,real-0034,Brandi Love,pstar,Adult Performer,252,3238882.445117417,UR,SR,130,73,103,130,134,110,6382,11243,,Performance longevity,Entrepreneurship in adult space,
+54,real-0085,The Weeknd,artist,Singer / Songwriter,252,3108937.5738016525,UR,SR,110,91,67,169,99,103,668,11517,3892,Vocal style,Artistic vision,Hit production
+55,real-0054,Elly Clutch,pstar,Adult Performer,251,3320643.6618078346,UR,SR,155,88,106,125,133,86,6474,28211,,On-screen performance,Social media presence,
+56,real-0100,Post Malone,artist,Singer / Rapper,249,3639570.6751445066,UR,SR,93,112,98,140,125,101,4288,4288,81772,Vocal style,Genre versatility,Melodic rap
+57,real-0086,Ariana Grande,artist,Singer / Actress,247,3911348.0495810094,UR,SR,114,145,70,137,98,89,8722,16285,21410,Vocal range,Pop performance,Fan connection
+58,real-0037,IShowSpeed,entertainer,Streamer / YouTuber,247,3938258.9562238883,UR,SR,51,101,83,147,137,101,2373,36825,3194,High-energy IRL content,Audience interaction,Viral distribution
+59,real-0053,Corinna Kopf,entertainer,YouTuber / Content Creator,246,4189422.6173998816,UR,SR,94,121,115,150,86,93,54391,5582,1949,Content creation across platforms,Audience engagement,Monetization strategies
+60,real-0028,Lana Rhoades,pstar,Adult Performer,246,4117624.067737098,UR,SR,145,93,98,106,139,78,1009,19724,132786,On-screen presence,Brand management,Audience retention
+61,real-0099,Cardi B,artist,Rapper,245,4447412.979540829,UR,SR,81,119,79,150,90,139,6020,28488,131736,Rap delivery,Public personality,Hit collaboration
+62,real-0032,Eva Elfie,pstar,Adult Performer,245,4447699.933695741,UR,SR,117,101,70,120,152,107,3662,22282,,On-screen appeal,Content consistency,
+63,real-0063,Lele Pons,entertainer,YouTuber / Influencer,244,4543424.927795811,UR,SR,73,104,111,151,73,122,7214,70878,3574,Comedy sketches,Viral short-form content,Cross-platform growth
+64,real-0035,Amouranth,entertainer,Streamer / Content Creator,243,4877001.878385493,UR,SR,110,103,93,164,77,100,20765,1166,52890,Live streaming engagement,Content variety,Monetization
+65,real-0045,Zach King,entertainer,YouTuber / Filmmaker,240,5504594.838900365,UR,SR,74,123,110,110,135,109,7203,7203,,Visual effects magic,Short-form storytelling,
+66,real-0039,xQc,entertainer,Streamer,239,5708002.749061812,UR,SR,111,118,120,112,92,86,3980,3980,12050,Long-form reaction and chat content,High engagement,Entertainment pacing
+67,real-0047,Natasha Nice,pstar,Adult Performer,238,6055170.839296915,UR,SR,150,100,79,115,126,98,7358,21390,,Performance versatility,Industry longevity,
+68,real-0067,Will Smith,artist,Actor / Rapper,237,6305782.134228611,UR,SR,97,124,67,124,89,124,1912,7783,34599,Acting range,Comedy and music performance,Public persona
+69,real-0065,Jason Derulo,artist,Singer / Influencer,234,7202017.804087068,UR,SR,105,125,71,117,126,95,6992,24120,113443,Pop performance,Social media content,Brand collaboration
+70,real-0030,Bonnie Blue,pstar,Adult Content Creator,233,7578759.343964737,UR,SR,143,95,60,135,118,86,2333,14274,,Viral content creation,Social media growth,
+71,real-0024,Alex Adams,pstar,Adult Performer,231,8137279.792088887,UR,SR,107,79,72,114,160,97,7351,139569,24196,Studio performance,Scene versatility,Audience popularity metrics
+72,real-0044,Bella Poarch,entertainer,TikToker / Singer,227,9934879.242980001,UR,SR,99,95,110,118,116,120,6563,19209,,Lip-sync and performance content,Music transition,
+73,real-0058,Ninja,entertainer,Streamer,226,10560825.445647687,UR,SR,89,114,83,132,73,102,811,64937,811,Live gaming entertainment,Audience growth,Cross-platform presence
+74,real-0059,Valkyrae,entertainer,Streamer / YouTuber,226,10275302.118149932,UR,SR,91,92,123,137,84,93,2332,2332,51618,Live streaming engagement,Content variety,Business involvement in esports
+75,real-0052,Bhad Bhabie,pstar,Rapper / Content Creator,222,12353783.720250798,UR,SR,132,109,81,95,107,87,6220,19205,6220,Viral personal branding,Multi-platform monetization,Public persona management
+76,real-0062,Kimberly Loaiza,entertainer,TikToker / Influencer,222,12727976.759307073,UR,SR,106,115,84,132,80,85,3247,72149,3247,Short-form content creation,Audience growth in Spanish-speaking markets,Personal branding
+77,real-0026,Riley Reid,pstar,Adult Performer,222,12417333.037001135,UR,SR,93,93,76,138,119,100,14247,14247,31955,On-screen charisma,Industry award dominance,Fan-driven content
+78,real-0061,Sykkuno,entertainer,Streamer,222,12640207.012765251,UR,SR,79,113,73,143,92,105,92690,12139,4275,Wholesome variety streaming,Community building,Collaborative content
+79,real-0051,Sweetie Fox,pstar,Adult Performer / Cosplayer,221,13254004.417113133,UR,SR,104,109,91,116,105,96,19653,18557,6655,Cosplay-themed adult content,High-volume production,Cross-platform audience building
+80,real-0049,Logan Paul,entertainer,YouTuber / Influencer,219,14439390.597297668,UR,SR,94,106,93,151,88,86,2717,74589,17057,Viral content creation,Cross-industry expansion,Audience engagement
+81,real-0041,Charli D'Amelio,entertainer,TikToker / Influencer,217,16133336.022443702,UR,SR,62,92,107,160,75,78,5359,86577,8053,Dance content,Trend creation,Cross-platform growth
+82,real-0040,Markiplier,entertainer,YouTuber,216,16886109.44218176,UR,SR,59,106,88,125,112,90,3970,3970,60397,Reaction and storytelling,Audience loyalty,Content longevity
+83,real-0048,Alina Angel,pstar,Adult Performer,215,17436871.702058878,UR,SR,111,86,97,109,141,121,5160,,,Category-specific performance,,
+84,real-0020,Angela White,pstar,Adult Performer,207,25431012.406516135,UR,SR,97,87,112,89,120,89,1002,104690,26293,On-screen Performance Range,Industry Direction and Production,Public Advocacy and Industry Analysis
+85,real-0064,Domelipa,entertainer,TikToker,206,25506409.7145928,UR,SR,104,86,67,124,131,76,1621,16377,,Short-form viral content,Audience engagement,
+86,real-0056,Mariana Martix,pstar,Adult Performer,199,35581272.355639994,UR,SR,146,94,89,81,112,76,9661,9661,,Specialized performance categories,Audience popularity,
+87,real-0043,Addison Rae,entertainer,TikToker / Actress,197,39626265.822002165,UR,SR,92,91,94,133,107,89,3922,5861,,Dance and trend content,Cross-media expansion,
+88,real-0057,Malik Delgaty,pstar,Adult Performer,195,43741792.46406013,UR,SR,96,102,97,90,130,100,11639,36215,,Niche category performance,High viewership,
+89,real-0046,Cory Chase,pstar,Adult Performer,183,75732272.54742624,UR,SR,116,70,77,85,117,99,25279,13559,,Category performance,Content production,
+90,real-0033,Kendra Lust,pstar,Adult Performer,179,90968557.39318532,UR,SR,106,71,82,79,123,67,10707,1590,,Category leadership,Business ownership,

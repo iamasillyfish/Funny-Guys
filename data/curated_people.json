@@ -46,6 +46,19 @@
         "publisher": "Britannica",
         "url": "https://www.britannica.com/money/Elon-Musk"
       }
+    ],
+    "attributes": {
+      "body": 90,
+      "mind": 172,
+      "happiness": 80,
+      "fame": 178,
+      "looks": 85,
+      "luck": 140
+    },
+    "talentRanks": [
+      180,
+      45,
+      90
     ]
   },
   {
@@ -93,6 +106,19 @@
         "publisher": "Britannica",
         "url": "https://www.britannica.com/money/Mukesh-Ambani"
       }
+    ],
+    "attributes": {
+      "body": 75,
+      "mind": 162,
+      "happiness": 95,
+      "fame": 140,
+      "looks": 70,
+      "luck": 145
+    },
+    "talentRanks": [
+      1200,
+      2500,
+      4000
     ]
   },
   {
@@ -140,6 +166,19 @@
         "publisher": "SoftBank Group",
         "url": "https://group.softbank/en/about/officer/son"
       }
+    ],
+    "attributes": {
+      "body": 70,
+      "mind": 168,
+      "happiness": 90,
+      "fame": 135,
+      "looks": 65,
+      "luck": 150
+    },
+    "talentRanks": [
+      350,
+      1800,
+      500
     ]
   },
   {
@@ -186,6 +225,19 @@
         "publisher": "Britannica",
         "url": "https://www.britannica.com/money/Bernard-Arnault"
       }
+    ],
+    "attributes": {
+      "body": 72,
+      "mind": 165,
+      "happiness": 100,
+      "fame": 145,
+      "looks": 80,
+      "luck": 135
+    },
+    "talentRanks": [
+      600,
+      1100,
+      900
     ]
   },
   {
@@ -233,6 +285,19 @@
         "publisher": "Britannica",
         "url": "https://www.britannica.com/money/Satya-Nadella"
       }
+    ],
+    "attributes": {
+      "body": 80,
+      "mind": 170,
+      "happiness": 105,
+      "fame": 142,
+      "looks": 75,
+      "luck": 130
+    },
+    "talentRanks": [
+      500,
+      800,
+      1200
     ]
   },
   {
@@ -279,6 +344,19 @@
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Aliko_Dangote"
       }
+    ],
+    "attributes": {
+      "body": 78,
+      "mind": 155,
+      "happiness": 95,
+      "fame": 130,
+      "looks": 70,
+      "luck": 140
+    },
+    "talentRanks": [
+      2000,
+      3500,
+      5000
     ]
   },
   {
@@ -326,6 +404,19 @@
         "publisher": "CNN",
         "url": "https://www.cnn.com/world/europe/lionel-messi-fast-facts"
       }
+    ],
+    "attributes": {
+      "body": 150,
+      "mind": 140,
+      "happiness": 110,
+      "fame": 182,
+      "looks": 105,
+      "luck": 120
+    },
+    "talentRanks": [
+      6,
+      18,
+      35
     ]
   },
   {
@@ -373,6 +464,19 @@
         "publisher": "CNN",
         "url": "https://www.wral.com/archive/21319476/"
       }
+    ],
+    "attributes": {
+      "body": 168,
+      "mind": 125,
+      "happiness": 105,
+      "fame": 182,
+      "looks": 120,
+      "luck": 125
+    },
+    "talentRanks": [
+      12,
+      40,
+      9
     ]
   },
   {
@@ -419,6 +523,19 @@
         "publisher": "Biography.com",
         "url": "https://www.biography.com/athletes/a63906099/lewis-hamilton"
       }
+    ],
+    "attributes": {
+      "body": 158,
+      "mind": 135,
+      "happiness": 100,
+      "fame": 160,
+      "looks": 110,
+      "luck": 115
+    },
+    "talentRanks": [
+      25,
+      15,
+      70
     ]
   },
   {
@@ -465,6 +582,19 @@
         "publisher": "Encyclopedia.com",
         "url": "https://www.encyclopedia.com/journals/culture-magazines/djokovic-novak"
       }
+    ],
+    "attributes": {
+      "body": 162,
+      "mind": 145,
+      "happiness": 95,
+      "fame": 155,
+      "looks": 95,
+      "luck": 110
+    },
+    "talentRanks": [
+      20,
+      12,
+      8
     ]
   },
   {
@@ -511,6 +641,19 @@
         "publisher": "Eat Healthy 365",
         "url": "https://eathealthy365.com/details-on-where-serena-williams-was-born/"
       }
+    ],
+    "attributes": {
+      "body": 172,
+      "mind": 130,
+      "happiness": 102,
+      "fame": 165,
+      "looks": 115,
+      "luck": 112
+    },
+    "talentRanks": [
+      15,
+      28,
+      18
     ]
   },
   {
@@ -557,6 +700,19 @@
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Usain_Bolt"
       }
+    ],
+    "attributes": {
+      "body": 182,
+      "mind": 110,
+      "happiness": 115,
+      "fame": 170,
+      "looks": 125,
+      "luck": 105
+    },
+    "talentRanks": [
+      3,
+      8,
+      25
     ]
   },
   {
@@ -603,6 +759,19 @@
         "publisher": "Where Was Born",
         "url": "https://www.wherewasborn.com/taylor-swift/"
       }
+    ],
+    "attributes": {
+      "body": 105,
+      "mind": 150,
+      "happiness": 100,
+      "fame": 180,
+      "looks": 135,
+      "luck": 130
+    },
+    "talentRanks": [
+      35,
+      70,
+      50
     ]
   },
   {
@@ -649,6 +818,19 @@
         "publisher": "Austin American-Statesman",
         "url": "https://www.statesman.com/story/news/state/2024/09/04/beyonce-birthday-texas-houston-native-43-sir-davis-whiskey-cowboy-carter/75069068007/"
       }
+    ],
+    "attributes": {
+      "body": 140,
+      "mind": 145,
+      "happiness": 110,
+      "fame": 175,
+      "looks": 145,
+      "luck": 125
+    },
+    "talentRanks": [
+      12,
+      20,
+      40
     ]
   },
   {
@@ -695,6 +877,19 @@
         "publisher": "Biography.com",
         "url": "https://www.biography.com/musicians/rihanna"
       }
+    ],
+    "attributes": {
+      "body": 115,
+      "mind": 140,
+      "happiness": 105,
+      "fame": 170,
+      "looks": 150,
+      "luck": 135
+    },
+    "talentRanks": [
+      45,
+      25,
+      60
     ]
   },
   {
@@ -741,6 +936,19 @@
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/MrBeast"
       }
+    ],
+    "attributes": {
+      "body": 95,
+      "mind": 135,
+      "happiness": 115,
+      "fame": 165,
+      "looks": 95,
+      "luck": 140
+    },
+    "talentRanks": [
+      70,
+      35,
+      50
     ]
   },
   {
@@ -787,6 +995,19 @@
         "publisher": "Familycelebs",
         "url": "https://familycelebs.com/pewdiepie-felix-kjellberg/"
       }
+    ],
+    "attributes": {
+      "body": 69,
+      "mind": 99,
+      "happiness": 114,
+      "fame": 165,
+      "looks": 137,
+      "luck": 117
+    },
+    "talentRanks": [
+      5645,
+      5645,
+      22514
     ]
   },
   {
@@ -833,6 +1054,19 @@
         "publisher": "The Famous People",
         "url": "https://www.thefamouspeople.com/profiles/jordan-peterson-40654.php"
       }
+    ],
+    "attributes": {
+      "body": 80,
+      "mind": 165,
+      "happiness": 70,
+      "fame": 150,
+      "looks": 75,
+      "luck": 95
+    },
+    "talentRanks": [
+      250,
+      180,
+      600
     ]
   },
   {
@@ -879,6 +1113,19 @@
         "publisher": "Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Slavoj_%C5%BDi%C5%BEek"
       }
+    ],
+    "attributes": {
+      "body": 65,
+      "mind": 172,
+      "happiness": 75,
+      "fame": 135,
+      "looks": 60,
+      "luck": 90
+    },
+    "talentRanks": [
+      70,
+      40,
+      350
     ]
   },
   {
@@ -925,6 +1172,3679 @@
         "publisher": "The Making of a Spiegler Girl",
         "url": "https://www.themakingofaspieglergirl.com/stars/angela%20white"
       }
+    ],
+    "attributes": {
+      "body": 97,
+      "mind": 87,
+      "happiness": 112,
+      "fame": 89,
+      "looks": 120,
+      "luck": 89
+    },
+    "talentRanks": [
+      1002,
+      104690,
+      26293
+    ]
+  },
+  {
+    "id": "real-0021",
+    "name": "Gattouz0",
+    "originalName": "Youssef Khelil",
+    "gender": "male",
+    "birthPlace": {
+      "city": "",
+      "region": "",
+      "country": "France"
+    },
+    "nationalities": [
+      "French",
+      "American"
+    ],
+    "occupation": "Adult Content Creator",
+    "category": "pstar",
+    "tags": [
+      "OnlyFans",
+      "Pornhub",
+      "Adult Content",
+      "Social Media"
+    ],
+    "achievements": [
+      "Massive Pornhub viewership and ranking",
+      "Millions of followers on X",
+      "Independent adult content empire via OnlyFans"
+    ],
+    "signatureTalents": [
+      "High-volume content production",
+      "Fan interaction and collabs",
+      "Multi-platform distribution"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Gattouz0 profile",
+        "publisher": "Pornhub",
+        "url": "https://www.pornhub.com/model/gattouz0"
+      },
+      {
+        "title": "Gattouz0",
+        "publisher": "X",
+        "url": "https://x.com/gattouz0"
+      }
+    ],
+    "attributes": {
+      "body": 135,
+      "mind": 85,
+      "happiness": 95,
+      "fame": 150,
+      "looks": 140,
+      "luck": 125
+    },
+    "talentRanks": [
+      40,
+      60,
+      120
+    ]
+  },
+  {
+    "id": "real-0022",
+    "name": "Sophie Rain",
+    "originalName": "Izabella Blair",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Miami",
+      "region": "Florida",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Content Creator",
+    "category": "pstar",
+    "tags": [
+      "OnlyFans",
+      "TikTok",
+      "Social Media",
+      "Influencer"
+    ],
+    "achievements": [
+      "Reported over $100M gross on OnlyFans",
+      "Viral TikTok and Instagram growth",
+      "Co-founded creator collective Bop House"
+    ],
+    "signatureTalents": [
+      "Viral short-form content",
+      "Personal branding",
+      "Monetization of solo content"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Sophie Rain",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sophie_Rain"
+      }
+    ],
+    "attributes": {
+      "body": 125,
+      "mind": 80,
+      "happiness": 105,
+      "fame": 140,
+      "looks": 160,
+      "luck": 135
+    },
+    "talentRanks": [
+      70,
+      50,
+      100
+    ]
+  },
+  {
+    "id": "real-0023",
+    "name": "Violet Myers",
+    "originalName": "Violet Myers",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Los Angeles",
+      "region": "California",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Adult Film",
+      "Pornhub",
+      "Cosplay",
+      "Social Media"
+    ],
+    "achievements": [
+      "Multiple AVN and Pornhub Awards",
+      "Vixen exclusive and top rankings",
+      "Strong multi-platform presence including Twitch"
+    ],
+    "signatureTalents": [
+      "On-screen performance",
+      "Cosplay and geek content",
+      "Audience engagement across platforms"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Violet Myers",
+        "publisher": "IAFD",
+        "url": "https://www.iafd.com/person.rme/id=bd5d5583-753f-42b0-ad0a-12efa5abcf8a"
+      }
+    ],
+    "attributes": {
+      "body": 152,
+      "mind": 96,
+      "happiness": 92,
+      "fame": 133,
+      "looks": 138,
+      "luck": 114
+    },
+    "talentRanks": [
+      10404,
+      10404,
+      16652
+    ]
+  },
+  {
+    "id": "real-0024",
+    "name": "Alex Adams",
+    "originalName": "Alex Adams",
+    "gender": "male",
+    "birthPlace": {
+      "city": "",
+      "region": "",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Pornhub",
+      "Adult Film",
+      "Male Performer"
+    ],
+    "achievements": [
+      "Top-ranked male performer on Pornhub Year in Review",
+      "Consistent high search and view metrics"
+    ],
+    "signatureTalents": [
+      "Studio performance",
+      "Scene versatility",
+      "Audience popularity metrics"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Pornhub Year in Review",
+        "publisher": "AVN",
+        "url": "https://avn.com"
+      }
+    ],
+    "attributes": {
+      "body": 107,
+      "mind": 79,
+      "happiness": 72,
+      "fame": 114,
+      "looks": 160,
+      "luck": 97
+    },
+    "talentRanks": [
+      7351,
+      139569,
+      24196
+    ]
+  },
+  {
+    "id": "real-0025",
+    "name": "Johnny Sins",
+    "originalName": "Steven Wolfe",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Pittsburgh",
+      "region": "Pennsylvania",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Adult Film",
+      "Pornhub",
+      "Iconic"
+    ],
+    "achievements": [
+      "Long-running top male performer",
+      "Multiple industry awards",
+      "Iconic bald persona and high recognition"
+    ],
+    "signatureTalents": [
+      "Consistent performance longevity",
+      "Brandable character",
+      "High production volume"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Johnny Sins",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Johnny_Sins"
+      }
+    ],
+    "attributes": {
+      "body": 147,
+      "mind": 74,
+      "happiness": 103,
+      "fame": 136,
+      "looks": 140,
+      "luck": 91
+    },
+    "talentRanks": [
+      7418,
+      16813,
+      17228
+    ]
+  },
+  {
+    "id": "real-0026",
+    "name": "Riley Reid",
+    "originalName": "Ashley Mathews",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Miami Beach",
+      "region": "Florida",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Adult Film",
+      "AVN Awards",
+      "OnlyFans"
+    ],
+    "achievements": [
+      "Multiple AVN Female Performer of the Year",
+      "High commercial and search success",
+      "Successful transition to independent content"
+    ],
+    "signatureTalents": [
+      "On-screen charisma",
+      "Industry award dominance",
+      "Fan-driven content"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Riley Reid",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Riley_Reid"
+      }
+    ],
+    "attributes": {
+      "body": 93,
+      "mind": 93,
+      "happiness": 76,
+      "fame": 138,
+      "looks": 119,
+      "luck": 100
+    },
+    "talentRanks": [
+      14247,
+      14247,
+      31955
+    ]
+  },
+  {
+    "id": "real-0027",
+    "name": "Mia Khalifa",
+    "originalName": "Sarah Joe Chamoun",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Beirut",
+      "region": "",
+      "country": "Lebanon"
+    },
+    "nationalities": [
+      "Lebanese",
+      "American"
+    ],
+    "occupation": "Adult Performer / Influencer",
+    "category": "pstar",
+    "tags": [
+      "Adult Film",
+      "Social Media",
+      "Iconic"
+    ],
+    "achievements": [
+      "Brief but highly recognizable career peak",
+      "Massive ongoing cultural recognition",
+      "Transition to commentary and brand work"
+    ],
+    "signatureTalents": [
+      "Cultural impact and recognition",
+      "Public commentary",
+      "Brand longevity"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Mia Khalifa",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mia_Khalifa"
+      }
+    ],
+    "attributes": {
+      "body": 106,
+      "mind": 113,
+      "happiness": 82,
+      "fame": 125,
+      "looks": 135,
+      "luck": 111
+    },
+    "talentRanks": [
+      2626,
+      18498,
+      2626
+    ]
+  },
+  {
+    "id": "real-0028",
+    "name": "Lana Rhoades",
+    "originalName": "Amara Maple",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Chicago",
+      "region": "Illinois",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Adult Film",
+      "Pornhub",
+      "Social Media"
+    ],
+    "achievements": [
+      "Multiple top rankings and awards",
+      "High search volume post-retirement from full-time performing",
+      "Strong social media presence"
+    ],
+    "signatureTalents": [
+      "On-screen presence",
+      "Brand management",
+      "Audience retention"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Lana Rhoades",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lana_Rhoades"
+      }
+    ],
+    "attributes": {
+      "body": 145,
+      "mind": 93,
+      "happiness": 98,
+      "fame": 106,
+      "looks": 139,
+      "luck": 78
+    },
+    "talentRanks": [
+      1009,
+      19724,
+      132786
+    ]
+  },
+  {
+    "id": "real-0029",
+    "name": "Abella Danger",
+    "originalName": "Abella Danger",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Miami",
+      "region": "Florida",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Adult Film",
+      "AVN",
+      "Pornhub"
+    ],
+    "achievements": [
+      "Multiple AVN awards",
+      "Consistent top rankings",
+      "High volume of popular scenes"
+    ],
+    "signatureTalents": [
+      "Performance range",
+      "Industry awards",
+      "Fan popularity"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Abella Danger",
+        "publisher": "IAFD",
+        "url": "https://www.iafd.com"
+      }
+    ],
+    "attributes": {
+      "body": 139,
+      "mind": 101,
+      "happiness": 69,
+      "fame": 112,
+      "looks": 144,
+      "luck": 118
+    },
+    "talentRanks": [
+      10967,
+      10967,
+      18952
+    ]
+  },
+  {
+    "id": "real-0030",
+    "name": "Bonnie Blue",
+    "originalName": "Bonnie Blue",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Stapleford",
+      "region": "Nottinghamshire",
+      "country": "United Kingdom"
+    },
+    "nationalities": [
+      "British"
+    ],
+    "occupation": "Adult Content Creator",
+    "category": "pstar",
+    "tags": [
+      "OnlyFans",
+      "Pornhub",
+      "Viral"
+    ],
+    "achievements": [
+      "Rapid rise on Pornhub and OnlyFans",
+      "High viewership in recent years"
+    ],
+    "signatureTalents": [
+      "Viral content creation",
+      "Social media growth"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Pornhub rankings",
+        "publisher": "Pornhub",
+        "url": "https://www.pornhub.com"
+      }
+    ],
+    "attributes": {
+      "body": 143,
+      "mind": 95,
+      "happiness": 60,
+      "fame": 135,
+      "looks": 118,
+      "luck": 86
+    },
+    "talentRanks": [
+      2333,
+      14274
+    ]
+  },
+  {
+    "id": "real-0031",
+    "name": "Lily Phillips",
+    "originalName": "Lily Phillips",
+    "gender": "female",
+    "birthPlace": {
+      "city": "",
+      "region": "Derbyshire",
+      "country": "United Kingdom"
+    },
+    "nationalities": [
+      "British"
+    ],
+    "occupation": "Adult Content Creator",
+    "category": "pstar",
+    "tags": [
+      "OnlyFans",
+      "Pornhub",
+      "Challenges"
+    ],
+    "achievements": [
+      "High-profile challenge content",
+      "Strong Pornhub ranking"
+    ],
+    "signatureTalents": [
+      "Challenge-based content",
+      "Audience engagement"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Pornhub Year in Review",
+        "publisher": "AVN",
+        "url": "https://avn.com"
+      }
+    ],
+    "attributes": {
+      "body": 144,
+      "mind": 73,
+      "happiness": 95,
+      "fame": 118,
+      "looks": 162,
+      "luck": 129
+    },
+    "talentRanks": [
+      3525,
+      34760
+    ]
+  },
+  {
+    "id": "real-0032",
+    "name": "Eva Elfie",
+    "originalName": "Eva Elfie",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Omsk",
+      "region": "",
+      "country": "Russia"
+    },
+    "nationalities": [
+      "Russian"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Adult Film",
+      "Pornhub",
+      "OnlyFans"
+    ],
+    "achievements": [
+      "Top Pornhub rankings",
+      "International popularity"
+    ],
+    "signatureTalents": [
+      "On-screen appeal",
+      "Content consistency"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Eva Elfie",
+        "publisher": "Pornhub",
+        "url": "https://www.pornhub.com"
+      }
+    ],
+    "attributes": {
+      "body": 117,
+      "mind": 101,
+      "happiness": 70,
+      "fame": 120,
+      "looks": 152,
+      "luck": 107
+    },
+    "talentRanks": [
+      3662,
+      22282
+    ]
+  },
+  {
+    "id": "real-0033",
+    "name": "Kendra Lust",
+    "originalName": "Michele Anne Mason",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Madison Heights",
+      "region": "Michigan",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "MILF",
+      "Adult Film",
+      "OnlyFans"
+    ],
+    "achievements": [
+      "Long career with high commercial success",
+      "Strong independent content business"
+    ],
+    "signatureTalents": [
+      "Category leadership",
+      "Business ownership"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Kendra Lust",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kendra_Lust"
+      }
+    ],
+    "attributes": {
+      "body": 106,
+      "mind": 71,
+      "happiness": 82,
+      "fame": 79,
+      "looks": 123,
+      "luck": 67
+    },
+    "talentRanks": [
+      10707,
+      1590
+    ]
+  },
+  {
+    "id": "real-0034",
+    "name": "Brandi Love",
+    "originalName": "Tracey Lynn Livermore",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Raleigh",
+      "region": "North Carolina",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "MILF",
+      "Adult Film",
+      "Business"
+    ],
+    "achievements": [
+      "Multiple awards and high rankings",
+      "Successful personal brand and businesses"
+    ],
+    "signatureTalents": [
+      "Performance longevity",
+      "Entrepreneurship in adult space"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Brandi Love",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Brandi_Love"
+      }
+    ],
+    "attributes": {
+      "body": 130,
+      "mind": 73,
+      "happiness": 103,
+      "fame": 130,
+      "looks": 134,
+      "luck": 110
+    },
+    "talentRanks": [
+      6382,
+      11243
+    ]
+  },
+  {
+    "id": "real-0035",
+    "name": "Amouranth",
+    "originalName": "Kaitlyn Siragusa",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Houston",
+      "region": "Texas",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Streamer / Content Creator",
+    "category": "entertainer",
+    "tags": [
+      "Twitch",
+      "OnlyFans",
+      "ASMR",
+      "Gaming"
+    ],
+    "achievements": [
+      "Top female Twitch streamer metrics",
+      "High OnlyFans earnings reports",
+      "Multi-platform success"
+    ],
+    "signatureTalents": [
+      "Live streaming engagement",
+      "Content variety",
+      "Monetization"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Amouranth",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amouranth"
+      }
+    ],
+    "attributes": {
+      "body": 110,
+      "mind": 103,
+      "happiness": 93,
+      "fame": 164,
+      "looks": 77,
+      "luck": 100
+    },
+    "talentRanks": [
+      20765,
+      1166,
+      52890
+    ]
+  },
+  {
+    "id": "real-0036",
+    "name": "Kai Cenat",
+    "originalName": "Kai Carlo Cenat III",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Brooklyn",
+      "region": "New York",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Streamer",
+    "category": "entertainer",
+    "tags": [
+      "Twitch",
+      "YouTube",
+      "Comedy",
+      "IRL"
+    ],
+    "achievements": [
+      "Most-subscribed Twitch streamer",
+      "Record concurrent viewers and subscribers",
+      "Streamer of the Year awards"
+    ],
+    "signatureTalents": [
+      "Live comedy and IRL content",
+      "Community building",
+      "Viral moments"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Kai Cenat",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kai_Cenat"
+      }
+    ],
+    "attributes": {
+      "body": 73,
+      "mind": 123,
+      "happiness": 103,
+      "fame": 139,
+      "looks": 111,
+      "luck": 118
+    },
+    "talentRanks": [
+      77731,
+      3209,
+      19738
+    ]
+  },
+  {
+    "id": "real-0037",
+    "name": "IShowSpeed",
+    "originalName": "Darren Watkins Jr.",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Cincinnati",
+      "region": "Ohio",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Streamer / YouTuber",
+    "category": "entertainer",
+    "tags": [
+      "YouTube",
+      "IRL",
+      "Soccer",
+      "Viral"
+    ],
+    "achievements": [
+      "Massive global IRL streaming success",
+      "High YouTube subscriber growth",
+      "International viral moments"
+    ],
+    "signatureTalents": [
+      "High-energy IRL content",
+      "Audience interaction",
+      "Viral distribution"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "IShowSpeed",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/IShowSpeed"
+      }
+    ],
+    "attributes": {
+      "body": 51,
+      "mind": 101,
+      "happiness": 83,
+      "fame": 147,
+      "looks": 137,
+      "luck": 101
+    },
+    "talentRanks": [
+      2373,
+      36825,
+      3194
+    ]
+  },
+  {
+    "id": "real-0038",
+    "name": "Pokimane",
+    "originalName": "Imane Anys",
+    "gender": "female",
+    "birthPlace": {
+      "city": "",
+      "region": "",
+      "country": "Morocco"
+    },
+    "nationalities": [
+      "Moroccan",
+      "Canadian"
+    ],
+    "occupation": "Streamer",
+    "category": "entertainer",
+    "tags": [
+      "Twitch",
+      "Gaming",
+      "YouTube",
+      "OfflineTV"
+    ],
+    "achievements": [
+      "Most-followed female Twitch streamer",
+      "OfflineTV co-founder",
+      "Forbes 30 Under 30"
+    ],
+    "signatureTalents": [
+      "Long-form gaming and just chatting",
+      "Community management",
+      "Brand building"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Pokimane",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pokimane"
+      }
+    ],
+    "attributes": {
+      "body": 108,
+      "mind": 130,
+      "happiness": 135,
+      "fame": 150,
+      "looks": 118,
+      "luck": 89
+    },
+    "talentRanks": [
+      5495,
+      18534,
+      96264
+    ]
+  },
+  {
+    "id": "real-0039",
+    "name": "xQc",
+    "originalName": "Félix Lengyel",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Laval",
+      "region": "Quebec",
+      "country": "Canada"
+    },
+    "nationalities": [
+      "Canadian"
+    ],
+    "occupation": "Streamer",
+    "category": "entertainer",
+    "tags": [
+      "Twitch",
+      "Kick",
+      "Gaming",
+      "Just Chatting"
+    ],
+    "achievements": [
+      "One of the highest-earning streamers",
+      "Massive concurrent viewership records",
+      "Platform migration success"
+    ],
+    "signatureTalents": [
+      "Long-form reaction and chat content",
+      "High engagement",
+      "Entertainment pacing"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "xQc",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/XQc"
+      }
+    ],
+    "attributes": {
+      "body": 111,
+      "mind": 118,
+      "happiness": 120,
+      "fame": 112,
+      "looks": 92,
+      "luck": 86
+    },
+    "talentRanks": [
+      3980,
+      3980,
+      12050
+    ]
+  },
+  {
+    "id": "real-0040",
+    "name": "Markiplier",
+    "originalName": "Mark Edward Fischbach",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Honolulu",
+      "region": "Hawaii",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "YouTuber",
+    "category": "entertainer",
+    "tags": [
+      "YouTube",
+      "Gaming",
+      "Horror",
+      "Comedy"
+    ],
+    "achievements": [
+      "Tens of millions of YouTube subscribers",
+      "Pioneered Let's Play and reaction formats",
+      "Successful independent productions"
+    ],
+    "signatureTalents": [
+      "Reaction and storytelling",
+      "Audience loyalty",
+      "Content longevity"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Markiplier",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Markiplier"
+      }
+    ],
+    "attributes": {
+      "body": 59,
+      "mind": 106,
+      "happiness": 88,
+      "fame": 125,
+      "looks": 112,
+      "luck": 90
+    },
+    "talentRanks": [
+      3970,
+      3970,
+      60397
+    ]
+  },
+  {
+    "id": "real-0041",
+    "name": "Charli D'Amelio",
+    "originalName": "Charli Grace D'Amelio",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Norwalk",
+      "region": "Connecticut",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "TikToker / Influencer",
+    "category": "entertainer",
+    "tags": [
+      "TikTok",
+      "Dance",
+      "Social Media",
+      "Influencer"
+    ],
+    "achievements": [
+      "One of the most-followed TikTok accounts",
+      "Major brand deals and media presence",
+      "Cultural impact on short-form video"
+    ],
+    "signatureTalents": [
+      "Dance content",
+      "Trend creation",
+      "Cross-platform growth"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Charli D'Amelio",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Charli_D%27Amelio"
+      }
+    ],
+    "attributes": {
+      "body": 62,
+      "mind": 92,
+      "happiness": 107,
+      "fame": 160,
+      "looks": 75,
+      "luck": 78
+    },
+    "talentRanks": [
+      5359,
+      86577,
+      8053
+    ]
+  },
+  {
+    "id": "real-0042",
+    "name": "Khaby Lame",
+    "originalName": "Khabane Lame",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Dakar",
+      "region": "",
+      "country": "Senegal"
+    },
+    "nationalities": [
+      "Senegalese",
+      "Italian"
+    ],
+    "occupation": "TikToker",
+    "category": "entertainer",
+    "tags": [
+      "TikTok",
+      "Comedy",
+      "Silent Comedy",
+      "Viral"
+    ],
+    "achievements": [
+      "Most-followed TikTok account for a period",
+      "Global silent comedy style recognition",
+      "Brand partnerships"
+    ],
+    "signatureTalents": [
+      "Silent reaction comedy",
+      "Universal humor",
+      "Minimalist content"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Khaby Lame",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Khaby_Lame"
+      }
+    ],
+    "attributes": {
+      "body": 118,
+      "mind": 100,
+      "happiness": 101,
+      "fame": 139,
+      "looks": 120,
+      "luck": 109
+    },
+    "talentRanks": [
+      69856,
+      3690,
+      4879
+    ]
+  },
+  {
+    "id": "real-0043",
+    "name": "Addison Rae",
+    "originalName": "Addison Rae Easterling",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Lafayette",
+      "region": "Louisiana",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "TikToker / Actress",
+    "category": "entertainer",
+    "tags": [
+      "TikTok",
+      "Dance",
+      "Acting",
+      "Influencer"
+    ],
+    "achievements": [
+      "Massive TikTok growth",
+      "Transition to acting and music",
+      "Major brand deals"
+    ],
+    "signatureTalents": [
+      "Dance and trend content",
+      "Cross-media expansion"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Addison Rae",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Addison_Rae"
+      }
+    ],
+    "attributes": {
+      "body": 92,
+      "mind": 91,
+      "happiness": 94,
+      "fame": 133,
+      "looks": 107,
+      "luck": 89
+    },
+    "talentRanks": [
+      3922,
+      5861
+    ]
+  },
+  {
+    "id": "real-0044",
+    "name": "Bella Poarch",
+    "originalName": "Denarie Bautista Taylor",
+    "gender": "female",
+    "birthPlace": {
+      "city": "San Fabian",
+      "region": "Pangasinan",
+      "country": "Philippines"
+    },
+    "nationalities": [
+      "Filipino",
+      "American"
+    ],
+    "occupation": "TikToker / Singer",
+    "category": "entertainer",
+    "tags": [
+      "TikTok",
+      "Music",
+      "Viral"
+    ],
+    "achievements": [
+      "Viral TikTok success",
+      "Music releases and chart performance"
+    ],
+    "signatureTalents": [
+      "Lip-sync and performance content",
+      "Music transition"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Bella Poarch",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bella_Poarch"
+      }
+    ],
+    "attributes": {
+      "body": 99,
+      "mind": 95,
+      "happiness": 110,
+      "fame": 118,
+      "looks": 116,
+      "luck": 120
+    },
+    "talentRanks": [
+      6563,
+      19209
+    ]
+  },
+  {
+    "id": "real-0045",
+    "name": "Zach King",
+    "originalName": "Zachary Michael King",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Portland",
+      "region": "Oregon",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "YouTuber / Filmmaker",
+    "category": "entertainer",
+    "tags": [
+      "YouTube",
+      "TikTok",
+      "Magic",
+      "VFX"
+    ],
+    "achievements": [
+      "Viral digital magic and VFX content",
+      "Massive multi-platform following"
+    ],
+    "signatureTalents": [
+      "Visual effects magic",
+      "Short-form storytelling"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Zach King",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Zach_King"
+      }
+    ],
+    "attributes": {
+      "body": 74,
+      "mind": 123,
+      "happiness": 110,
+      "fame": 110,
+      "looks": 135,
+      "luck": 109
+    },
+    "talentRanks": [
+      7203,
+      7203
+    ]
+  },
+  {
+    "id": "real-0046",
+    "name": "Cory Chase",
+    "originalName": "Cory Chase",
+    "gender": "female",
+    "birthPlace": {
+      "city": "New Jersey",
+      "region": "New Jersey",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "MILF",
+      "Adult Film",
+      "OnlyFans"
+    ],
+    "achievements": [
+      "High rankings in MILF category",
+      "Strong independent content output"
+    ],
+    "signatureTalents": [
+      "Category performance",
+      "Content production"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Cory Chase",
+        "publisher": "IAFD",
+        "url": "https://www.iafd.com"
+      }
+    ],
+    "attributes": {
+      "body": 116,
+      "mind": 70,
+      "happiness": 77,
+      "fame": 85,
+      "looks": 117,
+      "luck": 99
+    },
+    "talentRanks": [
+      25279,
+      13559
+    ]
+  },
+  {
+    "id": "real-0047",
+    "name": "Natasha Nice",
+    "originalName": "Natasha Nice",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Fontenay-sous-Bois",
+      "region": "Val-de-Marne",
+      "country": "France"
+    },
+    "nationalities": [
+      "French",
+      "American"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Adult Film",
+      "Pornhub",
+      "MILF"
+    ],
+    "achievements": [
+      "Long career and multiple awards",
+      "Consistent top rankings"
+    ],
+    "signatureTalents": [
+      "Performance versatility",
+      "Industry longevity"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Natasha Nice",
+        "publisher": "IAFD",
+        "url": "https://www.iafd.com"
+      }
+    ],
+    "attributes": {
+      "body": 150,
+      "mind": 100,
+      "happiness": 79,
+      "fame": 115,
+      "looks": 126,
+      "luck": 98
+    },
+    "talentRanks": [
+      7358,
+      21390
+    ]
+  },
+  {
+    "id": "real-0048",
+    "name": "Alina Angel",
+    "originalName": "Alina Angel",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Mosul",
+      "region": "",
+      "country": "Iraq"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Pornhub",
+      "MILF",
+      "Adult Film"
+    ],
+    "achievements": [
+      "Pornhub Awards recognition",
+      "High viewership"
+    ],
+    "signatureTalents": [
+      "Category-specific performance"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Pornhub Awards",
+        "publisher": "Pornhub",
+        "url": "https://www.pornhub.com"
+      }
+    ],
+    "attributes": {
+      "body": 111,
+      "mind": 86,
+      "happiness": 97,
+      "fame": 109,
+      "looks": 141,
+      "luck": 121
+    },
+    "talentRanks": [
+      5160
+    ]
+  },
+  {
+    "id": "real-0049",
+    "name": "Logan Paul",
+    "originalName": "Logan Alexander Paul",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Westlake",
+      "region": "Ohio",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "YouTuber / Influencer",
+    "category": "entertainer",
+    "tags": [
+      "YouTube",
+      "Boxing",
+      "Social Media",
+      "Business"
+    ],
+    "achievements": [
+      "Massive early YouTube success",
+      "High-profile boxing and media presence",
+      "Business ventures"
+    ],
+    "signatureTalents": [
+      "Viral content creation",
+      "Cross-industry expansion",
+      "Audience engagement"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Logan Paul",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Logan_Paul"
+      }
+    ],
+    "attributes": {
+      "body": 94,
+      "mind": 106,
+      "happiness": 93,
+      "fame": 151,
+      "looks": 88,
+      "luck": 86
+    },
+    "talentRanks": [
+      2717,
+      74589,
+      17057
+    ]
+  },
+  {
+    "id": "real-0050",
+    "name": "Dream",
+    "originalName": "Clay",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Orlando",
+      "region": "Florida",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "YouTuber / Streamer",
+    "category": "entertainer",
+    "tags": [
+      "YouTube",
+      "Minecraft",
+      "Gaming",
+      "Viral"
+    ],
+    "achievements": [
+      "Massive Minecraft content success",
+      "Record-breaking viral videos",
+      "Large anonymous-to-public following"
+    ],
+    "signatureTalents": [
+      "Minecraft gameplay and storytelling",
+      "Viral marketing",
+      "Community building"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Dream (YouTuber)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dream_(YouTuber)"
+      }
+    ],
+    "attributes": {
+      "body": 108,
+      "mind": 93,
+      "happiness": 109,
+      "fame": 145,
+      "looks": 92,
+      "luck": 131
+    },
+    "talentRanks": [
+      3857,
+      7865,
+      23243
+    ]
+  },
+  {
+    "id": "real-0051",
+    "name": "Sweetie Fox",
+    "originalName": "Daria",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Yekaterinburg",
+      "region": "Sverdlovsk Oblast",
+      "country": "Russia"
+    },
+    "nationalities": [
+      "Russian"
+    ],
+    "occupation": "Adult Performer / Cosplayer",
+    "category": "pstar",
+    "tags": [
+      "Pornhub",
+      "Cosplay",
+      "OnlyFans",
+      "Amateur"
+    ],
+    "achievements": [
+      "Multiple Pornhub Awards for Cosplayer and Amateur",
+      "Top-ranked model on Pornhub",
+      "AVN Fan Award for Favorite Cosplayer"
+    ],
+    "signatureTalents": [
+      "Cosplay-themed adult content",
+      "High-volume production",
+      "Cross-platform audience building"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Sweetie Fox",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sweetie_Fox"
+      },
+      {
+        "title": "Sweetie Fox",
+        "publisher": "IAFD",
+        "url": "https://www.iafd.com"
+      }
+    ],
+    "attributes": {
+      "body": 104,
+      "mind": 109,
+      "happiness": 91,
+      "fame": 116,
+      "looks": 105,
+      "luck": 96
+    },
+    "talentRanks": [
+      19653,
+      18557,
+      6655
+    ]
+  },
+  {
+    "id": "real-0052",
+    "name": "Bhad Bhabie",
+    "originalName": "Danielle Bregoli",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Boynton Beach",
+      "region": "Florida",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Rapper / Content Creator",
+    "category": "pstar",
+    "tags": [
+      "OnlyFans",
+      "Rap",
+      "Social Media",
+      "Influencer"
+    ],
+    "achievements": [
+      "Reported high OnlyFans earnings",
+      "Viral early internet fame",
+      "Music career transition"
+    ],
+    "signatureTalents": [
+      "Viral personal branding",
+      "Multi-platform monetization",
+      "Public persona management"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Bhad Bhabie",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bhad_Bhabie"
+      }
+    ],
+    "attributes": {
+      "body": 132,
+      "mind": 109,
+      "happiness": 81,
+      "fame": 95,
+      "looks": 107,
+      "luck": 87
+    },
+    "talentRanks": [
+      6220,
+      19205,
+      6220
+    ]
+  },
+  {
+    "id": "real-0053",
+    "name": "Corinna Kopf",
+    "originalName": "Corinna Kopf",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Orange County",
+      "region": "California",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "YouTuber / Content Creator",
+    "category": "entertainer",
+    "tags": [
+      "YouTube",
+      "OnlyFans",
+      "Twitch",
+      "Influencer"
+    ],
+    "achievements": [
+      "High reported OnlyFans earnings",
+      "Successful YouTube and streaming career",
+      "Brand partnerships"
+    ],
+    "signatureTalents": [
+      "Content creation across platforms",
+      "Audience engagement",
+      "Monetization strategies"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Corinna Kopf",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Corinna_Kopf"
+      }
+    ],
+    "attributes": {
+      "body": 94,
+      "mind": 121,
+      "happiness": 115,
+      "fame": 150,
+      "looks": 86,
+      "luck": 93
+    },
+    "talentRanks": [
+      54391,
+      5582,
+      1949
+    ]
+  },
+  {
+    "id": "real-0054",
+    "name": "Elly Clutch",
+    "originalName": "Elly Clutch",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Los Angeles",
+      "region": "California",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Pornhub",
+      "Adult Film",
+      "Newcomer"
+    ],
+    "achievements": [
+      "Pornhub Awards recognition including Most Popular Female Newcomer",
+      "Rapid rise in rankings"
+    ],
+    "signatureTalents": [
+      "On-screen performance",
+      "Social media presence"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Pornhub Awards",
+        "publisher": "Pornhub",
+        "url": "https://www.pornhub.com"
+      }
+    ],
+    "attributes": {
+      "body": 155,
+      "mind": 88,
+      "happiness": 106,
+      "fame": 125,
+      "looks": 133,
+      "luck": 86
+    },
+    "talentRanks": [
+      6474,
+      28211
+    ]
+  },
+  {
+    "id": "real-0055",
+    "name": "Yasmina Khan",
+    "originalName": "Yasmina Khan",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Crawley",
+      "region": "England",
+      "country": "United Kingdom"
+    },
+    "nationalities": [
+      "British"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Pornhub",
+      "Newcomer",
+      "Adult Film"
+    ],
+    "achievements": [
+      "Most Popular Female Newcomer at Pornhub Awards"
+    ],
+    "signatureTalents": [
+      "Performance appeal",
+      "Rapid industry entry"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Pornhub Awards 2026",
+        "publisher": "XBIZ",
+        "url": "https://www.xbiz.com"
+      }
+    ],
+    "attributes": {
+      "body": 133,
+      "mind": 68,
+      "happiness": 107,
+      "fame": 131,
+      "looks": 141,
+      "luck": 126
+    },
+    "talentRanks": [
+      3319,
+      43679
+    ]
+  },
+  {
+    "id": "real-0056",
+    "name": "Mariana Martix",
+    "originalName": "Mariana Martix",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Medellín",
+      "region": "Antioquia",
+      "country": "Colombia"
+    },
+    "nationalities": [
+      "Colombian"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Pornhub",
+      "Adult Film",
+      "Anal"
+    ],
+    "achievements": [
+      "Top Anal Performer recognition at Pornhub Awards",
+      "High rankings"
+    ],
+    "signatureTalents": [
+      "Specialized performance categories",
+      "Audience popularity"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Pornhub Awards",
+        "publisher": "Pornhub",
+        "url": "https://www.pornhub.com"
+      }
+    ],
+    "attributes": {
+      "body": 146,
+      "mind": 94,
+      "happiness": 89,
+      "fame": 81,
+      "looks": 112,
+      "luck": 76
+    },
+    "talentRanks": [
+      9661,
+      9661
+    ]
+  },
+  {
+    "id": "real-0057",
+    "name": "Malik Delgaty",
+    "originalName": "Malik Delgaty",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Montreal",
+      "region": "Quebec",
+      "country": "Canada"
+    },
+    "nationalities": [
+      "Canadian"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Pornhub",
+      "Gay",
+      "Adult Film"
+    ],
+    "achievements": [
+      "Most Popular Gay Performer at Pornhub Awards"
+    ],
+    "signatureTalents": [
+      "Niche category performance",
+      "High viewership"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Pornhub Awards",
+        "publisher": "Pornhub",
+        "url": "https://www.pornhub.com"
+      }
+    ],
+    "attributes": {
+      "body": 96,
+      "mind": 102,
+      "happiness": 97,
+      "fame": 90,
+      "looks": 130,
+      "luck": 100
+    },
+    "talentRanks": [
+      11639,
+      36215
+    ]
+  },
+  {
+    "id": "real-0058",
+    "name": "Ninja",
+    "originalName": "Tyler Blevins",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Detroit",
+      "region": "Michigan",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Streamer",
+    "category": "entertainer",
+    "tags": [
+      "Twitch",
+      "Fortnite",
+      "Gaming",
+      "Streaming"
+    ],
+    "achievements": [
+      "Pioneered mainstream Fortnite streaming",
+      "Massive early Twitch following",
+      "High-profile brand deals"
+    ],
+    "signatureTalents": [
+      "Live gaming entertainment",
+      "Audience growth",
+      "Cross-platform presence"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Ninja",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ninja_(gamer)"
+      }
+    ],
+    "attributes": {
+      "body": 89,
+      "mind": 114,
+      "happiness": 83,
+      "fame": 132,
+      "looks": 73,
+      "luck": 102
+    },
+    "talentRanks": [
+      811,
+      64937,
+      811
+    ]
+  },
+  {
+    "id": "real-0059",
+    "name": "Valkyrae",
+    "originalName": "Rachell Hofstetter",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Moses Lake",
+      "region": "Washington",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Streamer / YouTuber",
+    "category": "entertainer",
+    "tags": [
+      "Twitch",
+      "YouTube",
+      "Gaming",
+      "100 Thieves"
+    ],
+    "achievements": [
+      "Co-owner of 100 Thieves",
+      "High Twitch and YouTube following",
+      "Multiple streaming awards"
+    ],
+    "signatureTalents": [
+      "Live streaming engagement",
+      "Content variety",
+      "Business involvement in esports"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Valkyrae",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Valkyrae"
+      }
+    ],
+    "attributes": {
+      "body": 91,
+      "mind": 92,
+      "happiness": 123,
+      "fame": 137,
+      "looks": 84,
+      "luck": 93
+    },
+    "talentRanks": [
+      2332,
+      2332,
+      51618
+    ]
+  },
+  {
+    "id": "real-0060",
+    "name": "Hasan Piker",
+    "originalName": "Hasan Doğan Piker",
+    "gender": "male",
+    "birthPlace": {
+      "city": "New Brunswick",
+      "region": "New Jersey",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American",
+      "Turkish"
+    ],
+    "occupation": "Streamer / Political Commentator",
+    "category": "entertainer",
+    "tags": [
+      "Twitch",
+      "Political Commentary",
+      "Just Chatting"
+    ],
+    "achievements": [
+      "One of the largest political Twitch streams",
+      "High concurrent viewership",
+      "Cross-platform influence"
+    ],
+    "signatureTalents": [
+      "Live political commentary",
+      "Audience debate and engagement",
+      "Long-form streaming"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Hasan Piker",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hasan_Piker"
+      }
+    ],
+    "attributes": {
+      "body": 122,
+      "mind": 97,
+      "happiness": 103,
+      "fame": 125,
+      "looks": 101,
+      "luck": 119
+    },
+    "talentRanks": [
+      4861,
+      4861,
+      11498
+    ]
+  },
+  {
+    "id": "real-0061",
+    "name": "Sykkuno",
+    "originalName": "Thomas",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Southern California",
+      "region": "California",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Streamer",
+    "category": "entertainer",
+    "tags": [
+      "Twitch",
+      "Among Us",
+      "Variety Streaming",
+      "OfflineTV"
+    ],
+    "achievements": [
+      "Massive growth during Among Us boom",
+      "High positive community reputation",
+      "Consistent high viewership"
+    ],
+    "signatureTalents": [
+      "Wholesome variety streaming",
+      "Community building",
+      "Collaborative content"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Sykkuno",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sykkuno"
+      }
+    ],
+    "attributes": {
+      "body": 79,
+      "mind": 113,
+      "happiness": 73,
+      "fame": 143,
+      "looks": 92,
+      "luck": 105
+    },
+    "talentRanks": [
+      92690,
+      12139,
+      4275
+    ]
+  },
+  {
+    "id": "real-0062",
+    "name": "Kimberly Loaiza",
+    "originalName": "Kimberly Guadalupe Loaiza Martínez",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Mexicali",
+      "region": "Baja California",
+      "country": "Mexico"
+    },
+    "nationalities": [
+      "Mexican"
+    ],
+    "occupation": "TikToker / Influencer",
+    "category": "entertainer",
+    "tags": [
+      "TikTok",
+      "YouTube",
+      "Influencer",
+      "Spanish Content"
+    ],
+    "achievements": [
+      "One of the most-followed TikTok accounts in Latin America",
+      "Successful YouTube and brand expansion"
+    ],
+    "signatureTalents": [
+      "Short-form content creation",
+      "Audience growth in Spanish-speaking markets",
+      "Personal branding"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Kimberly Loaiza",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kimberly_Loaiza"
+      }
+    ],
+    "attributes": {
+      "body": 106,
+      "mind": 115,
+      "happiness": 84,
+      "fame": 132,
+      "looks": 80,
+      "luck": 85
+    },
+    "talentRanks": [
+      3247,
+      72149,
+      3247
+    ]
+  },
+  {
+    "id": "real-0063",
+    "name": "Lele Pons",
+    "originalName": "Eleonora Pons Maronese",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Caracas",
+      "region": "",
+      "country": "Venezuela"
+    },
+    "nationalities": [
+      "Venezuelan",
+      "American",
+      "Italian"
+    ],
+    "occupation": "YouTuber / Influencer",
+    "category": "entertainer",
+    "tags": [
+      "YouTube",
+      "TikTok",
+      "Comedy",
+      "Influencer"
+    ],
+    "achievements": [
+      "Early YouTube comedy success",
+      "Massive multi-platform following",
+      "Music and brand ventures"
+    ],
+    "signatureTalents": [
+      "Comedy sketches",
+      "Viral short-form content",
+      "Cross-platform growth"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Lele Pons",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lele_Pons"
+      }
+    ],
+    "attributes": {
+      "body": 73,
+      "mind": 104,
+      "happiness": 111,
+      "fame": 151,
+      "looks": 73,
+      "luck": 122
+    },
+    "talentRanks": [
+      7214,
+      70878,
+      3574
+    ]
+  },
+  {
+    "id": "real-0064",
+    "name": "Domelipa",
+    "originalName": "Domenica González",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Monterrey",
+      "region": "Nuevo León",
+      "country": "Mexico"
+    },
+    "nationalities": [
+      "Mexican"
+    ],
+    "occupation": "TikToker",
+    "category": "entertainer",
+    "tags": [
+      "TikTok",
+      "Influencer",
+      "Spanish Content"
+    ],
+    "achievements": [
+      "High TikTok follower count",
+      "Strong influence in Latin American social media"
+    ],
+    "signatureTalents": [
+      "Short-form viral content",
+      "Audience engagement"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "TikTok rankings",
+        "publisher": "Various",
+        "url": "https://www.tiktok.com"
+      }
+    ],
+    "attributes": {
+      "body": 104,
+      "mind": 86,
+      "happiness": 67,
+      "fame": 124,
+      "looks": 131,
+      "luck": 76
+    },
+    "talentRanks": [
+      1621,
+      16377
+    ]
+  },
+  {
+    "id": "real-0065",
+    "name": "Jason Derulo",
+    "originalName": "Jason Joel Desrouleaux",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Miramar",
+      "region": "Florida",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Singer / Influencer",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "TikTok",
+      "Social Media",
+      "Pop"
+    ],
+    "achievements": [
+      "Multiple chart-topping singles",
+      "High TikTok and social media presence",
+      "Successful music career"
+    ],
+    "signatureTalents": [
+      "Pop performance",
+      "Social media content",
+      "Brand collaboration"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Jason Derulo",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jason_Derulo"
+      }
+    ],
+    "attributes": {
+      "body": 105,
+      "mind": 125,
+      "happiness": 71,
+      "fame": 117,
+      "looks": 126,
+      "luck": 95
+    },
+    "talentRanks": [
+      6992,
+      24120,
+      113443
+    ]
+  },
+  {
+    "id": "real-0066",
+    "name": "Dwayne Johnson",
+    "originalName": "Dwayne Douglas Johnson",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Hayward",
+      "region": "California",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American",
+      "Canadian",
+      "Samoan"
+    ],
+    "occupation": "Actor / Wrestler",
+    "category": "artist",
+    "tags": [
+      "Acting",
+      "Wrestling",
+      "Social Media",
+      "Business"
+    ],
+    "achievements": [
+      "Highest-paid actors lists",
+      "WWE success",
+      "Major film franchises and social media influence"
+    ],
+    "signatureTalents": [
+      "Screen presence",
+      "Physical performance",
+      "Public branding"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Dwayne Johnson",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dwayne_Johnson"
+      }
+    ],
+    "attributes": {
+      "body": 170,
+      "mind": 125,
+      "happiness": 110,
+      "fame": 170,
+      "looks": 135,
+      "luck": 130
+    },
+    "talentRanks": [
+      25,
+      15,
+      40
+    ]
+  },
+  {
+    "id": "real-0067",
+    "name": "Will Smith",
+    "originalName": "Willard Carroll Smith II",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Philadelphia",
+      "region": "Pennsylvania",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Actor / Rapper",
+    "category": "artist",
+    "tags": [
+      "Acting",
+      "Music",
+      "Social Media",
+      "Comedy"
+    ],
+    "achievements": [
+      "Oscar winner",
+      "Major box office success",
+      "Long career in music and film"
+    ],
+    "signatureTalents": [
+      "Acting range",
+      "Comedy and music performance",
+      "Public persona"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Will Smith",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Will_Smith"
+      }
+    ],
+    "attributes": {
+      "body": 97,
+      "mind": 124,
+      "happiness": 67,
+      "fame": 124,
+      "looks": 89,
+      "luck": 124
+    },
+    "talentRanks": [
+      1912,
+      7783,
+      34599
+    ]
+  },
+  {
+    "id": "real-0068",
+    "name": "Billie Eilish",
+    "originalName": "Billie Eilish Pirate Baird O'Connell",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Los Angeles",
+      "region": "California",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Singer / Songwriter",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Pop",
+      "Grammy",
+      "Social Media"
+    ],
+    "achievements": [
+      "Multiple Grammy Awards",
+      "Massive commercial success",
+      "Cultural influence in music and fashion"
+    ],
+    "signatureTalents": [
+      "Songwriting",
+      "Vocal performance",
+      "Artistic direction"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Billie Eilish",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Billie_Eilish"
+      }
+    ],
+    "attributes": {
+      "body": 128,
+      "mind": 126,
+      "happiness": 106,
+      "fame": 112,
+      "looks": 134,
+      "luck": 108
+    },
+    "talentRanks": [
+      640,
+      69294,
+      3864
+    ]
+  },
+  {
+    "id": "real-0069",
+    "name": "Selena Gomez",
+    "originalName": "Selena Marie Gomez",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Grand Prairie",
+      "region": "Texas",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Singer / Actress",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Acting",
+      "Social Media",
+      "Rare Beauty"
+    ],
+    "achievements": [
+      "Major music and acting career",
+      "Successful beauty brand Rare Beauty",
+      "High social media influence"
+    ],
+    "signatureTalents": [
+      "Music performance",
+      "Acting",
+      "Entrepreneurship in beauty"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Selena Gomez",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Selena_Gomez"
+      }
+    ],
+    "attributes": {
+      "body": 79,
+      "mind": 126,
+      "happiness": 59,
+      "fame": 121,
+      "looks": 151,
+      "luck": 118
+    },
+    "talentRanks": [
+      1549,
+      1549,
+      3468
+    ]
+  },
+  {
+    "id": "real-0070",
+    "name": "Karol G",
+    "originalName": "Carolina Giraldo Navarro",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Medellín",
+      "region": "Antioquia",
+      "country": "Colombia"
+    },
+    "nationalities": [
+      "Colombian"
+    ],
+    "occupation": "Singer",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Reggaeton",
+      "Latin",
+      "Social Media"
+    ],
+    "achievements": [
+      "Global Latin music success",
+      "Multiple chart-topping albums and singles",
+      "High social media presence"
+    ],
+    "signatureTalents": [
+      "Vocal performance",
+      "Songwriting",
+      "Stage presence"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Karol G",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Karol_G"
+      }
+    ],
+    "attributes": {
+      "body": 127,
+      "mind": 140,
+      "happiness": 86,
+      "fame": 125,
+      "looks": 101,
+      "luck": 120
+    },
+    "talentRanks": [
+      1837,
+      25470,
+      1837
+    ]
+  },
+  {
+    "id": "real-0071",
+    "name": "Shakira",
+    "originalName": "Shakira Isabel Mebarak Ripoll",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Barranquilla",
+      "region": "Atlántico",
+      "country": "Colombia"
+    },
+    "nationalities": [
+      "Colombian"
+    ],
+    "occupation": "Singer / Songwriter",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Pop",
+      "Latin",
+      "Dance"
+    ],
+    "achievements": [
+      "Global music icon with multiple Grammys",
+      "Massive commercial success",
+      "Cultural influence across decades"
+    ],
+    "signatureTalents": [
+      "Vocal range",
+      "Dance and performance",
+      "Songwriting"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Shakira",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Shakira"
+      }
+    ],
+    "attributes": {
+      "body": 121,
+      "mind": 129,
+      "happiness": 81,
+      "fame": 155,
+      "looks": 129,
+      "luck": 85
+    },
+    "talentRanks": [
+      3176,
+      3176,
+      69357
+    ]
+  },
+  {
+    "id": "real-0074",
+    "name": "LeBron James",
+    "originalName": "LeBron Raymone James",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Akron",
+      "region": "Ohio",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Basketball Player",
+    "category": "athlete",
+    "tags": [
+      "Basketball",
+      "NBA",
+      "Sports",
+      "Business"
+    ],
+    "achievements": [
+      "Multiple NBA championships and MVP awards",
+      "All-time scoring leader",
+      "Business ventures outside basketball"
+    ],
+    "signatureTalents": [
+      "All-around basketball skills",
+      "Leadership",
+      "Longevity"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "LeBron James",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/LeBron_James"
+      }
+    ],
+    "attributes": {
+      "body": 175,
+      "mind": 145,
+      "happiness": 108,
+      "fame": 175,
+      "looks": 110,
+      "luck": 130
+    },
+    "talentRanks": [
+      15,
+      25,
+      10
+    ]
+  },
+  {
+    "id": "real-0076",
+    "name": "Roger Federer",
+    "originalName": "Roger Federer",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Basel",
+      "region": "",
+      "country": "Switzerland"
+    },
+    "nationalities": [
+      "Swiss"
+    ],
+    "occupation": "Tennis Player",
+    "category": "athlete",
+    "tags": [
+      "Tennis",
+      "Sports",
+      "Grand Slam"
+    ],
+    "achievements": [
+      "20 Grand Slam titles",
+      "Longest time as world No. 1",
+      "Elegant playing style recognition"
+    ],
+    "signatureTalents": [
+      "Technical excellence",
+      "Grace and consistency",
+      "Sportsmanship"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Roger Federer",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Roger_Federer"
+      }
+    ],
+    "attributes": {
+      "body": 148,
+      "mind": 138,
+      "happiness": 120,
+      "fame": 162,
+      "looks": 120,
+      "luck": 122
+    },
+    "talentRanks": [
+      10,
+      6,
+      40
+    ]
+  },
+  {
+    "id": "real-0079",
+    "name": "Michael Jordan",
+    "originalName": "Michael Jeffrey Jordan",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Brooklyn",
+      "region": "New York",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Basketball Player / Businessman",
+    "category": "athlete",
+    "tags": [
+      "Basketball",
+      "NBA",
+      "Sports",
+      "Business"
+    ],
+    "achievements": [
+      "Six NBA championships",
+      "Five MVP awards",
+      "Global brand and business empire"
+    ],
+    "signatureTalents": [
+      "Competitive dominance",
+      "Clutch performance",
+      "Brand building"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Michael Jordan",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Michael_Jordan"
+      }
+    ],
+    "attributes": {
+      "body": 170,
+      "mind": 150,
+      "happiness": 100,
+      "fame": 180,
+      "looks": 115,
+      "luck": 135
+    },
+    "talentRanks": [
+      5,
+      8,
+      25
+    ]
+  },
+  {
+    "id": "real-0082",
+    "name": "Adele",
+    "originalName": "Adele Laurie Blue Adkins",
+    "gender": "female",
+    "birthPlace": {
+      "city": "London",
+      "region": "England",
+      "country": "United Kingdom"
+    },
+    "nationalities": [
+      "British"
+    ],
+    "occupation": "Singer / Songwriter",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Soul",
+      "Pop",
+      "Vocal"
+    ],
+    "achievements": [
+      "Multiple Grammy Awards",
+      "Massive album sales",
+      "Iconic vocal performances"
+    ],
+    "signatureTalents": [
+      "Vocal range and emotion",
+      "Songwriting",
+      "Live performance"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Adele",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adele"
+      }
+    ],
+    "attributes": {
+      "body": 100,
+      "mind": 135,
+      "happiness": 85,
+      "fame": 160,
+      "looks": 110,
+      "luck": 105
+    },
+    "talentRanks": [
+      8,
+      30,
+      20
+    ]
+  },
+  {
+    "id": "real-0083",
+    "name": "Ed Sheeran",
+    "originalName": "Edward Christopher Sheeran",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Halifax",
+      "region": "West Yorkshire",
+      "country": "United Kingdom"
+    },
+    "nationalities": [
+      "British"
+    ],
+    "occupation": "Singer / Songwriter",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Pop",
+      "Folk",
+      "Songwriting"
+    ],
+    "achievements": [
+      "Global chart success",
+      "Record-breaking tours",
+      "Prolific songwriting"
+    ],
+    "signatureTalents": [
+      "Songwriting",
+      "Acoustic performance",
+      "Live looping"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Ed Sheeran",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ed_Sheeran"
+      }
+    ],
+    "attributes": {
+      "body": 101,
+      "mind": 144,
+      "happiness": 79,
+      "fame": 157,
+      "looks": 117,
+      "luck": 95
+    },
+    "talentRanks": [
+      16475,
+      2503,
+      26362
+    ]
+  },
+  {
+    "id": "real-0084",
+    "name": "Drake",
+    "originalName": "Aubrey Drake Graham",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Toronto",
+      "region": "Ontario",
+      "country": "Canada"
+    },
+    "nationalities": [
+      "Canadian",
+      "American"
+    ],
+    "occupation": "Rapper / Singer",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Hip-Hop",
+      "R&B",
+      "Streaming"
+    ],
+    "achievements": [
+      "Multiple chart records",
+      "High streaming numbers",
+      "Cultural influence in hip-hop"
+    ],
+    "signatureTalents": [
+      "Lyricism and melody",
+      "Hit-making",
+      "Brand building"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Drake",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Drake_(musician)"
+      }
+    ],
+    "attributes": {
+      "body": 87,
+      "mind": 126,
+      "happiness": 111,
+      "fame": 155,
+      "looks": 136,
+      "luck": 112
+    },
+    "talentRanks": [
+      1672,
+      61437,
+      14210
+    ]
+  },
+  {
+    "id": "real-0085",
+    "name": "The Weeknd",
+    "originalName": "Abel Makkonen Tesfaye",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Toronto",
+      "region": "Ontario",
+      "country": "Canada"
+    },
+    "nationalities": [
+      "Canadian"
+    ],
+    "occupation": "Singer / Songwriter",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "R&B",
+      "Pop",
+      "Performance"
+    ],
+    "achievements": [
+      "Multiple chart-topping albums",
+      "Grammy Awards",
+      "Iconic live performances"
+    ],
+    "signatureTalents": [
+      "Vocal style",
+      "Artistic vision",
+      "Hit production"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "The Weeknd",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/The_Weeknd"
+      }
+    ],
+    "attributes": {
+      "body": 110,
+      "mind": 91,
+      "happiness": 67,
+      "fame": 169,
+      "looks": 99,
+      "luck": 103
+    },
+    "talentRanks": [
+      668,
+      11517,
+      3892
+    ]
+  },
+  {
+    "id": "real-0086",
+    "name": "Ariana Grande",
+    "originalName": "Ariana Grande-Butera",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Boca Raton",
+      "region": "Florida",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Singer / Actress",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Pop",
+      "Vocal",
+      "Social Media"
+    ],
+    "achievements": [
+      "Multiple chart success",
+      "Strong vocal reputation",
+      "Cultural influence"
+    ],
+    "signatureTalents": [
+      "Vocal range",
+      "Pop performance",
+      "Fan connection"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Ariana Grande",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ariana_Grande"
+      }
+    ],
+    "attributes": {
+      "body": 114,
+      "mind": 145,
+      "happiness": 70,
+      "fame": 137,
+      "looks": 98,
+      "luck": 89
+    },
+    "talentRanks": [
+      8722,
+      16285,
+      21410
+    ]
+  },
+  {
+    "id": "real-0088",
+    "name": "Lady Gaga",
+    "originalName": "Stefani Joanne Angelina Germanotta",
+    "gender": "female",
+    "birthPlace": {
+      "city": "New York City",
+      "region": "New York",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Singer / Actress",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Pop",
+      "Performance",
+      "Acting"
+    ],
+    "achievements": [
+      "Multiple Grammy and Oscar recognition",
+      "Iconic performances and albums",
+      "Cultural impact"
+    ],
+    "signatureTalents": [
+      "Vocal versatility",
+      "Theatrical performance",
+      "Artistic reinvention"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Lady Gaga",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lady_Gaga"
+      }
+    ],
+    "attributes": {
+      "body": 74,
+      "mind": 122,
+      "happiness": 87,
+      "fame": 156,
+      "looks": 137,
+      "luck": 113
+    },
+    "talentRanks": [
+      40355,
+      1080,
+      4140
+    ]
+  },
+  {
+    "id": "real-0089",
+    "name": "Kanye West",
+    "originalName": "Ye",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Atlanta",
+      "region": "Georgia",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Rapper / Producer",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Hip-Hop",
+      "Production",
+      "Fashion"
+    ],
+    "achievements": [
+      "Multiple Grammy Awards",
+      "Influential albums",
+      "Fashion and production impact"
+    ],
+    "signatureTalents": [
+      "Music production",
+      "Artistic vision",
+      "Cultural influence"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Kanye West",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kanye_West"
+      }
+    ],
+    "attributes": {
+      "body": 85,
+      "mind": 155,
+      "happiness": 55,
+      "fame": 170,
+      "looks": 95,
+      "luck": 95
+    },
+    "talentRanks": [
+      12,
+      25,
+      45
+    ]
+  },
+  {
+    "id": "real-0090",
+    "name": "Kendrick Lamar",
+    "originalName": "Kendrick Lamar Duckworth",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Compton",
+      "region": "California",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Rapper",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Hip-Hop",
+      "Lyricism",
+      "Pulitzer"
+    ],
+    "achievements": [
+      "Pulitzer Prize for Music",
+      "Multiple Grammy Awards",
+      "Critical and commercial acclaim"
+    ],
+    "signatureTalents": [
+      "Lyricism",
+      "Storytelling",
+      "Artistic depth"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Kendrick Lamar",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Kendrick_Lamar"
+      }
+    ],
+    "attributes": {
+      "body": 95,
+      "mind": 160,
+      "happiness": 95,
+      "fame": 155,
+      "looks": 100,
+      "luck": 115
+    },
+    "talentRanks": [
+      6,
+      10,
+      35
+    ]
+  },
+  {
+    "id": "real-0091",
+    "name": "Bad Bunny",
+    "originalName": "Benito Antonio Martínez Ocasio",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Vega Baja",
+      "region": "",
+      "country": "Puerto Rico"
+    },
+    "nationalities": [
+      "Puerto Rican"
+    ],
+    "occupation": "Rapper / Singer",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Reggaeton",
+      "Latin Trap",
+      "Streaming"
+    ],
+    "achievements": [
+      "Global streaming records",
+      "Multiple chart-topping albums",
+      "Cultural crossover success"
+    ],
+    "signatureTalents": [
+      "Genre blending",
+      "Vocal style",
+      "Cultural representation"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Bad Bunny",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bad_Bunny"
+      }
+    ],
+    "attributes": {
+      "body": 85,
+      "mind": 146,
+      "happiness": 75,
+      "fame": 146,
+      "looks": 84,
+      "luck": 102
+    },
+    "talentRanks": [
+      1887,
+      9904,
+      1887
+    ]
+  },
+  {
+    "id": "real-0094",
+    "name": "Sabrina Carpenter",
+    "originalName": "Sabrina Ann Lynn Carpenter",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Quakertown",
+      "region": "Pennsylvania",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Singer / Actress",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Pop",
+      "Acting",
+      "Social Media"
+    ],
+    "achievements": [
+      "Major pop success",
+      "Acting career",
+      "Strong social media presence"
+    ],
+    "signatureTalents": [
+      "Vocal performance",
+      "Songwriting",
+      "Multi-media career"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Sabrina Carpenter",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Sabrina_Carpenter"
+      }
+    ],
+    "attributes": {
+      "body": 125,
+      "mind": 107,
+      "happiness": 97,
+      "fame": 134,
+      "looks": 126,
+      "luck": 104
+    },
+    "talentRanks": [
+      7154,
+      10416,
+      7154
+    ]
+  },
+  {
+    "id": "real-0095",
+    "name": "Olivia Rodrigo",
+    "originalName": "Olivia Isabel Rodrigo",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Temecula",
+      "region": "California",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Singer / Songwriter",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Pop",
+      "Songwriting",
+      "Grammy"
+    ],
+    "achievements": [
+      "Debut album success",
+      "Grammy Awards",
+      "Cultural impact with early releases"
+    ],
+    "signatureTalents": [
+      "Songwriting",
+      "Emotional vocal delivery",
+      "Hit composition"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Olivia Rodrigo",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olivia_Rodrigo"
+      }
+    ],
+    "attributes": {
+      "body": 131,
+      "mind": 141,
+      "happiness": 59,
+      "fame": 120,
+      "looks": 122,
+      "luck": 76
+    },
+    "talentRanks": [
+      1685,
+      3984,
+      1685
+    ]
+  },
+  {
+    "id": "real-0096",
+    "name": "Doja Cat",
+    "originalName": "Amala Ratna Zandile Dlamini",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Los Angeles",
+      "region": "California",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American",
+      "South African"
+    ],
+    "occupation": "Rapper / Singer",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Rap",
+      "Pop",
+      "Performance"
+    ],
+    "achievements": [
+      "Chart-topping hits",
+      "Unique artistic style",
+      "Strong visual and performance presence"
+    ],
+    "signatureTalents": [
+      "Genre versatility",
+      "Creative direction",
+      "Viral appeal"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Doja Cat",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Doja_Cat"
+      }
+    ],
+    "attributes": {
+      "body": 108,
+      "mind": 141,
+      "happiness": 52,
+      "fame": 155,
+      "looks": 92,
+      "luck": 106
+    },
+    "talentRanks": [
+      1300,
+      1300,
+      15602
+    ]
+  },
+  {
+    "id": "real-0097",
+    "name": "Megan Thee Stallion",
+    "originalName": "Megan Jovon Ruth Pete",
+    "gender": "female",
+    "birthPlace": {
+      "city": "San Antonio",
+      "region": "Texas",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Rapper",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Rap",
+      "Hip-Hop",
+      "Performance"
+    ],
+    "achievements": [
+      "Multiple Grammy Awards",
+      "Chart success",
+      "Cultural impact in hip-hop"
+    ],
+    "signatureTalents": [
+      "Rap performance",
+      "Lyric delivery",
+      "Stage presence"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Megan Thee Stallion",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Megan_Thee_Stallion"
+      }
+    ],
+    "attributes": {
+      "body": 134,
+      "mind": 146,
+      "happiness": 80,
+      "fame": 139,
+      "looks": 93,
+      "luck": 106
+    },
+    "talentRanks": [
+      1646,
+      6973,
+      1646
+    ]
+  },
+  {
+    "id": "real-0098",
+    "name": "Nicki Minaj",
+    "originalName": "Onika Tanya Maraj-Petty",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Port of Spain",
+      "region": "",
+      "country": "Trinidad and Tobago"
+    },
+    "nationalities": [
+      "Trinidadian",
+      "American"
+    ],
+    "occupation": "Rapper / Singer",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Rap",
+      "Hip-Hop",
+      "Performance"
+    ],
+    "achievements": [
+      "Record-breaking chart success for female rapper",
+      "Cultural influence",
+      "Long career dominance"
+    ],
+    "signatureTalents": [
+      "Rap versatility",
+      "Persona creation",
+      "Hit-making"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Nicki Minaj",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Nicki_Minaj"
+      }
+    ],
+    "attributes": {
+      "body": 135,
+      "mind": 117,
+      "happiness": 71,
+      "fame": 130,
+      "looks": 128,
+      "luck": 109
+    },
+    "talentRanks": [
+      1662,
+      48344,
+      1662
+    ]
+  },
+  {
+    "id": "real-0099",
+    "name": "Cardi B",
+    "originalName": "Belcalis Marlenis Almánzar",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Washington Heights",
+      "region": "New York",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American",
+      "Dominican"
+    ],
+    "occupation": "Rapper",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Rap",
+      "Hip-Hop",
+      "Social Media"
+    ],
+    "achievements": [
+      "Chart-topping success",
+      "Grammy Award",
+      "Strong social media and brand presence"
+    ],
+    "signatureTalents": [
+      "Rap delivery",
+      "Public personality",
+      "Hit collaboration"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Cardi B",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cardi_B"
+      }
+    ],
+    "attributes": {
+      "body": 81,
+      "mind": 119,
+      "happiness": 79,
+      "fame": 150,
+      "looks": 90,
+      "luck": 139
+    },
+    "talentRanks": [
+      6020,
+      28488,
+      131736
+    ]
+  },
+  {
+    "id": "real-0100",
+    "name": "Post Malone",
+    "originalName": "Austin Richard Post",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Syracuse",
+      "region": "New York",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Singer / Rapper",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Hip-Hop",
+      "Pop",
+      "Genre-blending"
+    ],
+    "achievements": [
+      "Multiple chart-topping albums",
+      "Genre-crossing success",
+      "High streaming numbers"
+    ],
+    "signatureTalents": [
+      "Vocal style",
+      "Genre versatility",
+      "Melodic rap"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Post Malone",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Post_Malone"
+      }
+    ],
+    "attributes": {
+      "body": 93,
+      "mind": 112,
+      "happiness": 98,
+      "fame": 140,
+      "looks": 125,
+      "luck": 101
+    },
+    "talentRanks": [
+      4288,
+      4288,
+      81772
     ]
   }
 ]
