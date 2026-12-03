@@ -1,0 +1,930 @@
+[
+  {
+    "id": "real-0001",
+    "name": "Elon Musk",
+    "originalName": "Elon Reeve Musk",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Pretoria",
+      "region": "Gauteng",
+      "country": "South Africa"
+    },
+    "nationalities": [
+      "South African",
+      "Canadian",
+      "American"
+    ],
+    "occupation": "Entrepreneur",
+    "category": "entrepreneur",
+    "tags": [
+      "Technology",
+      "Space",
+      "Electric Vehicles",
+      "Innovation",
+      "Business"
+    ],
+    "achievements": [
+      "Founded SpaceX and advanced reusable rocket technology",
+      "Led Tesla to become a leading electric vehicle company",
+      "Co-founded PayPal",
+      "Acquired and restructured Twitter into X"
+    ],
+    "signatureTalents": [
+      "Engineering Design",
+      "Strategic Scaling of Technology Companies",
+      "Product Vision and Iteration"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Elon Musk",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Elon_Musk"
+      },
+      {
+        "title": "Elon Musk",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/money/Elon-Musk"
+      }
+    ]
+  },
+  {
+    "id": "real-0002",
+    "name": "Mukesh Ambani",
+    "originalName": "Mukesh Dhirubhai Ambani",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Aden",
+      "region": "Aden",
+      "country": "Yemen"
+    },
+    "nationalities": [
+      "Indian"
+    ],
+    "occupation": "Entrepreneur",
+    "category": "entrepreneur",
+    "tags": [
+      "Business",
+      "Energy",
+      "Telecommunications",
+      "Retail",
+      "Conglomerate"
+    ],
+    "achievements": [
+      "Chairman and Managing Director of Reliance Industries",
+      "Led development of the world's largest petroleum refinery complex in Jamnagar",
+      "Launched Jio Platforms, transforming India's mobile data market",
+      "Expanded Reliance into retail, digital services, and energy"
+    ],
+    "signatureTalents": [
+      "Industrial Project Execution",
+      "Conglomerate Diversification",
+      "Market Expansion Strategy"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Mukesh Ambani",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mukesh_Ambani"
+      },
+      {
+        "title": "Mukesh Ambani",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/money/Mukesh-Ambani"
+      }
+    ]
+  },
+  {
+    "id": "real-0003",
+    "name": "Masayoshi Son",
+    "originalName": "孫正義",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Tosu",
+      "region": "Saga Prefecture",
+      "country": "Japan"
+    },
+    "nationalities": [
+      "Japanese"
+    ],
+    "occupation": "Entrepreneur",
+    "category": "entrepreneur",
+    "tags": [
+      "Technology",
+      "Investment",
+      "Telecommunications",
+      "AI",
+      "Venture Capital"
+    ],
+    "achievements": [
+      "Founded SoftBank Group",
+      "Early major investment in Alibaba Group",
+      "Acquired ARM Holdings",
+      "Established SoftBank Vision Fund"
+    ],
+    "signatureTalents": [
+      "Long-term Technology Investing",
+      "Corporate Acquisition and Integration",
+      "Strategic Vision in Emerging Technologies"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Masayoshi Son",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Masayoshi_Son"
+      },
+      {
+        "title": "Biography: Masayoshi Son",
+        "publisher": "SoftBank Group",
+        "url": "https://group.softbank/en/about/officer/son"
+      }
+    ]
+  },
+  {
+    "id": "real-0004",
+    "name": "Bernard Arnault",
+    "originalName": "Bernard Jean Étienne Arnault",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Roubaix",
+      "region": "Nord",
+      "country": "France"
+    },
+    "nationalities": [
+      "French"
+    ],
+    "occupation": "Entrepreneur",
+    "category": "entrepreneur",
+    "tags": [
+      "Luxury Goods",
+      "Business",
+      "Fashion",
+      "Conglomerate",
+      "Art"
+    ],
+    "achievements": [
+      "Chairman and CEO of LVMH, the world's largest luxury goods company",
+      "Transformed Christian Dior and expanded LVMH portfolio",
+      "Built LVMH into the largest company by market capitalization in the eurozone"
+    ],
+    "signatureTalents": [
+      "Luxury Brand Management",
+      "Strategic Acquisitions in Fashion and Retail",
+      "Long-term Conglomerate Building"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Bernard Arnault",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bernard_Arnault"
+      },
+      {
+        "title": "Bernard Arnault",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/money/Bernard-Arnault"
+      }
+    ]
+  },
+  {
+    "id": "real-0005",
+    "name": "Satya Nadella",
+    "originalName": "Satya Narayana Nadella",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Hyderabad",
+      "region": "Telangana",
+      "country": "India"
+    },
+    "nationalities": [
+      "Indian",
+      "American"
+    ],
+    "occupation": "Entrepreneur",
+    "category": "entrepreneur",
+    "tags": [
+      "Technology",
+      "Cloud Computing",
+      "Software",
+      "Leadership",
+      "Business"
+    ],
+    "achievements": [
+      "CEO and Chairman of Microsoft",
+      "Led Microsoft's transformation to a cloud-first company with Azure",
+      "Drove growth in cloud, AI, and enterprise services"
+    ],
+    "signatureTalents": [
+      "Cloud Platform Development",
+      "Organizational Transformation",
+      "Enterprise Technology Strategy"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Satya Nadella",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Satya_Nadella"
+      },
+      {
+        "title": "Satya Nadella",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/money/Satya-Nadella"
+      }
+    ]
+  },
+  {
+    "id": "real-0006",
+    "name": "Aliko Dangote",
+    "originalName": "Aliko Dangote",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Kano",
+      "region": "Kano State",
+      "country": "Nigeria"
+    },
+    "nationalities": [
+      "Nigerian"
+    ],
+    "occupation": "Entrepreneur",
+    "category": "entrepreneur",
+    "tags": [
+      "Business",
+      "Manufacturing",
+      "Cement",
+      "Africa",
+      "Philanthropy"
+    ],
+    "achievements": [
+      "Founder and CEO of Dangote Group",
+      "Built Africa's largest cement production capacity",
+      "Expanded into sugar, salt, flour, and oil refining across Africa"
+    ],
+    "signatureTalents": [
+      "Industrial Manufacturing Scale-up",
+      "Regional Market Development",
+      "Commodity Business Expansion"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Aliko Dangote",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/biography/Aliko-Dangote"
+      },
+      {
+        "title": "Aliko Dangote",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Aliko_Dangote"
+      }
+    ]
+  },
+  {
+    "id": "real-0007",
+    "name": "Lionel Messi",
+    "originalName": "Lionel Andrés Messi",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Rosario",
+      "region": "Santa Fe",
+      "country": "Argentina"
+    },
+    "nationalities": [
+      "Argentine"
+    ],
+    "occupation": "Footballer",
+    "category": "athlete",
+    "tags": [
+      "Football",
+      "Sports",
+      "World Cup",
+      "Ballon d'Or",
+      "Playmaking"
+    ],
+    "achievements": [
+      "Won 8 Ballon d'Or awards",
+      "Led Argentina to 2022 FIFA World Cup victory",
+      "Multiple UEFA Champions League and La Liga titles with FC Barcelona",
+      "All-time top scorer for FC Barcelona and Argentina"
+    ],
+    "signatureTalents": [
+      "Dribbling and Close Control",
+      "Playmaking and Vision",
+      "Goal Scoring from Open Play"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Lionel Messi",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/biography/Lionel-Messi"
+      },
+      {
+        "title": "Lionel Messi Fast Facts",
+        "publisher": "CNN",
+        "url": "https://www.cnn.com/world/europe/lionel-messi-fast-facts"
+      }
+    ]
+  },
+  {
+    "id": "real-0008",
+    "name": "Cristiano Ronaldo",
+    "originalName": "Cristiano Ronaldo dos Santos Aveiro",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Funchal",
+      "region": "Madeira",
+      "country": "Portugal"
+    },
+    "nationalities": [
+      "Portuguese"
+    ],
+    "occupation": "Footballer",
+    "category": "athlete",
+    "tags": [
+      "Football",
+      "Sports",
+      "Goal Scoring",
+      "Ballon d'Or",
+      "Athleticism"
+    ],
+    "achievements": [
+      "Won 5 Ballon d'Or awards",
+      "Multiple UEFA Champions League titles with Manchester United and Real Madrid",
+      "All-time top international goalscorer for Portugal",
+      "Reached 900 official career goals"
+    ],
+    "signatureTalents": [
+      "Aerial Ability and Heading",
+      "Long-range Shooting",
+      "Physical Athleticism and Endurance"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Cristiano Ronaldo",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/biography/Cristiano-Ronaldo"
+      },
+      {
+        "title": "Cristiano Ronaldo Fast Facts",
+        "publisher": "CNN",
+        "url": "https://www.wral.com/archive/21319476/"
+      }
+    ]
+  },
+  {
+    "id": "real-0009",
+    "name": "Lewis Hamilton",
+    "originalName": "Lewis Carl Davidson Hamilton",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Stevenage",
+      "region": "Hertfordshire",
+      "country": "United Kingdom"
+    },
+    "nationalities": [
+      "British"
+    ],
+    "occupation": "Racing Driver",
+    "category": "athlete",
+    "tags": [
+      "Formula 1",
+      "Motorsport",
+      "Racing",
+      "Championships",
+      "Speed"
+    ],
+    "achievements": [
+      "Seven-time Formula One World Champion",
+      "Most Grand Prix wins in Formula One history",
+      "Multiple pole positions and race victories with Mercedes and Ferrari"
+    ],
+    "signatureTalents": [
+      "Race Craft and Overtaking",
+      "Qualifying Pace",
+      "Car Setup and Adaptation"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Lewis Hamilton",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/biography/Lewis-Hamilton"
+      },
+      {
+        "title": "Lewis Hamilton",
+        "publisher": "Biography.com",
+        "url": "https://www.biography.com/athletes/a63906099/lewis-hamilton"
+      }
+    ]
+  },
+  {
+    "id": "real-0010",
+    "name": "Novak Djokovic",
+    "originalName": "Novak Djokovic",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Belgrade",
+      "region": "Belgrade",
+      "country": "Serbia"
+    },
+    "nationalities": [
+      "Serbian"
+    ],
+    "occupation": "Tennis Player",
+    "category": "athlete",
+    "tags": [
+      "Tennis",
+      "Sports",
+      "Grand Slam",
+      "Endurance",
+      "Baseline Play"
+    ],
+    "achievements": [
+      "Multiple Grand Slam singles titles (record number in men's tennis)",
+      "Multiple ATP Finals and Masters 1000 titles",
+      "Longest-reigning world No. 1 in men's tennis history"
+    ],
+    "signatureTalents": [
+      "Return of Serve",
+      "Defensive Coverage and Retrieval",
+      "Mental Resilience in Long Matches"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Novak Djokovic",
+        "publisher": "Sporting News",
+        "url": "https://www.sportingnews.com/uk/tennis/news/where-novak-djokovic-nationality-current-residence/9d57ac9449c172b99a8d82ca"
+      },
+      {
+        "title": "Djokovic, Novak",
+        "publisher": "Encyclopedia.com",
+        "url": "https://www.encyclopedia.com/journals/culture-magazines/djokovic-novak"
+      }
+    ]
+  },
+  {
+    "id": "real-0011",
+    "name": "Serena Williams",
+    "originalName": "Serena Jameka Williams",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Saginaw",
+      "region": "Michigan",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Tennis Player",
+    "category": "athlete",
+    "tags": [
+      "Tennis",
+      "Sports",
+      "Grand Slam",
+      "Power",
+      "Athleticism"
+    ],
+    "achievements": [
+      "23 Grand Slam singles titles (open era record)",
+      "Multiple Olympic gold medals",
+      "Multiple WTA year-end No. 1 rankings"
+    ],
+    "signatureTalents": [
+      "Power Serving",
+      "Aggressive Baseline Hitting",
+      "Physical Dominance and Athleticism"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Serena Williams",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/biography/Serena-Williams"
+      },
+      {
+        "title": "The Birthplace of Tennis Pro Serena Williams",
+        "publisher": "Eat Healthy 365",
+        "url": "https://eathealthy365.com/details-on-where-serena-williams-was-born/"
+      }
+    ]
+  },
+  {
+    "id": "real-0012",
+    "name": "Usain Bolt",
+    "originalName": "Usain St. Leo Bolt",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Sherwood Content",
+      "region": "Trelawny Parish",
+      "country": "Jamaica"
+    },
+    "nationalities": [
+      "Jamaican"
+    ],
+    "occupation": "Sprinter",
+    "category": "athlete",
+    "tags": [
+      "Athletics",
+      "Sprinting",
+      "Olympics",
+      "Speed",
+      "World Records"
+    ],
+    "achievements": [
+      "Three-time Olympic gold medalist in 100m and 200m",
+      "World record holder in 100m and 200m",
+      "Eight Olympic gold medals in total"
+    ],
+    "signatureTalents": [
+      "Acceleration and Top-end Speed",
+      "Sprinting Technique",
+      "Race Execution Under Pressure"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Usain Bolt",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/biography/Usain-Bolt"
+      },
+      {
+        "title": "Usain Bolt",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Usain_Bolt"
+      }
+    ]
+  },
+  {
+    "id": "real-0013",
+    "name": "Taylor Swift",
+    "originalName": "Taylor Alison Swift",
+    "gender": "female",
+    "birthPlace": {
+      "city": "West Reading",
+      "region": "Pennsylvania",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Singer-Songwriter",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Songwriting",
+      "Pop",
+      "Country",
+      "Performance"
+    ],
+    "achievements": [
+      "Multiple Grammy Awards for Album of the Year and other categories",
+      "Record-breaking commercial success across albums and tours",
+      "Songwriter for numerous chart-topping hits across genres"
+    ],
+    "signatureTalents": [
+      "Narrative Songwriting",
+      "Genre Adaptation and Evolution",
+      "Live Performance and Fan Engagement"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Taylor Swift",
+        "publisher": "Simple English Wikipedia",
+        "url": "https://simple.wikipedia.org/wiki/Taylor_Swift"
+      },
+      {
+        "title": "Taylor Swift - Birthplace & Biography",
+        "publisher": "Where Was Born",
+        "url": "https://www.wherewasborn.com/taylor-swift/"
+      }
+    ]
+  },
+  {
+    "id": "real-0014",
+    "name": "Beyoncé",
+    "originalName": "Beyoncé Giselle Knowles",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Houston",
+      "region": "Texas",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "Singer",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "R&B",
+      "Pop",
+      "Performance",
+      "Entertainment"
+    ],
+    "achievements": [
+      "Most Grammy Awards won by any artist",
+      "Lead singer of Destiny's Child and successful solo career",
+      "Multiple Billboard chart-topping albums and tours"
+    ],
+    "signatureTalents": [
+      "Vocal Range and Power",
+      "Stage Choreography and Performance",
+      "Album Conceptualization and Production Oversight"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Beyoncé",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/biography/Beyonce"
+      },
+      {
+        "title": "Happy birthday Beyoncé! Houston native turns 43 amid busy year",
+        "publisher": "Austin American-Statesman",
+        "url": "https://www.statesman.com/story/news/state/2024/09/04/beyonce-birthday-texas-houston-native-43-sir-davis-whiskey-cowboy-carter/75069068007/"
+      }
+    ]
+  },
+  {
+    "id": "real-0015",
+    "name": "Rihanna",
+    "originalName": "Robyn Rihanna Fenty",
+    "gender": "female",
+    "birthPlace": {
+      "city": "St. Michael",
+      "region": "Saint Michael",
+      "country": "Barbados"
+    },
+    "nationalities": [
+      "Barbadian"
+    ],
+    "occupation": "Singer",
+    "category": "artist",
+    "tags": [
+      "Music",
+      "Pop",
+      "R&B",
+      "Fashion",
+      "Business"
+    ],
+    "achievements": [
+      "Multiple Grammy Awards and chart-topping hits",
+      "Founded Fenty Beauty and Savage X Fenty",
+      "Global influence in music and fashion"
+    ],
+    "signatureTalents": [
+      "Vocal Versatility Across Genres",
+      "Brand Building and Fashion Design",
+      "Cross-cultural Pop Appeal"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Rihanna",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/biography/Rihanna"
+      },
+      {
+        "title": "Rihanna",
+        "publisher": "Biography.com",
+        "url": "https://www.biography.com/musicians/rihanna"
+      }
+    ]
+  },
+  {
+    "id": "real-0016",
+    "name": "MrBeast",
+    "originalName": "James Stephen Donaldson",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Wichita",
+      "region": "Kansas",
+      "country": "United States"
+    },
+    "nationalities": [
+      "American"
+    ],
+    "occupation": "YouTuber",
+    "category": "entertainer",
+    "tags": [
+      "YouTube",
+      "Content Creation",
+      "Philanthropy",
+      "Challenges",
+      "Business"
+    ],
+    "achievements": [
+      "Most-subscribed individual YouTube channel",
+      "Produced large-scale challenge and giveaway videos",
+      "Built MrBeast Burger and other business ventures"
+    ],
+    "signatureTalents": [
+      "High-production Content Creation",
+      "Audience Engagement Through Challenges",
+      "Viral Marketing and Scaling"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "MrBeast",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/biography/MrBeast"
+      },
+      {
+        "title": "MrBeast",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MrBeast"
+      }
+    ]
+  },
+  {
+    "id": "real-0017",
+    "name": "PewDiePie",
+    "originalName": "Felix Arvid Ulf Kjellberg",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Gothenburg",
+      "region": "Västra Götaland",
+      "country": "Sweden"
+    },
+    "nationalities": [
+      "Swedish"
+    ],
+    "occupation": "YouTuber",
+    "category": "entertainer",
+    "tags": [
+      "YouTube",
+      "Gaming",
+      "Commentary",
+      "Comedy",
+      "Content Creation"
+    ],
+    "achievements": [
+      "Former most-subscribed YouTube channel",
+      "Pioneered large-scale gaming commentary and Let's Plays",
+      "Built a major online audience and brand"
+    ],
+    "signatureTalents": [
+      "Gaming Commentary and Reaction",
+      "Audience Community Building",
+      "Long-form Video Entertainment"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Felix Kjellberg",
+        "publisher": "IMDb",
+        "url": "https://www.imdb.com/name/nm5579304/bio/"
+      },
+      {
+        "title": "PewDiePie (Felix Kjellberg) family",
+        "publisher": "Familycelebs",
+        "url": "https://familycelebs.com/pewdiepie-felix-kjellberg/"
+      }
+    ]
+  },
+  {
+    "id": "real-0018",
+    "name": "Jordan Peterson",
+    "originalName": "Jordan Bernt Peterson",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Edmonton",
+      "region": "Alberta",
+      "country": "Canada"
+    },
+    "nationalities": [
+      "Canadian"
+    ],
+    "occupation": "Psychologist",
+    "category": "philosopher",
+    "tags": [
+      "Psychology",
+      "Philosophy",
+      "Author",
+      "Public Intellectual",
+      "Self-Help"
+    ],
+    "achievements": [
+      "Author of 12 Rules for Life and other bestselling books",
+      "Professor of psychology at University of Toronto",
+      "Prominent public speaker on psychology, culture, and responsibility"
+    ],
+    "signatureTalents": [
+      "Psychological Analysis of Culture and Behavior",
+      "Public Lecture and Debate",
+      "Synthesis of Mythology, Psychology, and Philosophy"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Jordan Peterson",
+        "publisher": "The Canadian Encyclopedia",
+        "url": "https://thecanadianencyclopedia.ca/en/article/jordan-peterson"
+      },
+      {
+        "title": "Jordan Peterson Biography",
+        "publisher": "The Famous People",
+        "url": "https://www.thefamouspeople.com/profiles/jordan-peterson-40654.php"
+      }
+    ]
+  },
+  {
+    "id": "real-0019",
+    "name": "Slavoj Žižek",
+    "originalName": "Slavoj Žižek",
+    "gender": "male",
+    "birthPlace": {
+      "city": "Ljubljana",
+      "region": "Ljubljana",
+      "country": "Slovenia"
+    },
+    "nationalities": [
+      "Slovenian"
+    ],
+    "occupation": "Philosopher",
+    "category": "philosopher",
+    "tags": [
+      "Philosophy",
+      "Psychoanalysis",
+      "Cultural Theory",
+      "Marxism",
+      "Hegel"
+    ],
+    "achievements": [
+      "Author of numerous books on Lacan, Hegel, and ideology",
+      "Professor and researcher at University of Ljubljana and international institutions",
+      "Influential public intellectual in continental philosophy"
+    ],
+    "signatureTalents": [
+      "Lacanian Psychoanalytic Theory",
+      "Hegelian Dialectical Analysis",
+      "Critical Theory Applied to Popular Culture"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Slavoj Žižek",
+        "publisher": "Britannica",
+        "url": "https://www.britannica.com/biography/Slavoj-Zizek"
+      },
+      {
+        "title": "Slavoj Žižek",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Slavoj_%C5%BDi%C5%BEek"
+      }
+    ]
+  },
+  {
+    "id": "real-0020",
+    "name": "Angela White",
+    "originalName": "Angela Gabrielle White",
+    "gender": "female",
+    "birthPlace": {
+      "city": "Sydney",
+      "region": "New South Wales",
+      "country": "Australia"
+    },
+    "nationalities": [
+      "Australian"
+    ],
+    "occupation": "Adult Performer",
+    "category": "pstar",
+    "tags": [
+      "Adult Entertainment",
+      "Performance",
+      "Awards",
+      "Direction",
+      "Advocacy"
+    ],
+    "achievements": [
+      "First performer to win AVN Female Performer of the Year three consecutive years",
+      "Inducted into AVN and XRCO Halls of Fame",
+      "Graduated with first-class honors in gender studies; published academic work on pornography"
+    ],
+    "signatureTalents": [
+      "On-screen Performance Range",
+      "Industry Direction and Production",
+      "Public Advocacy and Industry Analysis"
+    ],
+    "rarity": null,
+    "sources": [
+      {
+        "title": "Angela White",
+        "publisher": "IMDb",
+        "url": "https://www.imdb.com/name/nm1453473/bio/"
+      },
+      {
+        "title": "Angela White Biography, Career, AVN Records & Interview",
+        "publisher": "The Making of a Spiegler Girl",
+        "url": "https://www.themakingofaspieglergirl.com/stars/angela%20white"
+      }
+    ]
+  }
+]
